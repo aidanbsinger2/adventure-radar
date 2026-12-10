@@ -43,6 +43,7 @@ SCOPES = "user-top-read user-follow-read user-library-read playlist-read-private
 HERE = Path(__file__).resolve().parent
 MAX_LIKED = 4000  # liked songs to read
 MAX_PLAYLISTS = 100
+BY_PLAYLIST = {}  # playlist name -> songs per artist
 CORE_MIN_SONGS = 8  # songs in the playlists that make an artist a core artist
 API = "https://api.spotify.com/v1"
 
@@ -163,6 +164,7 @@ def playlists(token):
     script skips a refused playlist and continues.
     """
     count, read, refused = Counter(), 0, 0
+    BY_PLAYLIST.clear()
     url = f"{API}/me/playlists?limit=50"
     while url and read + refused < MAX_PLAYLISTS:
         page = _get(url, token)
@@ -180,6 +182,7 @@ def playlists(token):
                         for a in song.get("artists") or []:
                             if a.get("name"):
                                 count[a["name"]] += 1
+                                BY_PLAYLIST.setdefault(pl.get("name") or pl["id"], Counter())[a["name"]] += 1
                     items = data.get("next")
                 read += 1
             except urllib.error.HTTPError:
@@ -224,6 +227,12 @@ def main():
         print(f"Liked Songs: read {read} songs")
     except Exception as err:
         print(f"Liked Songs: not read ({err})")
+    # Private detail file: the taste rules in radar/taste.py read this file.
+    detail = {"top_and_followed": list(dict.fromkeys(names)), "playlists": {k: dict(v) for k, v in BY_PLAYLIST.items()}}
+    (HERE / "taste_playlists.json").write_text(json.dumps(detail, ensure_ascii=False), encoding="utf-8")
+    print("\nPlaylists (songs counted by artist credit):")
+    for name, c in sorted(BY_PLAYLIST.items(), key=lambda kv: -sum(kv[1].values())):
+        print(f"  {sum(c.values()):5} credits, {len(c):4} artists: {name}")
     for n in (3, 5, 8, 12, 20):
         print(f"  artists with {n} or more songs: {sum(1 for c in songs.values() if c >= n)}")
 

@@ -89,7 +89,8 @@ def _candidates(radar, cfg):
                         "link": e["link"],
                     }
                 )
-        for e in (radar.get("events") or {}).get("electronic") or []:
+        events = radar.get("events") or {}
+        for e in (events.get("electronic") or []) + (events.get("venues") or []):
             if e.get("match") == "artist" and e.get("link"):
                 out.append(
                     {

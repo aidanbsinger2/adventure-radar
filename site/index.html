@@ -161,6 +161,7 @@
     <p class="hint" id="event-hint"></p>
     <div class="subtabs" id="event-tabs">
       <button data-s="you">For you</button>
+      <button data-s="small">Small venues</button>
       <button data-s="announced">Just announced</button>
       <button data-s="popular">Popular</button>
       <button data-s="free">Free and cheap</button>
@@ -341,7 +342,8 @@ function eventRow(e) {
   if (e.match) tags.push(el("span", { class: "tag " + (e.match === "genre" ? "" : "hot") }, e.match === "artist" ? "Your artist" : e.match === "playlist" ? "In your playlists" : "Your genre"));
   if (e.sold_out) tags.push(el("span", { class: "tag" }, "Sold out"));
   if (e.free) tags.push(el("span", { class: "tag good" }, "Free"));
-  else if (e.price && e.price.length <= 22) tags.push(el("span", { class: "tag" }, e.price));
+  else if (e.price_min) tags.push(el("span", { class: "tag " + (e.price_min <= 100 ? "good" : "") }, "from $" + Math.round(e.price_min)));
+  else if (e.price && /\$/.test(e.price) && e.price.length <= 22) tags.push(el("span", { class: "tag" }, e.price));
   if (e.sale_note) tags.push(el("span", { class: "tag gold" }, e.sale_note));
   if (e.onsale) tags.push(el("span", { class: "tag " + (new Date(e.onsale) > new Date() ? "gold" : "") }, `${new Date(e.onsale) > new Date() ? "On sale" : "On sale since"} ${day(e.onsale)}${new Date(e.onsale) > new Date() ? ", " + clock(e.onsale) : ""}`));
   (e.genres || []).slice(0, 2).forEach((g) => tags.push(el("span", { class: "tag" }, g)));
@@ -374,7 +376,8 @@ function render(r) {
   $("updated").textContent = `${r.home} · updated ${new Date(r.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}`;
   const fares = r.fares || {};
   const routes = (fares.routes || []).filter((x) => x.trips);
-  const anywhere = fares.anywhere || [];
+  // A fare of more than $300 to a random place shows only when the discount is 60% or more.
+  const anywhere = (fares.anywhere || []).filter((d) => d.price <= 300 || d.discount_pct >= 60);
   const stays = r.stays || [];
 
   // Home: alerts from the last days
@@ -405,13 +408,13 @@ function render(r) {
   $("tiles").replaceChildren(
     el("a", { class: "tile", href: "#flights" }, el("b", {}, lowest ? "from " + money(lowest) : r.flight_deals.length), el("span", { class: "meta" }, `${routes.length} home routes · ${anywhere.length} anywhere fares · ${r.flight_deals.length} curated deals`)),
     el("a", { class: "tile", href: "#stays" }, el("b", {}, (r.seed_stays || []).length + airList.length + stays.length), el("span", { class: "meta" }, `${(r.seed_stays || []).length} hand-picked · ${airList.length} Airbnb finds · ${openStays.length} of ${stays.length} lookouts and cabins open`)),
-    el("a", { class: "tile", href: "#events" }, el("b", {}, ((r.events || {}).announced || []).filter((e) => e.match).length + " for you"), el("span", { class: "meta" }, `${((r.events || {}).announced || []).length} new announcements · ${((r.events || {}).popular || []).length} popular events · ${((r.events || {}).electronic || []).filter((e) => e.free).length} free electronic events`)),
+    el("a", { class: "tile", href: "#events" }, el("b", {}, [...((r.events || {}).announced || []), ...((r.events || {}).venues || [])].filter((e) => e.match === "artist").length + " by your artists"), el("span", { class: "meta" }, `${((r.events || {}).announced || []).length} new announcements · ${((r.events || {}).popular || []).length} popular events · ${((r.events || {}).electronic || []).filter((e) => e.free).length} free electronic events`)),
     el("a", { class: "tile", href: "#inspiration" }, el("b", {}, r.inspiration.filter((p) => p.norcal).length), el("span", { class: "meta" }, `Northern California posts of ${r.inspiration.length}`)));
   const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", events: "Events", weather: "Weather", alerts: "Alerts" };
   $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
 
   // Tab counts
-  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, events: ((r.events || {}).announced || []).length + ((r.events || {}).electronic || []).length + ((r.events || {}).popular || []).length, inspiration: r.inspiration.length };
+  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, events: ((r.events || {}).announced || []).length + ((r.events || {}).electronic || []).length + ((r.events || {}).popular || []).length + ((r.events || {}).venues || []).length, inspiration: r.inspiration.length };
   document.querySelectorAll("#tabs a").forEach((a) => { a.querySelector(".n")?.remove(); a.append(el("span", { class: "n" }, counts[a.dataset.p])); });
 
   // Flights
@@ -463,24 +466,35 @@ function render(r) {
 
   // Events
   const ev = r.events || {};
-  const evAnnounced = ev.announced || [], evElectronic = ev.electronic || [], evPopular = ev.popular || [], evCheap = ev.cheap || [];
+  const evAnnounced = ev.announced || [], evElectronic = ev.electronic || [], evPopular = ev.popular || [], evCheap = ev.cheap || [], evVenues = ev.venues || [];
+  const byStart = (p, q) => (p.start < q.start ? -1 : p.start > q.start ? 1 : 0);
   const level = { artist: 0, playlist: 1, genre: 2 };
-  const forYou = [...evAnnounced, ...evElectronic, ...evPopular].filter((e) => e.match).sort((p, q) => level[p.match] - level[q.match] || (p.start < q.start ? -1 : 1));
+  const unique = (items) => { const seen = new Set(); return items.filter((e) => { const k = e.title.toLowerCase().replace(/\W+/g, "").slice(0, 24) + e.start.slice(0, 10); if (seen.has(k)) return false; seen.add(k); return true; }); };
+  // A show can come from two sources. Keep the copy with the best match level.
+  const forYou = unique([...evVenues, ...evAnnounced, ...evElectronic, ...evPopular].filter((e) => e.match).sort((p, q) => level[p.match] - level[q.match])).sort(byStart);
+  const grouped = (items) => {
+    const now = Date.now(), week = now + 7 * 864e5, month = now + 30 * 864e5, out = [];
+    const groups = [["This week", (t) => t <= week], ["Next 30 days", (t) => t > week && t <= month], ["Later", (t) => t > month]];
+    groups.forEach(([name, test]) => { const part = items.filter((e) => test(asDate(e.start).getTime())); if (part.length) out.push(el("h3", {}, `${name} (${part.length})`), ...part.map(eventRow)); });
+    return out;
+  };
   const evHints = {
-    you: `Shows by your Spotify artists, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} core artists (top, followed, and liked), ${(ev.taste || {}).playlist_artists || 0} playlist artists, and ${(ev.taste || {}).genres || 0} genres. Only a core artist gives a phone alert.`,
+    you: `Shows by your Spotify artists, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} core artists (mainly from the alternative playlists), ${(ev.taste || {}).playlist_artists || 0} more playlist artists, and no rap. Only a core artist gives a phone alert. A green price is less than $100.`,
+    small: "All shows at small venues: Cafe du Nord, Swedish American Hall, The Chapel, Rickshaw Stop, Bottom of the Hill, Great American Music Hall, The Independent, August Hall, Kilowatt, and others. A green price is less than $100.",
     announced: "The newest announcements for The Independent, Fox Theater, Greek Theatre, Bill Graham Civic, and other Another Planet venues, with the on-sale date.",
     popular: "The most popular events of each of the next 8 days on DoTheBay: music, comedy, arts, food, and film.",
     free: "Free events from the electronic music list and from DoTheBay, and new posts from Funcheap SF.",
     electronic: "All Bay Area electronic music events of the next 14 days, from 19hz.info.",
   };
   subtabs("event-tabs", (s) => {
-    const items = s === "you" ? forYou
-      : s === "announced" ? evAnnounced.slice(0, 60)
-      : s === "popular" ? evPopular
-      : s === "free" ? [...evElectronic.filter((e) => e.free), ...evPopular.filter((e) => e.free)].sort((p, q) => (p.start < q.start ? -1 : 1)).concat(evCheap)
-      : evElectronic;
+    const rows = s === "you" ? grouped(forYou)
+      : s === "small" ? grouped(evVenues.filter((e) => e.small).sort(byStart))
+      : s === "announced" ? evAnnounced.slice(0, 60).map(eventRow)
+      : s === "popular" ? evPopular.map(eventRow)
+      : s === "free" ? [...evElectronic.filter((e) => e.free), ...evPopular.filter((e) => e.free)].sort(byStart).concat(evCheap).map(eventRow)
+      : grouped(evElectronic);
     $("event-hint").textContent = evHints[s];
-    $("event-list").replaceChildren(...(items.length ? items.map(eventRow) : [empty("No events in this group.")]));
+    $("event-list").replaceChildren(...(rows.length ? rows : [empty("No events in this group.")]));
   }, forYou.length ? "you" : "announced");
 
   // Inspiration

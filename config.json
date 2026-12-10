@@ -113,7 +113,9 @@
         "kind": "weekend",
         "travel_duration": 2
       }
-    ]
+    ],
+    "anywhere_price_cap": 300,
+    "anywhere_extra_discount_pct": 60
   },
   "stays": {
     "max_miles": 300,
@@ -375,7 +377,7 @@
     "anywhere_min_discount_pct": 60,
     "anywhere_min_usual_price": 150,
     "stay_last_minute_pct": 25,
-    "max_per_run": 6,
+    "max_per_run": 8,
     "show_days": 7,
     "event_alerts": true
   },
@@ -418,6 +420,72 @@
   },
   "events": {
     "electronic_days": 14,
-    "popular_days": 8
+    "popular_days": 8,
+    "venue_pages": 2,
+    "venues": [
+      {
+        "slug": "the-chapel",
+        "small": true
+      },
+      {
+        "slug": "rickshaw-stop",
+        "small": true
+      },
+      {
+        "slug": "bottom-of-the-hill",
+        "small": true
+      },
+      {
+        "slug": "great-american-music-hall",
+        "small": true
+      },
+      {
+        "slug": "the-independent",
+        "small": true
+      },
+      {
+        "slug": "august-hall",
+        "small": true
+      },
+      {
+        "slug": "kilowatt",
+        "small": true
+      },
+      {
+        "slug": "el-rio",
+        "small": true
+      },
+      {
+        "slug": "4-star-theater",
+        "small": true
+      },
+      {
+        "slug": "neck-of-the-woods",
+        "small": true
+      },
+      {
+        "slug": "the-lost-church",
+        "small": true
+      },
+      {
+        "slug": "the-fillmore"
+      },
+      {
+        "slug": "the-regency-ballroom"
+      },
+      {
+        "slug": "the-warfield"
+      },
+      {
+        "slug": "the-masonic"
+      },
+      {
+        "slug": "the-castro"
+      },
+      {
+        "slug": "the-uc-theatre",
+        "city": "Berkeley"
+      }
+    ]
   }
 }

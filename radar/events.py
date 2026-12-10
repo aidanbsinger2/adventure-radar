@@ -23,6 +23,8 @@ from .common import ROOT, get_json, http_get
 APE = "https://apeconcerts.com/wp-json/wp/v2/tm_event?per_page=100&orderby=date&order=desc"
 HZ = "https://19hz.info/events_BayArea.csv"
 DTB = "https://dothebay.com/events/{y}/{m}/{d}.json"
+DTB_VENUE = "https://dothebay.com/venues/{slug}.json?page={page}"
+CDN = "https://cafedunord.com/shows"
 FUNCHEAP = "https://sf.funcheap.com/wp-json/wp/v2/posts?per_page=40&_fields=date,title,link"
 
 
@@ -82,8 +84,16 @@ class ArtistMatch:
         self.exact = {n.lower() for n in names}
         self.phrase = _matcher([n for n in names if " " in n.strip() and len(n) >= 6])
 
+    THEME = re.compile(r"\b(night|nite|tribute|party|experience|karaoke|brunch|vs\.?|dance|rave|era|eras|laser|candlelight|trivia|sing[- ]?along)\b", re.I)
+
     def level(self, title, lineup=()):
-        """"artist" for a core artist, "playlist" for a playlist artist, else None."""
+        """"artist" for a core artist, "playlist" for a playlist artist, else None.
+
+        A theme night or a tribute show names an artist who does not play. Such
+        a title matches only when the artist is a full entry of the lineup.
+        """
+        if self.THEME.search(title):
+            title = ""
         if self.hit(title, lineup):
             return "artist"
         if self.wider and self.wider.hit(title, lineup):
@@ -204,6 +214,7 @@ def _dothebay(artists, days):
                 "venue": venue.get("title"),
                 "category": e.get("category"),
                 "price": _clean(e.get("ticket_info")) or None,
+                "price_min": _price_min(_clean(e.get("ticket_info"))),
                 "free": bool(e.get("is_free")),
                 "sold_out": bool(e.get("sold_out")),
                 "popularity": round(e.get("popularity") or 0),
@@ -215,6 +226,89 @@ def _dothebay(artists, days):
                 best[item["id"]] = item
         time.sleep(0.6)
     return list(best.values()), errors
+
+
+def _price_min(text):
+    m = re.search(r"\$\s?(\d+(?:\.\d+)?)", text or "")
+    return float(m.group(1)) if m else None
+
+
+def _cafe_du_nord(artists):
+    """Cafe du Nord and Swedish American Hall, from the venue website."""
+    page = http_get(CDN, timeout=40).decode("utf-8", errors="replace")
+    rooms = {"cdn": "Cafe du Nord", "sah": "Swedish American Hall"}
+    out = []
+    for card in re.findall(r'<li class="bill-card[^"]*"[^>]*data-room="(\w+)"[^>]*>(.*?)</li>', page, re.S):
+        room, body = card
+        name = re.search(r'bill-card__name"[^>]*>\s*<a href="([^"]+)">(.*?)</a>', body, re.S)
+        when = re.search(r'bill-card__date" datetime="([^"]+)"', body)
+        if not name or not when:
+            continue
+        support = _clean((re.search(r'bill-card__support">(.*?)</p>', body, re.S) or [None, ""])[1])
+        lineup = [p.strip() for p in re.split(r",| and ", re.sub(r"^with\s+", "", support)) if p.strip()]
+        buy = re.search(r'bill-btn--buy" href="([^"]+)"', body)
+        title = _clean(name.group(2))
+        start = when.group(1)[:16]
+        if start[:10] < date.today().isoformat():
+            continue
+        out.append(
+            {
+                "id": f"cdn:{name.group(1)}",
+                "source": "Venue website",
+                "title": title,
+                "lineup": lineup[:4],
+                "start": start,
+                "venue": rooms.get(room, "Cafe du Nord"),
+                "city": "San Francisco",
+                "small": True,
+                "link": html.unescape(buy.group(1)) if buy else "https://cafedunord.com" + name.group(1),
+                "match": artists.level(title, lineup),
+            }
+        )
+    return out
+
+
+def _venues(artists, cfg):
+    """Upcoming shows at chosen venues, from the DoTheBay venue lists."""
+    out, errors = [], []
+    for venue in cfg["venues"]:
+        for page in range(1, cfg["venue_pages"] + 1):
+            try:
+                data = get_json(DTB_VENUE.format(slug=venue["slug"], page=page), timeout=40, retries=1)
+            except Exception as err:
+                errors.append(f"{venue['slug']}: {err}")
+                break
+            events = [e for g in data.get("event_groups") or [] for e in g.get("events") or []]
+            for e in events:
+                begin = (e.get("tz_adjusted_begin_date") or "")[:16]
+                if begin[:10] < date.today().isoformat() or (e.get("category") or "Music") not in ("Music", "Comedy"):
+                    continue
+                lineup = [a.get("title") for a in e.get("artists") or [] if a.get("title")]
+                ticket = _clean(e.get("ticket_info"))
+                out.append(
+                    {
+                        "id": f"dtb:{e.get('id')}",
+                        "source": "DoTheBay",
+                        "title": _clean(e.get("title")),
+                        "lineup": lineup[:5],
+                        "start": begin,
+                        "venue": (data.get("venue") or {}).get("title") or venue["slug"],
+                        "city": venue.get("city", "San Francisco"),
+                        "small": bool(venue.get("small")),
+                        "category": e.get("category"),
+                        "price": ticket or None,
+                        "price_min": _price_min(ticket),
+                        "free": bool(e.get("is_free")),
+                        "sold_out": bool(e.get("sold_out")),
+                        "link": "https://dothebay.com" + (e.get("permalink") or ""),
+                        "match": artists.level(e.get("title") or "", lineup),
+                    }
+                )
+            if page >= ((data.get("paging") or {}).get("total_pages") or 1):
+                break
+            time.sleep(0.6)
+        time.sleep(0.6)
+    return out, errors
 
 
 def _funcheap():
@@ -239,7 +333,7 @@ def _funcheap():
 def fetch(config):
     """Return (payload, note). One failed source does not stop the others."""
     taste, cfg = config["taste"], config["events"]
-    payload = {"announced": [], "electronic": [], "popular": [], "cheap": []}
+    payload = {"announced": [], "electronic": [], "popular": [], "cheap": [], "venues": []}
     notes = []
 
     def step(name, key, fn):
@@ -261,6 +355,20 @@ def fetch(config):
     step("19hz", "electronic", lambda: _19hz(artists, cfg["electronic_days"]))
     step("DoTheBay", "popular", lambda: _dothebay(artists, cfg["popular_days"]))
     step("Funcheap", "cheap", _funcheap)
+    step("Venues", "venues", lambda: _venues(artists, cfg))
+    try:
+        payload["venues"] += _cafe_du_nord(artists)
+        notes.append("Cafe du Nord ok")
+    except Exception as err:
+        notes.append(f"Cafe du Nord failed: {str(err)[:60]}")
+    # One show can come from two sources: keep the first for each title and day.
+    seen, unique = set(), []
+    for ev in sorted(payload["venues"], key=lambda x: (x["start"], x["source"] != "Venue website")):
+        key = (re.sub(r"\W+", "", ev["title"].lower())[:24], ev["start"][:10])
+        if key not in seen:
+            seen.add(key)
+            unique.append(ev)
+    payload["venues"] = unique
 
     payload["announced"].sort(key=lambda e: e.get("announced") or "", reverse=True)
     payload["electronic"].sort(key=lambda e: e["start"])

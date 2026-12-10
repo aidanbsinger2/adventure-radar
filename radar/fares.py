@@ -123,7 +123,8 @@ def _home_routes(key, config, history):
 
 
 def _anywhere(key, config, errors):
-    floor = config["fares"]["deals_min_discount_pct"]
+    cfg_f = config["fares"]
+    floor = cfg_f["deals_min_discount_pct"]
     out = []
     for duration in config["fares"]["anywhere_durations"]:
         try:
@@ -142,6 +143,9 @@ def _anywhere(key, config, errors):
         for d in data.get("deals", []):
             pct = d.get("discount_percentage") or 0
             if pct < floor:
+                continue
+            # More than the price cap: keep only an extraordinary discount.
+            if (d.get("price") or 0) > cfg_f["anywhere_price_cap"] and pct < cfg_f["anywhere_extra_discount_pct"]:
                 continue
             out.append(
                 {

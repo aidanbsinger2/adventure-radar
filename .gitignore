@@ -6,3 +6,5 @@ __pycache__/
 taste_artists.txt
 taste_genres.txt
 taste_playlist_artists.txt
+taste_playlists.json
+taste_rules.json
