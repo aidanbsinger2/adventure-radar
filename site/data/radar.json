@@ -3,7 +3,7 @@
   "events": {
    "state": "ok",
    "note": "Another Planet 98; 19hz 164; DoTheBay 116; Funcheap 24",
-   "seconds": 8.0
+   "seconds": 7.0
   },
   "flight_deals": {
    "state": "ok",
@@ -13,12 +13,12 @@
   "inspiration": {
    "state": "ok",
    "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 5.4
+   "seconds": 4.9
   },
   "stays": {
    "state": "ok",
    "note": "19 lookouts and cabins",
-   "seconds": 191.0
+   "seconds": 190.1
   },
   "fares": {
    "state": "cached",
@@ -4945,7 +4945,7 @@
     "price": "All Ages",
     "free": false,
     "sold_out": false,
-    "popularity": 1483,
+    "popularity": 1484,
     "link": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35523029/7f7d88ab-060d-4b5d-a472-a16e68489b49.jpg",
     "match": null
@@ -5709,7 +5709,7 @@
     "price": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1316,
+    "popularity": 1317,
     "link": "https://dothebay.com/events/2026/12/12/dr-seuss-s-how-the-grinch-stole-christmas-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33611553/9913c2a9-8d0b-4486-af6d-d2e37d0ace88.jpg",
     "match": null
@@ -27004,6 +27004,6 @@
   }
  },
  "alerts": [],
- "generated_at": "2026-12-10T01:08:11.907960+00:00",
+ "generated_at": "2026-12-10T01:13:05.941713+00:00",
  "home": "San Francisco"
 }
