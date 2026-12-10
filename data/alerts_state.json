@@ -7,7 +7,64 @@
   "any:San Diego, United States:weekend:2027-03-20": "2026-12-09",
   "any:Provo, United States:weekend:2027-01-28": "2026-12-09",
   "any:Provo, United States:week:2027-02-18": "2026-12-09",
-  "any:Cranbrook, Canada:weekend:2027-02-04": "2026-12-09"
+  "any:Cranbrook, Canada:weekend:2027-02-04": "2026-12-09",
+  "ev:ape:84917": "2026-12-10",
+  "ev:ape:84915": "2026-12-10",
+  "ev:ape:84877": "2026-12-10",
+  "ev:ape:84926": "2026-12-10",
+  "ev:ape:84860": "2026-12-10",
+  "ev:ape:84833": "2026-12-10",
+  "ev:19hz:Tahoe Live: Chris Lake, Walker & Royce, Noizu, Devault, Cole:2026-12-11": "2026-12-10",
+  "ev:19hz:Bad Bunny Night:2026-12-11": "2026-12-10"
  },
- "recent": []
+ "recent": [
+  {
+   "key": "ev:ape:84833",
+   "kind": "event",
+   "title": "Just announced: Winyah at Bimbo's 365 Club",
+   "detail": "Sun Mar 21",
+   "link": "https://www.ticketweb.com/event/winyah-bimbos-365-club-tickets/15071353?theme=365bimbos&REFID=clientsitewp",
+   "at": "2026-12-10T01:44:32+00:00"
+  },
+  {
+   "key": "ev:ape:84860",
+   "kind": "event",
+   "title": "Just announced: David Kushner at The Bellwether",
+   "detail": "Thu Mar 18 · on sale Thu Dec 10 · PRESALE 12/10",
+   "link": "https://www.ticketmaster.com/event/09006582ABC88430?camefrom=CFC_THEBELLWETHER_web&amp;brand=thebellwether",
+   "at": "2026-12-10T01:44:32+00:00"
+  },
+  {
+   "key": "ev:ape:84926",
+   "kind": "event",
+   "title": "Just announced: Hippie Sabotage at The Bellwether",
+   "detail": "Sat Jun 12 · on sale Thu Dec 10 · PRESALE 12/10",
+   "link": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-los-angeles-california-06-12-2027/event/09006582F9CD132A",
+   "at": "2026-12-10T01:44:32+00:00"
+  },
+  {
+   "key": "ev:ape:84877",
+   "kind": "event",
+   "title": "Just announced: David Kushner at The Castro",
+   "detail": "Fri Mar 19 · on sale Thu Dec 10 · PRESALE 12/10",
+   "link": "https://www.ticketmaster.com/david-kushner-world-tour-san-francisco-california-03-19-2027/event/1C00657E184A6E3A",
+   "at": "2026-12-10T01:44:32+00:00"
+  },
+  {
+   "key": "ev:ape:84915",
+   "kind": "event",
+   "title": "Just announced: Passion Pit at Channel 24",
+   "detail": "Sun Apr 11 · on sale Thu Dec 10 · PRESALE 12/10",
+   "link": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-sacramento-california-04-11-2027/event/1C006582A8EBB026",
+   "at": "2026-12-10T01:44:32+00:00"
+  },
+  {
+   "key": "ev:ape:84917",
+   "kind": "event",
+   "title": "Just announced: Hippie Sabotage at Channel 24",
+   "detail": "Sat Apr 10 · on sale Thu Dec 10 · PRESALE 12/10",
+   "link": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-sacramento-california-04-10-2027/event/1C006582A55DA96C",
+   "at": "2026-12-10T01:44:32+00:00"
+  }
+ ]
 }
