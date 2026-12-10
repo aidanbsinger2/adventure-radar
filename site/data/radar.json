@@ -7,12 +7,13 @@
   },
   "inspiration": {
    "state": "ok",
-   "note": "34 posts",
+   "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
    "seconds": 4.5
   },
   "stays": {
-   "state": "cached",
-   "note": "skipped"
+   "state": "ok",
+   "note": "19 lookouts and cabins",
+   "seconds": 191.0
   },
   "fares": {
    "state": "cached",
@@ -1126,20 +1127,6 @@
  ],
  "inspiration": [
   {
-   "title": "A 1968 Warren Leopold Retreat With a Stained-Glass Turret and Hexagonal Footprint Asks $3.5M",
-   "link": "https://www.dwell.com/article/sothebys-international-warren-leopold-cambria-real-estate-593238ee",
-   "published": "2026-12-01T21:12:54+00:00",
-   "summary": "Just south of Big Sur in Cambria, an artist’s touch is evident throughout with unexpected details created around light, nature, and the ocean.",
-   "image": "https://images.dwell.com/photos/6308457958906204160/7528612780426268672/small.jpg",
-   "source": "Dwell",
-   "norcal": true,
-   "tags": [
-    "big sur",
-    "retreat"
-   ],
-   "score": 6
-  },
-  {
    "title": "Casual California design meets oceanfront views at the Central Coast's freshly refurbed Avila Beach House.",
    "link": "https://www.7x7.com/avila-beach-house-slo-cal-2678516187.html",
    "published": "2026-11-24T20:07:01+00:00",
@@ -1334,19 +1321,6 @@
     "tahoe"
    ],
    "score": 6
-  },
-  {
-   "title": "Budget Breakdown: Their $342K Rebuild Isn’t Your Typical Catskills Cabin",
-   "link": "https://www.dwell.com/article/budget-breakdown-casa-catskills-cabin-renovation-groth-studio-5eb581ec",
-   "published": "2026-12-02T19:08:01+00:00",
-   "summary": "Michael Groth and Julie Verdugo’s 1880 farmhouse features wood from trees felled on the property, light fixtures made with plant clippings, and 100-year-old tile brought over from Spain.",
-   "image": "https://images.dwell.com/photos-6272473203005894656/7529642753033576448-small/vaulting-the-ceiling-and-joining-the-rooms-together-made-the-small-space-feel-much-bigger-the-ceiling-has-cabinetry-by-stillmade-which-flanks-a-backsplash-and-stove-hood-with-fireclay-tile-the-kitchen-island-pendant-is-a-custom-assembly-by-groth-using-rec.jpg",
-   "source": "Dwell",
-   "norcal": false,
-   "tags": [
-    "cabin"
-   ],
-   "score": 3
   },
   {
    "title": "New to Host Unusual: Wellness Wonderlands, Creative Conversions, and a Writers’ Retreat with Epic Mountain Views",
@@ -19832,6 +19806,6 @@
   }
  },
  "alerts": [],
- "generated_at": "2026-12-10T00:56:06.191036+00:00",
+ "generated_at": "2026-12-10T00:59:35.822505+00:00",
  "home": "San Francisco"
 }
