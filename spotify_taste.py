@@ -6,7 +6,7 @@ Usage:  python3 spotify_taste.py <spotify client id>
 Sources in the Spotify account:
 - top artists (last month, last 6 months, all time) and followed artists,
 - Liked Songs: each artist with 2 or more liked songs,
-- your own playlists: each artist with 3 or more songs in the playlists,
+- playlists: each artist with a song in a playlist of the account,
 - the genres that Spotify gives for the top and followed artists.
 
 One-time setup in the Spotify developer dashboard (developer.spotify.com):
@@ -39,7 +39,7 @@ REDIRECT = "http://127.0.0.1:8888/callback"
 SCOPES = "user-top-read user-follow-read user-library-read playlist-read-private"
 HERE = Path(__file__).resolve().parent
 MAX_LIKED = 4000  # liked songs to read
-MAX_PLAYLISTS = 40
+MAX_PLAYLISTS = 100
 API = "https://api.spotify.com/v1"
 
 
@@ -150,28 +150,38 @@ def liked_songs(token):
     return count, read
 
 
-def own_playlists(token):
-    me = _get(f"{API}/me", token).get("id")
-    count, lists = Counter(), 0
+def playlists(token):
+    """Artists of all songs in the playlists of the account.
+
+    Spotify changed this request in February 2026: the address is now
+    /playlists/{id}/items, and each entry has the song under "item". Spotify
+    refuses some playlists (for example its own editorial playlists). The
+    script skips a refused playlist and continues.
+    """
+    count, read, refused = Counter(), 0, 0
     url = f"{API}/me/playlists?limit=50"
-    while url and lists < MAX_PLAYLISTS:
+    while url and read + refused < MAX_PLAYLISTS:
         page = _get(url, token)
         for pl in page.get("items", []):
-            if not pl or (pl.get("owner") or {}).get("id") != me or lists >= MAX_PLAYLISTS:
+            if not pl or not pl.get("id") or read + refused >= MAX_PLAYLISTS:
                 continue
-            lists += 1
-            tracks = f"{API}/playlists/{pl['id']}/tracks?limit=100&fields=next,items(track(artists(name)))"
+            items = f"{API}/playlists/{pl['id']}/items?limit=100"
             pages = 0
-            while tracks and pages < 5:
-                data = _get(tracks, token)
-                pages += 1
-                for item in data.get("items", []):
-                    for a in (item.get("track") or {}).get("artists") or []:
-                        if a.get("name"):
-                            count[a["name"]] += 1
-                tracks = data.get("next")
+            try:
+                while items and pages < 10:
+                    data = _get(items, token)
+                    pages += 1
+                    for entry in data.get("items", []):
+                        song = entry.get("item") or entry.get("track") or {}
+                        for a in song.get("artists") or []:
+                            if a.get("name"):
+                                count[a["name"]] += 1
+                    items = data.get("next")
+                read += 1
+            except urllib.error.HTTPError:
+                refused += 1
         url = page.get("next")
-    return count, lists
+    return count, read, refused
 
 
 def merge(path, new):
@@ -200,12 +210,12 @@ def main():
     except Exception as err:
         print(f"Liked Songs: not read ({err})")
     try:
-        lists, total = own_playlists(token)
-        keep = [a for a, n in lists.most_common() if n >= 3]
-        print(f"Own playlists: read {total} playlists, {len(keep)} artists with 3 or more songs")
+        lists, read, refused = playlists(token)
+        keep = [a for a, _ in lists.most_common()]
+        print(f"Playlists: read {read} playlists, Spotify refused {refused}, {len(keep)} artists")
         names += keep
     except Exception as err:
-        print(f"Own playlists: not read ({err})")
+        print(f"Playlists: not read ({err})")
 
     artists = merge(HERE / "taste_artists.txt", names)
     print(f"\ntaste_artists.txt now has {len(artists)} artists.")
