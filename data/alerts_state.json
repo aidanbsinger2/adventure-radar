@@ -15,9 +15,82 @@
   "ev:ape:84860": "2026-12-10",
   "ev:ape:84833": "2026-12-10",
   "ev:19hz:Tahoe Live: Chris Lake, Walker & Royce, Noizu, Devault, Cole:2026-12-11": "2026-12-10",
-  "ev:19hz:Bad Bunny Night:2026-12-11": "2026-12-10"
+  "ev:19hz:Bad Bunny Night:2026-12-11": "2026-12-10",
+  "ev:ape:84847": "2026-12-10",
+  "ev:19hz:Sam Feldt:2026-12-18": "2026-12-10",
+  "ev:dtb:18007886": "2026-12-10",
+  "ev:dtb:17906641": "2026-12-10",
+  "ev:dtb:17861736": "2026-12-10",
+  "ev:cdn:/shows/2027-02-06-the-sways": "2026-12-10",
+  "ev:dtb:17979388": "2026-12-10",
+  "ev:dtb:18173027": "2026-12-10",
+  "ev:dtb:18149252": "2026-12-10"
  },
  "recent": [
+  {
+   "key": "ev:dtb:18173027",
+   "kind": "event",
+   "title": "David Kushner at The Castro",
+   "detail": "Fri Mar 19 · all ages",
+   "link": "https://dothebay.com/events/2027/3/19/david-kushner-tickets",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:dtb:17979388",
+   "kind": "event",
+   "title": "49 Winchester at August Hall",
+   "detail": "Tue Mar 9 · All Ages",
+   "link": "https://dothebay.com/events/2027/3/9/49-winchester-tickets",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:cdn:/shows/2027-02-06-the-sways",
+   "kind": "event",
+   "title": "The Sways at Cafe du Nord",
+   "detail": "Sat Feb 6 · price not listed",
+   "link": "https://www.ticketweb.com/event/the-sways-with-abigail-rose-cafe-du-nord-tickets/14364964?pl=cafedunord&REFID=clientsitewp",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:dtb:17861736",
+   "kind": "event",
+   "title": "Bad Suns at August Hall",
+   "detail": "Tue Jan 26 · All Ages",
+   "link": "https://dothebay.com/events/2027/1/26/bad-suns-disappear-here-a-ten-year-celebration-tickets",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:dtb:17906641",
+   "kind": "event",
+   "title": "Bad Suns at August Hall",
+   "detail": "Mon Jan 25 · All Ages",
+   "link": "https://dothebay.com/events/2027/1/25/bad-suns-disappear-here-a-ten-year-celebration-tickets",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:dtb:18007886",
+   "kind": "event",
+   "title": "Portugal. The Man at The Castro",
+   "detail": "Sat Jan 23 · all ages",
+   "link": "https://dothebay.com/events/2027/1/23/portugal-the-man-anthony-green-tickets",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:19hz:Sam Feldt:2026-12-18",
+   "kind": "event",
+   "title": "Sam Feldt at Pure Nightclub",
+   "detail": "Fri Dec 18 · $13-24+",
+   "link": "https://www.tixr.com/groups/purenightclub/events/sam-feldt-197388",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
+  {
+   "key": "ev:ape:84847",
+   "kind": "event",
+   "title": "Just announced: Beach Weather at The Independent",
+   "detail": "Wed Mar 10 · on sale Fri Dec 4 · ON SALE 12/4",
+   "link": "https://www.ticketweb.com/event/beach-weather-the-independent-tickets/15070893?pl=independentsf&REFID=clientsitewp",
+   "at": "2026-12-10T05:20:31+00:00"
+  },
   {
    "key": "ev:ape:84833",
    "kind": "event",
