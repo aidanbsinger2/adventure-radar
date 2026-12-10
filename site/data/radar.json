@@ -7,23 +7,23 @@
   },
   "events": {
    "state": "ok",
-   "note": "Another Planet 98; 19hz 183; DoTheBay 116; Funcheap 24; Venues 488 (stopped early); Cafe du Nord ok",
-   "seconds": 44.7
+   "note": "Another Planet 98; 19hz 202; DoTheBay 116; Funcheap 22; Venues 493 (stopped early); Cafe du Nord ok",
+   "seconds": 54.0
   },
   "flight_deals": {
    "state": "ok",
    "note": "16 deals",
-   "seconds": 1.7
+   "seconds": 1.8
   },
   "inspiration": {
    "state": "ok",
    "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 4.9
+   "seconds": 6.1
   },
   "stays": {
    "state": "ok",
    "note": "19 lookouts and cabins",
-   "seconds": 190.1
+   "seconds": 194.5
   },
   "fares": {
    "state": "cached",
@@ -32,17 +32,17 @@
   },
   "airbnb": {
    "state": "cached",
-   "note": "Last Airbnb search 2026-12-10T05:30 UTC; 112 of 514 stays pass the bar",
-   "seconds": 4.2
+   "note": "Last Airbnb search 2026-12-10T05:30 UTC; 117 of 514 stays pass the bar",
+   "seconds": 4.6
   },
   "weather": {
    "state": "ok",
    "note": "195 places with weather",
-   "seconds": 92.1
+   "seconds": 0.0
   },
   "alerts": {
    "state": "ok",
-   "note": "1 new; 1 phone notifications sent"
+   "note": "0 new"
   }
  },
  "weekend": {
@@ -61,7 +61,7 @@
       "date": "2026-12-11",
       "hi": 56,
       "lo": 44,
-      "rain_pct": 22,
+      "rain_pct": 3,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -69,7 +69,7 @@
      {
       "date": "2026-12-12",
       "hi": 57,
-      "lo": 47,
+      "lo": 44,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -77,7 +77,7 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 56,
+      "hi": 57,
       "lo": 48,
       "rain_pct": 0,
       "rain_in": 0,
@@ -93,16 +93,16 @@
      {
       "date": "2026-12-11",
       "hi": 55,
-      "lo": 42,
+      "lo": 40,
       "rain_pct": 1,
-      "rain_in": 0.02,
+      "rain_in": 0,
       "snow_in": 0,
-      "sky": "Drizzle"
+      "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
       "hi": 56,
-      "lo": 42,
+      "lo": 40,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -110,8 +110,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 58,
-      "lo": 44,
+      "hi": 59,
+      "lo": 45,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -125,7 +125,7 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 54,
+      "hi": 53,
       "lo": 39,
       "rain_pct": 0,
       "rain_in": 0,
@@ -143,8 +143,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 57,
-      "lo": 39,
+      "hi": 59,
+      "lo": 40,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -158,17 +158,17 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 57,
-      "lo": 46,
-      "rain_pct": 3,
+      "hi": 56,
+      "lo": 43,
+      "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
-      "hi": 57,
-      "lo": 48,
+      "hi": 58,
+      "lo": 43,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -176,8 +176,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 61,
-      "lo": 47,
+      "hi": 62,
+      "lo": 48,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -192,16 +192,16 @@
      {
       "date": "2026-12-11",
       "hi": 52,
-      "lo": 37,
-      "rain_pct": 29,
-      "rain_in": 0.02,
+      "lo": 44,
+      "rain_pct": 3,
+      "rain_in": 0.13,
       "snow_in": 0,
-      "sky": "Drizzle"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-12",
-      "hi": 53,
-      "lo": 32,
+      "hi": 54,
+      "lo": 33,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -209,9 +209,9 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 57,
+      "hi": 59,
       "lo": 37,
-      "rain_pct": 3,
+      "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -224,17 +224,17 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 57,
-      "lo": 45,
-      "rain_pct": 4,
+      "hi": 56,
+      "lo": 48,
+      "rain_pct": 2,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
-      "hi": 60,
-      "lo": 44,
+      "hi": 61,
+      "lo": 45,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -242,8 +242,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 63,
-      "lo": 47,
+      "hi": 65,
+      "lo": 48,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -257,17 +257,17 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 35,
-      "lo": 22,
-      "rain_pct": 20,
-      "rain_in": 0.01,
-      "snow_in": 0.1,
-      "sky": "Snow"
+      "hi": 36,
+      "lo": 28,
+      "rain_pct": 2,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
-      "hi": 31,
-      "lo": 22,
+      "hi": 32,
+      "lo": 24,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -275,8 +275,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 44,
-      "lo": 23,
+      "hi": 42,
+      "lo": 24,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -290,8 +290,8 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 47,
-      "lo": 36,
+      "hi": 48,
+      "lo": 37,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -299,8 +299,8 @@
      },
      {
       "date": "2026-12-12",
-      "hi": 47,
-      "lo": 33,
+      "hi": 48,
+      "lo": 34,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -308,8 +308,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 53,
-      "lo": 35,
+      "hi": 54,
+      "lo": 36,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -1072,9 +1072,12 @@
     "source": "Another Planet",
     "title": "The Rap Show Live",
     "lineup": [
+     "Soul Beat presents The Rap Show",
      "E-40",
      "Too $hort",
-     "Big Court"
+     "Big Court",
+     "Keak Da Sneak",
+     "B-Legit"
     ],
     "start": "2026-12-20T19:00:00",
     "venue": "Fox Theater",
@@ -2642,6 +2645,23 @@
     "match": null
    },
    {
+    "id": "19hz:Sweater Funk:2026-12-11",
+    "source": "19hz",
+    "title": "Sweater Funk",
+    "start": "2026-12-11T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "boogie",
+     "funk"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
+   },
+   {
     "id": "19hz:Tegh + Jambalaya + Miles Cobb:2026-12-11",
     "source": "19hz",
     "title": "Tegh + Jambalaya + Miles Cobb",
@@ -3421,6 +3441,25 @@
     "match": null
    },
    {
+    "id": "19hz:Illborn:2026-12-12",
+    "source": "19hz",
+    "title": "Illborn",
+    "start": "2026-12-12T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "indie dance",
+     "house",
+     "pop"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
+   },
+   {
     "id": "19hz:Club Yearn w/ Charles Hawthorne, Nina Sol, Finishher:2026-12-12",
     "source": "19hz",
     "title": "Club Yearn w/ Charles Hawthorne, Nina Sol, Finishher",
@@ -4133,6 +4172,22 @@
     "match": null
    },
    {
+    "id": "19hz:Hear + There X The Mudd Show: Pedro Borlado, Daizz, Jayah, M:2026-12-13",
+    "source": "19hz",
+    "title": "Hear + There X The Mudd Show: Pedro Borlado, Daizz, Jayah, Moorhaus, Renai + Special Guest",
+    "start": "2026-12-13T13:00",
+    "venue": "Arcana",
+    "city": "San Francisco",
+    "genres": [
+     "house"
+    ],
+    "price": "$10-15",
+    "free": false,
+    "age": "21+",
+    "link": "https://ra.co/events/2600848",
+    "match": null
+   },
+   {
     "id": "19hz:Deep House Sundays:2026-12-13",
     "source": "19hz",
     "title": "Deep House Sundays",
@@ -4169,6 +4224,24 @@
     "match": null
    },
    {
+    "id": "19hz:Sindustry Sundays w/ .Kina and Jeff Straw:2026-12-13",
+    "source": "19hz",
+    "title": "Sindustry Sundays w/ .Kina and Jeff Straw",
+    "start": "2026-12-13T21:00",
+    "venue": "Butter",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "deep house",
+     "tech house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://ra.co/events/2598836",
+    "match": null
+   },
+   {
     "id": "19hz:Bjork - Vespertine : Listen | Envelop SF:2026-12-14",
     "source": "19hz",
     "title": "Bjork - Vespertine : Listen | Envelop SF",
@@ -4200,6 +4273,23 @@
     "free": false,
     "age": "",
     "link": "https://www.instagram.com/amapianooak/",
+    "match": null
+   },
+   {
+    "id": "19hz:Bjork - Vespertine : Listen | Envelop SF:2026-12-14",
+    "source": "19hz",
+    "title": "Bjork - Vespertine : Listen | Envelop SF",
+    "start": "2026-12-14T21:00",
+    "venue": "Envelop At The Midway",
+    "city": "San Francisco",
+    "genres": [
+     "experimental",
+     "ambient"
+    ],
+    "price": "$27.13",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/bjork-vespertine-listen-envelop-sf-9pm-tickets-2005014942667",
     "match": null
    },
    {
@@ -4259,6 +4349,26 @@
     "match": null
    },
    {
+    "id": "19hz:House Society - DJ Jehnee:2026-12-15",
+    "source": "19hz",
+    "title": "House Society - DJ Jehnee",
+    "start": "2026-12-15T21:29",
+    "venue": "Make-Out Room",
+    "city": "San Francisco",
+    "genres": [
+     "indie dance",
+     "progressive house",
+     "tech house",
+     "disco",
+     "deep house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "http://www.makeoutroom.com/calendar.html",
+    "match": null
+   },
+   {
     "id": "19hz:Kim Petras: De-Tour w/Cece Natalie:2026-12-16",
     "source": "19hz",
     "title": "Kim Petras: De-Tour w/Cece Natalie",
@@ -4291,6 +4401,24 @@
     "free": false,
     "age": "21+",
     "link": "https://www.facebook.com/events/1839418200634452/",
+    "match": null
+   },
+   {
+    "id": "19hz:DJ M3, Ledet b2b J Key, Nisa, Black Panda, Windswept, Lume:2026-12-16",
+    "source": "19hz",
+    "title": "DJ M3, Ledet b2b J Key, Nisa, Black Panda, Windswept, Lume",
+    "start": "2026-12-16T21:00",
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "genres": [
+     "tech house",
+     "funky house",
+     "deep house"
+    ],
+    "price": "free w/rsvp b4 11pm / $5 pre / $10",
+    "free": true,
+    "age": "21+",
+    "link": "https://ra.co/events/2598835",
     "match": null
    },
    {
@@ -4361,6 +4489,59 @@
     "free": false,
     "age": "21+",
     "link": "https://www.barshiru.com/whats-on/2024/6/27/atmospheres-pbj6z",
+    "match": null
+   },
+   {
+    "id": "19hz:Dailon - Amalgam - Reflectic - Beatriz:2026-12-17",
+    "source": "19hz",
+    "title": "Dailon - Amalgam - Reflectic - Beatriz",
+    "start": "2026-12-17T21:00",
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "genres": [
+     "dubstep",
+     "bassline",
+     "trap"
+    ],
+    "price": "$15",
+    "free": false,
+    "age": "21+",
+    "link": "https://ra.co/events/2603451",
+    "match": null
+   },
+   {
+    "id": "19hz:Off The Books:2026-12-17",
+    "source": "19hz",
+    "title": "Off The Books",
+    "start": "2026-12-17T21:00",
+    "venue": "",
+    "city": "Sacramento",
+    "genres": [
+     "house"
+    ],
+    "price": "free w/rsvp",
+    "free": true,
+    "age": "21+",
+    "link": "https://tally.so/r/Z9NRKB",
+    "match": null
+   },
+   {
+    "id": "19hz:Discoesq:2026-12-17",
+    "source": "19hz",
+    "title": "Discoesq",
+    "start": "2026-12-17T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "boogie",
+     "funk",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
     "match": null
    },
    {
@@ -4537,6 +4718,25 @@
     "match": null
    },
    {
+    "id": "19hz:Love Come Down with DJs Mo'Ski & 7EvenB:2026-12-18",
+    "source": "19hz",
+    "title": "Love Come Down with DJs Mo'Ski & 7EvenB",
+    "start": "2026-12-18T21:00",
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "disco",
+     "boogie",
+     "funk"
+    ],
+    "price": "$5",
+    "free": false,
+    "age": "21+",
+    "link": "https://tockify.com/elriosf2/detail/4442/1797642000000",
+    "match": null
+   },
+   {
     "id": "19hz:siliCON Valley: The Tech Scandal Rave:2026-12-18",
     "source": "19hz",
     "title": "siliCON Valley: The Tech Scandal Rave",
@@ -4551,6 +4751,42 @@
     "free": false,
     "age": "21+",
     "link": "https://www.etix.com/ticket/p/40153166/silicon-valleythe-tech-scandal-rave-sacramento-the-starlet-room",
+    "match": null
+   },
+   {
+    "id": "19hz:Empress SF:2026-12-18",
+    "source": "19hz",
+    "title": "Empress SF",
+    "start": "2026-12-18T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "boogie",
+     "funk",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
+   },
+   {
+    "id": "19hz:Mozhgan:2026-12-18",
+    "source": "19hz",
+    "title": "Mozhgan",
+    "start": "2026-12-18T21:00",
+    "venue": "Bar Part Time",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "techno"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DglK4SLBF7W/",
     "match": null
    },
    {
@@ -4778,6 +5014,25 @@
     "age": "21+",
     "link": "https://www.tixr.com/groups/purenightclub/events/sam-feldt-197388",
     "match": "artist"
+   },
+   {
+    "id": "19hz:City Beat w/DJ Centipede, Tom Thump:2026-12-18",
+    "source": "19hz",
+    "title": "City Beat w/DJ Centipede, Tom Thump",
+    "start": "2026-12-18T22:00",
+    "venue": "Make-Out Room",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "house",
+     "electro",
+     "hip-hop"
+    ],
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "link": "http://www.makeoutroom.com/calendar.html",
+    "match": null
    },
    {
     "id": "19hz:DJ Namito + Mili:2026-12-18",
@@ -5028,6 +5283,24 @@
     "match": null
    },
    {
+    "id": "19hz:Amor Digital with Adam Kraft, Juanny, and Javi:2026-12-19",
+    "source": "19hz",
+    "title": "Amor Digital with Adam Kraft, Juanny, and Javi",
+    "start": "2026-12-19T21:00",
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "genres": [
+     "reggaeton",
+     "dembow",
+     "latin club"
+    ],
+    "price": "$5",
+    "free": false,
+    "age": "21+",
+    "link": "https://tockify.com/elriosf2/detail/4438/1797742800000",
+    "match": null
+   },
+   {
     "id": "19hz:Vamp-mas Rave: Froggin, Sativanotsex, DJ Yuba, Ketamine Prin:2026-12-19",
     "source": "19hz",
     "title": "Vamp-mas Rave: Froggin, Sativanotsex, DJ Yuba, Ketamine Princess, Estellita",
@@ -5060,6 +5333,42 @@
     "free": false,
     "age": "21+",
     "link": "https://posh.vip/e/changos-elf-rave",
+    "match": null
+   },
+   {
+    "id": "19hz:Chef Frodow:2026-12-19",
+    "source": "19hz",
+    "title": "Chef Frodow",
+    "start": "2026-12-19T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "minimal",
+     "techno"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
+   },
+   {
+    "id": "19hz:Trax Unit, Julia Rose:2026-12-19",
+    "source": "19hz",
+    "title": "Trax Unit, Julia Rose",
+    "start": "2026-12-19T21:00",
+    "venue": "Bar Part Time",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "electro",
+     "techno",
+     "club"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DglK4SLBF7W/",
     "match": null
    },
    {
@@ -5549,6 +5858,43 @@
     "age": "21+",
     "link": "https://ra.co/events/2596206",
     "match": null
+   },
+   {
+    "id": "19hz:Calitalo Disco: Nino Msk & Friends:2026-12-23",
+    "source": "19hz",
+    "title": "Calitalo Disco: Nino Msk & Friends",
+    "start": "2026-12-23T22:00",
+    "venue": "Make Out Room",
+    "city": "San Francisco",
+    "genres": [
+     "afrobeats",
+     "italo disco",
+     "funk",
+     "tropical disco",
+     "house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "http://www.makeoutroom.com/calendar.html",
+    "match": null
+   },
+   {
+    "id": "19hz:Huffy:2026-12-24",
+    "source": "19hz",
+    "title": "Huffy",
+    "start": "2026-12-24T21:00",
+    "venue": "Phonobar",
+    "city": "San Francisco",
+    "genres": [
+     "funky house",
+     "disco"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
    }
   ],
   "popular": [
@@ -5565,7 +5911,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1498,
+    "popularity": 1502,
     "link": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35523029/7f7d88ab-060d-4b5d-a472-a16e68489b49.jpg",
     "match": null
@@ -5583,7 +5929,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 857,
+    "popularity": 866,
     "link": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35224996/37ff2be6-3967-479d-b089-a02abe8afc58.jpg",
     "match": null
@@ -5601,7 +5947,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 624,
+    "popularity": 632,
     "link": "https://dothebay.com/events/2026/11/20/magic-of-lights-drive-through-holiday-lights-experience-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34880681/9d0721c9-da21-4e5c-b7f0-e1532a82f923.jpg",
     "match": null
@@ -5655,7 +6001,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 148,
+    "popularity": 152,
     "link": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35764851/9b913ca3-4bce-412c-9abf-9bb7c90a001a.png",
     "match": null
@@ -5673,7 +6019,7 @@
     "price_min": 25.0,
     "free": false,
     "sold_out": false,
-    "popularity": 125,
+    "popularity": 126,
     "link": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35742335/6b14ca67-f649-4b8d-a015-2273731f7d5f.png",
     "match": null
@@ -6029,7 +6375,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 192,
+    "popularity": 193,
     "link": "https://dothebay.com/events/2026/12/11/lucius-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34573904/6c7f06ea-a036-49c9-a931-c3c9f5408430.jpg",
     "match": null
@@ -6197,6 +6543,28 @@
     "match": null
    },
    {
+    "id": "dtb:18024848",
+    "source": "DoTheBay",
+    "title": "Certified Freak: Jiggle All The Way Ft. Kevin Aviance",
+    "lineup": [
+     "Kevin Aviance",
+     "LBXX",
+     "Renaissance"
+    ],
+    "start": "2026-12-11T21:00",
+    "ongoing": false,
+    "venue": "Public Works",
+    "category": "Music",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 77,
+    "link": "https://dothebay.com/events/2026/12/11/certified-freak-jiggle-all-the-way-ft-kevin-aviance-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35276611/ae2341a5-ed59-4064-9b41-3c6fcd8e08b6.png",
+    "match": null
+   },
+   {
     "id": "dtb:17285687",
     "source": "DoTheBay",
     "title": "Matteo Lane: We Gotta Catch Up!",
@@ -6214,28 +6582,6 @@
     "popularity": 76,
     "link": "https://dothebay.com/events/2026/12/11/matteo-lane-we-gotta-catch-up-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/31788504/e32736e0-75a6-4152-ab64-08af7eb9d1d1.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18024848",
-    "source": "DoTheBay",
-    "title": "Certified Freak: Jiggle All The Way Ft. Kevin Aviance",
-    "lineup": [
-     "Kevin Aviance",
-     "LBXX",
-     "Renaissance"
-    ],
-    "start": "2026-12-11T21:00",
-    "ongoing": false,
-    "venue": "Public Works",
-    "category": "Music",
-    "price": "21+",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 76,
-    "link": "https://dothebay.com/events/2026/12/11/certified-freak-jiggle-all-the-way-ft-kevin-aviance-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35276611/ae2341a5-ed59-4064-9b41-3c6fcd8e08b6.png",
     "match": null
    },
    {
@@ -6371,7 +6717,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1325,
+    "popularity": 1328,
     "link": "https://dothebay.com/events/2026/12/12/dr-seuss-s-how-the-grinch-stole-christmas-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33611553/9913c2a9-8d0b-4486-af6d-d2e37d0ace88.jpg",
     "match": null
@@ -6389,7 +6735,7 @@
     "price_min": null,
     "free": true,
     "sold_out": false,
-    "popularity": 211,
+    "popularity": 213,
     "link": "https://dothebay.com/events/2026/12/12/pop-ups-on-the-plaza-black-holiday-market-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35443504/6528d323-6e1d-420b-8019-a97135df39cf.jpg",
     "match": null
@@ -6447,7 +6793,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 128,
+    "popularity": 134,
     "link": "https://dothebay.com/events/2026/12/12/metalheadz-goldie-photek-presented-by-stamina-public-works-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34516675/f32f772f-704e-4e3e-a82b-ec9f8d0c207d.jpg",
     "match": null
@@ -6683,7 +7029,7 @@
     "price_min": 10.0,
     "free": false,
     "sold_out": false,
-    "popularity": 262,
+    "popularity": 264,
     "link": "https://dothebay.com/events/2026/12/13/2026-oakland-coffee-market-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35784221/e7700d28-293c-4ad4-8adc-674a6a10fb16.jpg",
     "match": null
@@ -7153,7 +7499,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 218,
+    "popularity": 219,
     "link": "https://dothebay.com/events/2026/12/15/syd-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34441969/4400c89f-8257-4d5b-bb08-ba36e84ea989.jpg",
     "match": null
@@ -7373,7 +7719,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 155,
+    "popularity": 156,
     "link": "https://dothebay.com/events/2026/12/16/yung-gravy-the-joyrider-tour-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34068997/abf4410f-3ac8-46b5-abc8-08c6475a8841.png",
     "match": null
@@ -7570,7 +7916,7 @@
     "price_min": null,
     "free": true,
     "sold_out": false,
-    "popularity": 217,
+    "popularity": 218,
     "link": "https://dothebay.com/events/2026/12/17/jolly-jack-london-holiday-bar-crawl-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35412692/ed77954c-bb0c-4234-b770-417b67396c03.jpg",
     "match": null
@@ -7612,7 +7958,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 142,
+    "popularity": 145,
     "link": "https://dothebay.com/events/2026/12/17/ben-harper-and-the-innocent-criminals-a-benefit-for-the-plastics-solutions-fund-and-planet-reimagined-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35334225/815995fa-3917-4409-8cb5-8c9a54a4c43b.jpg",
     "match": null
@@ -7672,7 +8018,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 81,
+    "popularity": 86,
     "link": "https://dothebay.com/events/2026/12/17/tech-at-nite-snowed-in-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607878/c081103e-ae6d-45ca-9848-27da9bcbab39.jpg",
     "match": null
@@ -7798,6 +8144,48 @@
   ],
   "cheap": [
    {
+    "id": "fc:https://sf.funcheap.com/walnut-creek-on-ice-til-jan-18-2027/",
+    "source": "Funcheap",
+    "title": "Walnut Creek on Ice (‘Til Jan. 18, 2027)",
+    "posted": "2026-12-10T05:43:18",
+    "link": "https://sf.funcheap.com/walnut-creek-on-ice-til-jan-18-2027/"
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/san-francisco-chocolate-salon-golden-gate-park-fall-2027/",
+    "source": "Funcheap",
+    "title": "$2 Off: San Francisco Spring Chocolate Salon and Festival (2027)",
+    "posted": "2026-12-10T05:39:51",
+    "link": "https://sf.funcheap.com/san-francisco-chocolate-salon-golden-gate-park-fall-2027/"
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-9/",
+    "source": "Funcheap",
+    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
+    "posted": "2026-12-10T04:54:02",
+    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-9/"
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/jensen-huang-alike-contest-sf/",
+    "source": "Funcheap",
+    "title": "Jensen Huang Look Alike Contest (SF)",
+    "posted": "2026-12-10T02:00:11",
+    "link": "https://sf.funcheap.com/jensen-huang-alike-contest-sf/"
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-xmas-eve-market/",
+    "source": "Funcheap",
+    "title": "Union Square’s “Winter Walk” 2026: European-Style Xmas Eve Market",
+    "posted": "2026-12-10T00:15:00",
+    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-xmas-eve-market/"
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-final-day/",
+    "source": "Funcheap",
+    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Final Day)",
+    "posted": "2026-12-10T00:13:33",
+    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-final-day/"
+   },
+   {
     "id": "fc:https://sf.funcheap.com/help-decorate-sfs-summer-of-love-2027-rose-parade-float-w-100000-flowers-dec-18-19/",
     "source": "Funcheap",
     "title": "Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
@@ -7824,13 +8212,6 @@
     "title": "“Oakland Roots” Soccer Club Farewell Function & Final Warehouse Sale (Alameda)",
     "posted": "2026-12-09T09:20:50",
     "link": "https://sf.funcheap.com/oakland-roots-soccer-club-farewell-function-final-warehouse-sale-alameda/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/walnut-creek-ice-til-jan-18-2027/",
-    "source": "Funcheap",
-    "title": "Walnut Creek on Ice (‘Til Jan. 18, 2027)",
-    "posted": "2026-12-09T03:25:54",
-    "link": "https://sf.funcheap.com/walnut-creek-ice-til-jan-18-2027/"
    },
    {
     "id": "fc:https://sf.funcheap.com/carington-swing-quintet-woodchoppers-ball/",
@@ -7903,13 +8284,6 @@
     "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27/"
    },
    {
-    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-europeanstyle-holiday-market-dec-827/",
-    "source": "Funcheap",
-    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-    "posted": "2026-12-08T16:48:00",
-    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-europeanstyle-holiday-market-dec-827/"
-   },
-   {
     "id": "fc:https://sf.funcheap.com/oaklands-free-town-biz-comedy-night-w-hellafunny-mon-tue-104/",
     "source": "Funcheap",
     "title": "Oakland’s Free “Town Biz” Comedy Night w/ HellaFunny (Mon + Tue)",
@@ -7922,48 +8296,6 @@
     "title": "Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks (SF)",
     "posted": "2026-12-08T06:13:47",
     "link": "https://sf.funcheap.com/mirthquake-monday-live-comedy-in-the-richmond-w-5-drinks-sf-195/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-cobbs-comedy-allstars-3/",
-    "source": "Funcheap",
-    "title": "Secret Guest List: Cobb’s Free Comedy Nights (Cobb’s Comedy Allstars)",
-    "posted": "2026-12-08T04:51:30",
-    "link": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-cobbs-comedy-allstars-3/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-dark-and-darker-2/",
-    "source": "Funcheap",
-    "title": "Secret Guest List: Cobb’s Free Comedy Nights (Dark and Darker)",
-    "posted": "2026-12-08T04:50:58",
-    "link": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-dark-and-darker-2/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2026-24/",
-    "source": "Funcheap",
-    "title": "Bank of America’s “Museums On Us” Free Museum Weekend (2026)",
-    "posted": "2026-12-08T02:13:40",
-    "link": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2026-24/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/nike-missile-site-open-house-storytelling-marin-headlands-162/",
-    "source": "Funcheap",
-    "title": "Nike Missile Site Open House & Storytelling | Marin Headlands",
-    "posted": "2026-12-08T01:13:37",
-    "link": "https://sf.funcheap.com/nike-missile-site-open-house-storytelling-marin-headlands-162/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/healthy-parks-healthy-people-monthly-nature-walks-bay-area-122/",
-    "source": "Funcheap",
-    "title": "“Healthy Parks Healthy People”: Monthly Nature Walks | Bay Area",
-    "posted": "2026-12-07T22:13:37",
-    "link": "https://sf.funcheap.com/healthy-parks-healthy-people-monthly-nature-walks-bay-area-122/"
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/cuban-rumba-jam-play-sing-dance-enjoy-berkeley-118/",
-    "source": "Funcheap",
-    "title": "Cuban Rumba Jam: Play, Sing, Dance & Enjoy | Berkeley",
-    "posted": "2026-12-07T16:13:34",
-    "link": "https://sf.funcheap.com/cuban-rumba-jam-play-sing-dance-enjoy-berkeley-118/"
    }
   ],
   "venues": [
@@ -14048,6 +14380,25 @@
     "match": null
    },
    {
+    "id": "dtb:18007915",
+    "source": "DoTheBay",
+    "title": "Asaf Avidan",
+    "lineup": [
+     "Asaf Avidan"
+    ],
+    "start": "2027-02-25T20:00",
+    "venue": "The Independent",
+    "city": "San Francisco",
+    "small": true,
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/2/25/asaf-avidan-tickets",
+    "match": null
+   },
+   {
     "id": "dtb:18092006",
     "source": "DoTheBay",
     "title": "Santana",
@@ -14352,6 +14703,26 @@
     "free": false,
     "sold_out": false,
     "link": "https://dothebay.com/events/2027/2/28/girl-ultra-tickets",
+    "match": null
+   },
+   {
+    "id": "dtb:17982449",
+    "source": "DoTheBay",
+    "title": "Gibby Haynes: Butthole Surfer Mania",
+    "lineup": [
+     "Gibby Haynes",
+     "Butthole Surfer Mania"
+    ],
+    "start": "2027-02-28T20:00",
+    "venue": "Great American Music Hall",
+    "city": "San Francisco",
+    "small": true,
+    "category": "Music",
+    "price": "$35-$39",
+    "price_min": 35.0,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/2/28/gibby-haynes-butthole-surfer-mania-tickets",
     "match": null
    },
    {
@@ -16478,6 +16849,23 @@
     "match": null
    },
    {
+    "id": "dtb:18071920",
+    "source": "DoTheBay",
+    "title": "Klangphonics",
+    "lineup": [],
+    "start": "2027-04-23T19:00",
+    "venue": "The Castro",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/4/23/klangphonics-tickets",
+    "match": null
+   },
+   {
     "id": "cdn:/shows/2027-04-23-alex-sampson",
     "source": "Venue website",
     "title": "Alex Sampson",
@@ -17109,6 +17497,25 @@
     "match": "playlist"
    },
    {
+    "id": "dtb:18129803",
+    "source": "DoTheBay",
+    "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+    "lineup": [
+     "Wilco"
+    ],
+    "start": "2027-05-13T20:00",
+    "venue": "The Fillmore",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/5/13/an-evening-with-wilco-wilcoworld-tour-2027-tickets",
+    "match": "playlist"
+   },
+   {
     "id": "dtb:18141953",
     "source": "DoTheBay",
     "title": "elbow - Asleep In The Back 25th Anniversary Tour",
@@ -17478,6 +17885,25 @@
     "free": false,
     "sold_out": false,
     "link": "https://dothebay.com/events/2027/6/23/vlad-holiday-tickets",
+    "match": null
+   },
+   {
+    "id": "dtb:17416263",
+    "source": "DoTheBay",
+    "title": "Francisca Valenzuela",
+    "lineup": [
+     "Francisca Valenzuela"
+    ],
+    "start": "2027-07-16T20:00",
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "small": true,
+    "category": "Music",
+    "price": "$25-$30, All Ages",
+    "price_min": 25.0,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/7/16/francisca-valenzuela-tickets",
     "match": null
    },
    {
@@ -18931,6 +19357,19 @@
    "score": 6
   },
   {
+   "title": "And the Winner Is! Our Red Carpet Roll Call of Unique, Award-Winning (and Award-Nominated) Retreats of 2026",
+   "link": "https://hostunusual.com/blog/and-the-winner-is-our-red-carpet-roll-call-of-unique-award-winning-and-award-nominated-global-retreats-of-2026/",
+   "published": "2026-12-10T13:11:12+00:00",
+   "summary": "Unusual places to stay tend to be spectacular enough on their own. It takes a great deal of thought, care, and imagination to craft a retreat that stands out in the fiercely competitive world of hospitality. Awards, howe",
+   "image": null,
+   "source": "Host Unusual",
+   "norcal": false,
+   "tags": [
+    "retreat"
+   ],
+   "score": 3
+  },
+  {
    "title": "New to Host Unusual: Wellness Wonderlands, Creative Conversions, and a Writers’ Retreat with Epic Mountain Views",
    "link": "https://hostunusual.com/blog/new-to-host-unusual-wellness-wonderlands-creative-conversions-and-a-writers-retreat-with-epic-mountain-views/",
    "published": "2026-11-24T19:41:55+00:00",
@@ -19005,20 +19444,6 @@
    "norcal": false,
    "tags": [
     "cabin",
-    "retreat"
-   ],
-   "score": 4
-  },
-  {
-   "title": "Meet the Owners: Loch Venachar Lodges, Perthshire",
-   "link": "https://hostunusual.com/blog/meet-the-owners-loch-venachar-lodges-perthshire/",
-   "published": "2026-09-30T13:20:09+00:00",
-   "summary": "Meet Debbie and Dene, owners of Loch Venachar Lodges – sumptuous retreats with stargazing hot tubs, nestled directly on the shore of a freshwater loch that forms part of Loch Lomond and The Trossachs National Park. What ",
-   "image": "https://media2.hostunusual.com/cdn-cgi/image/width=672,height=946,fit=contain,quality=82,format=auto/https://hostunusual.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/30140826/LVL-8.jpg",
-   "source": "Host Unusual",
-   "norcal": false,
-   "tags": [
-    "lodge",
     "retreat"
    ],
    "score": 4
@@ -33148,6 +33573,229 @@
     }
    },
    {
+    "drive_hours": 0.4,
+    "lat": 37.90013,
+    "lon": -122.64036,
+    "id": "1729415012804449780",
+    "name": "Cozy Stinson Beach Backhouse",
+    "title": "Cozy Stinson Beach Backhouse",
+    "description": "Hillside hideaway, 7-min walk to beach",
+    "link": "https://www.airbnb.com/rooms/1729415012804449780",
+    "rating": 5.0,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1729415012804449780/original/cbc91dcf-5c17-45c5-91a6-5f5963d84fa0.jpeg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 249,
+       "value_score": 56,
+       "price_vs_area_pct": -7,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Stinson Beach (0.2 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     }
+    ],
+    "why_points": 8,
+    "kind": "Cozy Stinson Beach Backhouse",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 55,
+    "value_score": 56,
+    "nightly": 249,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.46646,
+    "lon": -122.44311,
+    "id": "41006901",
+    "name": "Steps to Beach Ocean Retreat / Private Entrance 2",
+    "title": "Steps to Beach Ocean Retreat / Private Entrance 2",
+    "description": "Steps to the beach, with ocean views",
+    "link": "https://www.airbnb.com/rooms/41006901",
+    "rating": 4.99,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-41006901/original/8aefefdd-0880-49c1-ab52-1e9d2b814cff.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 240,
+       "value_score": 67,
+       "price_vs_area_pct": -17,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.8 mi)"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Steps to Beach Ocean Retreat / Private Entrance 2",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 55,
+    "value_score": 67,
+    "nightly": 240,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "drive_hours": 2.2,
     "lat": 38.7777,
     "lon": -123.53413,
@@ -33975,6 +34623,120 @@
     }
    },
    {
+    "drive_hours": 0.8,
+    "lat": 38.0965,
+    "lon": -122.8561,
+    "id": "23304252",
+    "name": "Meet the Ruby",
+    "title": "Meet the Ruby",
+    "description": "Retro RV with a fire pit near downtown",
+    "link": "https://www.airbnb.com/rooms/23304252",
+    "rating": 4.96,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/26369572-2c25-4441-883d-00fe7e3cb386.jpg",
+    "area": "Point Reyes and Inverness",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 199,
+       "value_score": 62,
+       "price_vs_area_pct": -14,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Inverness (0.3 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "In Point Reyes National Seashore"
+     }
+    ],
+    "why_points": 8,
+    "kind": "Meet the Ruby",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 53,
+    "value_score": 62,
+    "nightly": 199,
+    "curated": false,
+    "weather": {
+     "hi": [
+      58,
+      57,
+      57,
+      60,
+      64,
+      66,
+      69,
+      71,
+      71,
+      71,
+      63,
+      60
+     ],
+     "lo": [
+      46,
+      44,
+      46,
+      47,
+      50,
+      51,
+      54,
+      55,
+      56,
+      54,
+      50,
+      48
+     ],
+     "wet": [
+      9,
+      11,
+      15,
+      5,
+      3,
+      1,
+      0,
+      1,
+      2,
+      5,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "48921538",
     "name": "Enchanting cottage in charming Bolinas",
     "title": "Enchanting cottage in charming Bolinas",
@@ -34552,6 +35314,224 @@
       0,
       1,
       2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.46121,
+    "lon": -122.44042,
+    "id": "22960649",
+    "name": "Modern Coastal Retreat Near Beach & Downtown",
+    "title": "Modern Coastal Retreat Near Beach & Downtown",
+    "description": "Modern coastal retreat, 5 min to the beach",
+    "link": "https://www.airbnb.com/rooms/22960649",
+    "rating": 4.98,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/c870b420-341b-42d8-a448-bbc113fce56d.jpg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 348,
+       "value_score": 31,
+       "price_vs_area_pct": 20,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.7 mi)"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Modern Coastal Retreat Near Beach & Downtown",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 52,
+    "value_score": 31,
+    "nightly": 348,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.46468,
+    "lon": -122.44441,
+    "id": "38676567",
+    "name": "Steps to Beach Ocean Retreat / Private Entrance 4",
+    "title": "Steps to Beach Ocean Retreat / Private Entrance 4",
+    "description": "Steps to the beach, with ocean views",
+    "link": "https://www.airbnb.com/rooms/38676567",
+    "rating": 4.96,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-38676567/original/1a1d5448-591b-406e-9fac-8fe7594c271e.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 266,
+       "value_score": 57,
+       "price_vs_area_pct": -8,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.9 mi)"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Steps to Beach Ocean Retreat / Private Entrance 4",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 52,
+    "value_score": 57,
+    "nightly": 266,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
       0,
       0,
       0,
@@ -35280,6 +36260,347 @@
       0,
       1,
       2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.4,
+    "lat": 37.90061,
+    "lon": -122.69921,
+    "id": "983320283789227621",
+    "name": "The Biggest, Little, Surf Cabin",
+    "title": "The Biggest, Little, Surf Cabin",
+    "description": "Bolinas surf cabin one block from ocean",
+    "link": "https://www.airbnb.com/rooms/983320283789227621",
+    "rating": 4.96,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 4,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-983320283789227621/original/52322fed-53c3-4ca3-b635-903388c353a2.jpeg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 342,
+       "value_score": 30,
+       "price_vs_area_pct": 27,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Bolinas (0.9 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "Near Point Reyes National Seashore"
+     }
+    ],
+    "why_points": 8,
+    "kind": "The Biggest, Little, Surf Cabin",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 51,
+    "value_score": 30,
+    "nightly": 342,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.4,
+    "lat": 37.90823,
+    "lon": -122.70399,
+    "id": "30369888",
+    "name": "Gallery Photographica (self check in/scenic views)",
+    "title": "Gallery Photographica (self check in/scenic views)",
+    "description": "Ocean views, beach access, and private deck",
+    "link": "https://www.airbnb.com/rooms/30369888",
+    "rating": 4.91,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-30369888/original/84bc4c59-27a3-487c-8ecc-2de8e1db2faa.jpeg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 204,
+       "value_score": 79,
+       "price_vs_area_pct": -24,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Bolinas (1.0 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "In Point Reyes National Seashore"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"views\"), and the map agrees"
+     }
+    ],
+    "why_points": 9,
+    "kind": "Gallery Photographica (self check in/scenic views)",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 51,
+    "value_score": 79,
+    "nightly": 204,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.4596,
+    "lon": -122.4395,
+    "id": "50681243",
+    "name": "Half Moon Bay Coastal Suite-Short Walk to Beach",
+    "title": "Half Moon Bay Coastal Suite-Short Walk to Beach",
+    "description": "Coastal suite with a private patio",
+    "link": "https://www.airbnb.com/rooms/50681243",
+    "rating": 4.95,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50681243/original/69378395-8620-4f16-a880-2bc82fa88571.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 284,
+       "value_score": 51,
+       "price_vs_area_pct": -2,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.7 mi)"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Half Moon Bay Coastal Suite-Short Walk to Beach",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 51,
+    "value_score": 51,
+    "nightly": 284,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
       0,
       0,
       0,
@@ -36334,28 +37655,28 @@
     }
    },
    {
-    "drive_hours": 0.4,
-    "lat": 37.90013,
-    "lon": -122.64036,
-    "id": "1729415012804449780",
-    "name": "Cozy Stinson Beach Backhouse",
-    "title": "Cozy Stinson Beach Backhouse",
-    "description": "Hillside hideaway, 7-min walk to beach",
-    "link": "https://www.airbnb.com/rooms/1729415012804449780",
-    "rating": 5.0,
+    "drive_hours": 0.8,
+    "lat": 38.0971,
+    "lon": -122.8594,
+    "id": "1466078",
+    "name": "Hideaway  in Inverness  !",
+    "title": "Hideaway  in Inverness  !",
+    "description": "Fire pit and a 5-minute walk downtown",
+    "link": "https://www.airbnb.com/rooms/1466078",
+    "rating": 4.91,
     "reviews": 0,
     "guest_favorite": true,
     "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1729415012804449780/original/cbc91dcf-5c17-45c5-91a6-5f5963d84fa0.jpeg",
-    "area": "Stinson, Bolinas, Muir Beach",
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/87d48a04-e565-4844-b43f-5aa629ef7ba3.jpg",
+    "area": "Point Reyes and Inverness",
     "seen": "2026-12-10",
     "by_group": {
      "two": {
       "planned": {
-       "nightly": 249,
-       "value_score": 56,
-       "price_vs_area_pct": -7,
+       "nightly": 178,
+       "value_score": 70,
+       "price_vs_area_pct": -23,
        "check_in": "2027-01-15",
        "checked": "2026-12-10"
       }
@@ -36364,71 +37685,185 @@
     "area_category": "ocean",
     "why": [
      {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
       "kind": "town",
-      "text": "Walk to Stinson Beach (0.2 mi)"
+      "text": "Walk to Inverness (0.3 mi)"
      },
      {
       "kind": "park",
-      "text": "In Mount Tamalpais State Park"
+      "text": "In Point Reyes National Seashore"
      }
     ],
-    "why_points": 5,
-    "kind": "Cozy Stinson Beach Backhouse",
+    "why_points": 8,
+    "kind": "Hideaway",
     "unusual": false,
     "comfort": false,
     "categories": [
-     "adventure"
+     "adventure",
+     "ocean"
     ],
     "standout_score": 50,
-    "value_score": 56,
-    "nightly": 249,
+    "value_score": 70,
+    "nightly": 178,
     "curated": false,
     "weather": {
      "hi": [
-      56,
-      55,
-      56,
+      58,
+      57,
+      57,
       60,
       64,
-      67,
+      66,
+      69,
       71,
-      73,
       71,
-      70,
-      61,
-      56
+      71,
+      63,
+      60
      ],
      "lo": [
+      46,
       44,
-      43,
-      44,
-      45,
-      49,
+      46,
+      47,
       50,
-      53,
+      51,
       54,
+      55,
+      56,
       54,
-      53,
-      48,
-      46
+      50,
+      48
      ],
      "wet": [
-      10,
+      9,
       11,
       15,
-      4,
+      5,
       3,
+      1,
       0,
-      0,
-      0,
-      3,
-      6,
+      1,
+      2,
+      5,
       9,
       11
      ],
      "snow": [
       0,
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.45435,
+    "lon": -122.43881,
+    "id": "51235556",
+    "name": "Boho beach bungalow- walk to Poplar Beach",
+    "title": "Boho beach bungalow- walk to Poplar Beach",
+    "description": "New bungalow with 12-foot bi-fold doors",
+    "link": "https://www.airbnb.com/rooms/51235556",
+    "rating": 4.91,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51235556/original/25b1690c-b0d6-48f8-872f-6e521fef8f7e.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 259,
+       "value_score": 63,
+       "price_vs_area_pct": -9,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.8 mi)"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Boho beach bungalow- walk to Poplar Beach",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 50,
+    "value_score": 63,
+    "nightly": 259,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
       0,
       0,
       0,
@@ -36661,6 +38096,229 @@
      "snow": [
       0,
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.4,
+    "lat": 37.8989,
+    "lon": -122.63853,
+    "id": "54058030",
+    "name": "Sunrise Beach Retreat",
+    "title": "Sunrise Beach Retreat",
+    "description": "Stinson Beach village, near trails",
+    "link": "https://www.airbnb.com/rooms/54058030",
+    "rating": 4.93,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-54058030/original/79bec052-338e-4f2e-8d78-7b3241f1b067.jpeg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 348,
+       "value_score": 29,
+       "price_vs_area_pct": 30,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Stinson Beach (0.3 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     }
+    ],
+    "why_points": 8,
+    "kind": "Sunrise Beach Retreat",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 49,
+    "value_score": 29,
+    "nightly": 348,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.45359,
+    "lon": -122.43497,
+    "id": "1646712371405407804",
+    "name": "Poplar Beach Residence: Walk to Beach & Downtown",
+    "title": "Poplar Beach Residence: Walk to Beach & Downtown",
+    "description": "Architect-designed, with a private patio",
+    "link": "https://www.airbnb.com/rooms/1646712371405407804",
+    "rating": 5.0,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1646712371405407804/original/b353b25d-5c53-47c4-b795-d8401f031bc9.png",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 295,
+       "value_score": 47,
+       "price_vs_area_pct": 2,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.8 mi)"
+     }
+    ],
+    "why_points": 5,
+    "kind": "Poplar Beach Residence: Walk to Beach & Downtown",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 49,
+    "value_score": 47,
+    "nightly": 295,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
       0,
       0,
       0,
@@ -37030,28 +38688,28 @@
     }
    },
    {
-    "drive_hours": 0.8,
-    "lat": 38.0965,
-    "lon": -122.8561,
-    "id": "23304252",
-    "name": "Meet the Ruby",
-    "title": "Meet the Ruby",
-    "description": "Retro RV with a fire pit near downtown",
-    "link": "https://www.airbnb.com/rooms/23304252",
-    "rating": 4.96,
+    "drive_hours": 0.3,
+    "lat": 37.86296,
+    "lon": -122.57614,
+    "id": "5364655",
+    "name": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
+    "title": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
+    "description": "Ocean views from bed at Muir Beach",
+    "link": "https://www.airbnb.com/rooms/5364655",
+    "rating": 4.89,
     "reviews": 0,
     "guest_favorite": true,
     "bedrooms": null,
-    "beds": 3,
-    "image": "https://a0.muscache.com/im/pictures/26369572-2c25-4441-883d-00fe7e3cb386.jpg",
-    "area": "Point Reyes and Inverness",
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/86e920ab-9b36-4037-8c62-d5ecab229707.jpg",
+    "area": "Stinson, Bolinas, Muir Beach",
     "seen": "2026-12-10",
     "by_group": {
      "two": {
       "planned": {
-       "nightly": 199,
-       "value_score": 62,
-       "price_vs_area_pct": -14,
+       "nightly": 298,
+       "value_score": 41,
+       "price_vs_area_pct": 11,
        "check_in": "2027-01-15",
        "checked": "2026-12-10"
       }
@@ -37060,65 +38718,74 @@
     "area_category": "ocean",
     "why": [
      {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
       "kind": "town",
-      "text": "Walk to Inverness (0.3 mi)"
+      "text": "Walk to Muir Beach (0.3 mi)"
      },
      {
       "kind": "park",
-      "text": "In Point Reyes National Seashore"
+      "text": "Near Mount Tamalpais State Park"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"views\"), and the map agrees"
      }
     ],
-    "why_points": 5,
-    "kind": "Meet the Ruby",
+    "why_points": 10,
+    "kind": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
     "unusual": false,
     "comfort": false,
     "categories": [
-     "adventure"
+     "adventure",
+     "ocean"
     ],
     "standout_score": 48,
-    "value_score": 62,
-    "nightly": 199,
+    "value_score": 41,
+    "nightly": 298,
     "curated": false,
     "weather": {
      "hi": [
-      58,
-      57,
-      57,
-      60,
-      64,
-      66,
-      69,
-      71,
-      71,
-      71,
-      63,
-      60
-     ],
-     "lo": [
-      46,
-      44,
-      46,
-      47,
-      50,
-      51,
-      54,
+      56,
       55,
       56,
-      54,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
       50,
-      48
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
      ],
      "wet": [
-      9,
+      10,
       11,
       15,
-      5,
+      4,
       3,
-      1,
       0,
-      1,
-      2,
-      5,
+      0,
+      0,
+      3,
+      6,
       9,
       11
      ],
@@ -37603,6 +39270,133 @@
     }
    },
    {
+    "drive_hours": 0.4,
+    "lat": 37.90653,
+    "lon": -122.64968,
+    "id": "3540774",
+    "name": "Little Cabin-Big View",
+    "title": "Little Cabin-Big View",
+    "description": "Coastal cabin with sweeping ocean views",
+    "link": "https://www.airbnb.com/rooms/3540774",
+    "rating": 4.86,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/2af75ef9-c032-4352-a6fb-04f581ab41b7.jpg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 255,
+       "value_score": 54,
+       "price_vs_area_pct": -5,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      },
+      "last_minute": {
+       "nightly": 244,
+       "value_score": 61,
+       "price_vs_area_pct": -9,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10",
+       "discount_pct": 4,
+       "deal": false
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Stinson Beach (0.5 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"view\"), and the map agrees"
+     }
+    ],
+    "why_points": 10,
+    "kind": "Little Cabin-Big View",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 47,
+    "value_score": 54,
+    "nightly": 255,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "44665671",
     "name": "Bayview Cottage",
     "title": "Bayview Cottage",
@@ -37826,224 +39620,6 @@
     }
    },
    {
-    "drive_hours": 0.4,
-    "lat": 37.90061,
-    "lon": -122.69921,
-    "id": "983320283789227621",
-    "name": "The Biggest, Little, Surf Cabin",
-    "title": "The Biggest, Little, Surf Cabin",
-    "description": "Bolinas surf cabin one block from ocean",
-    "link": "https://www.airbnb.com/rooms/983320283789227621",
-    "rating": 4.96,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 4,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-983320283789227621/original/52322fed-53c3-4ca3-b635-903388c353a2.jpeg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 342,
-       "value_score": 30,
-       "price_vs_area_pct": 27,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Bolinas (0.9 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "Near Point Reyes National Seashore"
-     }
-    ],
-    "why_points": 5,
-    "kind": "The Biggest, Little, Surf Cabin",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 46,
-    "value_score": 30,
-    "nightly": 342,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.4,
-    "lat": 37.90823,
-    "lon": -122.70399,
-    "id": "30369888",
-    "name": "Gallery Photographica (self check in/scenic views)",
-    "title": "Gallery Photographica (self check in/scenic views)",
-    "description": "Ocean views, beach access, and private deck",
-    "link": "https://www.airbnb.com/rooms/30369888",
-    "rating": 4.91,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-30369888/original/84bc4c59-27a3-487c-8ecc-2de8e1db2faa.jpeg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 204,
-       "value_score": 79,
-       "price_vs_area_pct": -24,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Bolinas (1.0 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "In Point Reyes National Seashore"
-     }
-    ],
-    "why_points": 5,
-    "kind": "Gallery Photographica (self check in/scenic views)",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 46,
-    "value_score": 79,
-    "nightly": 204,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
     "drive_hours": 2.2,
     "lat": 38.78826,
     "lon": -123.52844,
@@ -38154,224 +39730,6 @@
       0,
       1,
       2,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.8,
-    "lat": 38.0971,
-    "lon": -122.8594,
-    "id": "1466078",
-    "name": "Hideaway  in Inverness  !",
-    "title": "Hideaway  in Inverness  !",
-    "description": "Fire pit and a 5-minute walk downtown",
-    "link": "https://www.airbnb.com/rooms/1466078",
-    "rating": 4.91,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 3,
-    "image": "https://a0.muscache.com/im/pictures/87d48a04-e565-4844-b43f-5aa629ef7ba3.jpg",
-    "area": "Point Reyes and Inverness",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 178,
-       "value_score": 70,
-       "price_vs_area_pct": -23,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Inverness (0.3 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "In Point Reyes National Seashore"
-     }
-    ],
-    "why_points": 5,
-    "kind": "Hideaway",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 45,
-    "value_score": 70,
-    "nightly": 178,
-    "curated": false,
-    "weather": {
-     "hi": [
-      58,
-      57,
-      57,
-      60,
-      64,
-      66,
-      69,
-      71,
-      71,
-      71,
-      63,
-      60
-     ],
-     "lo": [
-      46,
-      44,
-      46,
-      47,
-      50,
-      51,
-      54,
-      55,
-      56,
-      54,
-      50,
-      48
-     ],
-     "wet": [
-      9,
-      11,
-      15,
-      5,
-      3,
-      1,
-      0,
-      1,
-      2,
-      5,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.4,
-    "lat": 37.8989,
-    "lon": -122.63853,
-    "id": "54058030",
-    "name": "Sunrise Beach Retreat",
-    "title": "Sunrise Beach Retreat",
-    "description": "Stinson Beach village, near trails",
-    "link": "https://www.airbnb.com/rooms/54058030",
-    "rating": 4.93,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-54058030/original/79bec052-338e-4f2e-8d78-7b3241f1b067.jpeg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 348,
-       "value_score": 29,
-       "price_vs_area_pct": 30,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Stinson Beach (0.3 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "In Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 5,
-    "kind": "Sunrise Beach Retreat",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 44,
-    "value_score": 29,
-    "nightly": 348,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -38616,115 +39974,6 @@
     }
    },
    {
-    "drive_hours": 0.3,
-    "lat": 37.86296,
-    "lon": -122.57614,
-    "id": "5364655",
-    "name": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
-    "title": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
-    "description": "Ocean views from bed at Muir Beach",
-    "link": "https://www.airbnb.com/rooms/5364655",
-    "rating": 4.89,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/86e920ab-9b36-4037-8c62-d5ecab229707.jpg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 298,
-       "value_score": 41,
-       "price_vs_area_pct": 11,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Muir Beach (0.3 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "Near Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 5,
-    "kind": "The Love Shack @ Muir Beach/Ocean & Mountain Views",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 43,
-    "value_score": 41,
-    "nightly": 298,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
     "id": "24683",
     "name": "Berry Patch Cottage - Point Reyes",
     "title": "Berry Patch Cottage - Point Reyes",
@@ -38814,124 +40063,6 @@
       1,
       2,
       5,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.4,
-    "lat": 37.90653,
-    "lon": -122.64968,
-    "id": "3540774",
-    "name": "Little Cabin-Big View",
-    "title": "Little Cabin-Big View",
-    "description": "Coastal cabin with sweeping ocean views",
-    "link": "https://www.airbnb.com/rooms/3540774",
-    "rating": 4.86,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/2af75ef9-c032-4352-a6fb-04f581ab41b7.jpg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 255,
-       "value_score": 54,
-       "price_vs_area_pct": -5,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      },
-      "last_minute": {
-       "nightly": 244,
-       "value_score": 61,
-       "price_vs_area_pct": -9,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10",
-       "discount_pct": 4,
-       "deal": false
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Stinson Beach (0.5 mi)"
-     },
-     {
-      "kind": "park",
-      "text": "In Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 5,
-    "kind": "Little Cabin-Big View",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 42,
-    "value_score": 54,
-    "nightly": 255,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
       9,
       11
      ],
@@ -39188,6 +40319,233 @@
     }
    },
    {
+    "drive_hours": 0.5,
+    "lat": 37.45408,
+    "lon": -122.43539,
+    "id": "4288187",
+    "name": "Small Beach Cottage Near the Coastal Trail",
+    "title": "Small Beach Cottage Near the Coastal Trail",
+    "description": "A former speakeasy, 700 yards from beach",
+    "link": "https://www.airbnb.com/rooms/4288187",
+    "rating": 4.86,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-4288187/original/a6b9626d-9d42-48cd-b645-8502fc7efa4a.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 330,
+       "value_score": 36,
+       "price_vs_area_pct": 14,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      },
+      "last_minute": {
+       "nightly": 284,
+       "value_score": 54,
+       "price_vs_area_pct": 0,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10",
+       "discount_pct": 14,
+       "deal": false
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.7 mi)"
+     }
+    ],
+    "why_points": 5,
+    "kind": "Small Beach Cottage Near the Coastal Trail",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 41,
+    "value_score": 36,
+    "nightly": 330,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.459,
+    "lon": -122.435,
+    "id": "1175670033621939713",
+    "name": "Modern Farmhouse close to beach/town.",
+    "title": "Modern Farmhouse close to beach/town.",
+    "description": "Modern farmhouse with a brick patio",
+    "link": "https://www.airbnb.com/rooms/1175670033621939713",
+    "rating": 4.88,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1175670033621939713/original/523dce3f-1e7c-4c63-b43b-b9a51ab24f46.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 384,
+       "value_score": 21,
+       "price_vs_area_pct": 33,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Half Moon Bay (0.5 mi)"
+     }
+    ],
+    "why_points": 5,
+    "kind": "Modern Farmhouse close to beach/town.",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 41,
+    "value_score": 21,
+    "nightly": 384,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "1450352848928556023",
     "name": "Close to Mendocino-Pet Friendly/Redwoods/Ocean",
     "title": "Close to Mendocino-Pet Friendly/Redwoods/Ocean",
@@ -39288,6 +40646,363 @@
       0,
       2,
       3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.3,
+    "lat": 37.90524,
+    "lon": -122.56839,
+    "id": "1013317274769442790",
+    "name": "Cottage in Mt. Tam & Muir Woods",
+    "title": "Cottage in Mt. Tam & Muir Woods",
+    "description": "On Mt. Tam, 1 min to Muir Woods trail",
+    "link": "https://www.airbnb.com/rooms/1013317274769442790",
+    "rating": 4.95,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/7c005594-3e8f-4525-bd5c-e7b65fcbc208.jpg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 268,
+       "value_score": 50,
+       "price_vs_area_pct": 0,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      },
+      "last_minute": {
+       "nightly": 268,
+       "value_score": 52,
+       "price_vs_area_pct": 0,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10",
+       "discount_pct": 0,
+       "deal": false
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 340 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Muir Beach 3 mi"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     }
+    ],
+    "why_points": 4,
+    "kind": "Cottage",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure"
+    ],
+    "standout_score": 39,
+    "value_score": 50,
+    "nightly": 268,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.3,
+    "lat": 37.89989,
+    "lon": -122.56161,
+    "id": "632692877505278565",
+    "name": "Private cottage steps from Muir Woods",
+    "title": "Private cottage steps from Muir Woods",
+    "description": "Private cottage steps from Muir Woods",
+    "link": "https://www.airbnb.com/rooms/632692877505278565",
+    "rating": 4.92,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-632692877505278565/original/4d436607-05a7-44e0-831e-a90854434a7f.jpeg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 223,
+       "value_score": 65,
+       "price_vs_area_pct": -17,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      },
+      "last_minute": {
+       "nightly": 232,
+       "value_score": 66,
+       "price_vs_area_pct": -13,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10",
+       "discount_pct": -4,
+       "deal": false
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 360 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Muir Beach 3 mi"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     }
+    ],
+    "why_points": 4,
+    "kind": "Private cottage steps from Muir Woods",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure"
+    ],
+    "standout_score": 39,
+    "value_score": 65,
+    "nightly": 223,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.3,
+    "lat": 37.89986,
+    "lon": -122.56608,
+    "id": "16532973",
+    "name": "Dreamy, Modern Airstream Retreat near Muir Woods",
+    "title": "Dreamy, Modern Airstream Retreat near Muir Woods",
+    "description": "Modern Airstream with a private ipe deck",
+    "link": "https://www.airbnb.com/rooms/16532973",
+    "rating": 4.92,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/81d6ea87-5bc7-4083-a692-8f69ba1bc68e.jpg",
+    "area": "Stinson, Bolinas, Muir Beach",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 244,
+       "value_score": 61,
+       "price_vs_area_pct": -9,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 470 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Muir Beach 3 mi"
+     },
+     {
+      "kind": "park",
+      "text": "In Mount Tamalpais State Park"
+     }
+    ],
+    "why_points": 4,
+    "kind": "Dreamy, Modern Airstream Retreat near Muir Woods",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure"
+    ],
+    "standout_score": 38,
+    "value_score": 61,
+    "nightly": 244,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      55,
+      56,
+      60,
+      64,
+      67,
+      71,
+      73,
+      71,
+      70,
+      61,
+      56
+     ],
+     "lo": [
+      44,
+      43,
+      44,
+      45,
+      49,
+      50,
+      53,
+      54,
+      54,
+      53,
+      48,
+      46
+     ],
+     "wet": [
+      10,
+      11,
+      15,
+      4,
+      3,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -39748,6 +41463,113 @@
     }
    },
    {
+    "drive_hours": 0.5,
+    "lat": 37.45473,
+    "lon": -122.34133,
+    "id": "1202173444685582695",
+    "name": "Tent 01 - Cosy forest w/ ocean view",
+    "title": "Tent 01 - Cosy forest w/ ocean view",
+    "description": "Ocean views, wood stove, and private bath",
+    "link": "https://www.airbnb.com/rooms/1202173444685582695",
+    "rating": 5.0,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTIwMjE3MzQ0NDY4NTU4MjY5NQ%3D%3D/original/d523f5a8-1e7d-4b3f-80a4-632e7541d649.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 210,
+       "value_score": 80,
+       "price_vs_area_pct": -27,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 540 ft above the land around"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"ocean view\"), and the map agrees"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Tent 01 - Cosy forest w/ ocean view",
+    "unusual": false,
+    "comfort": false,
+    "categories": [],
+    "standout_score": 37,
+    "value_score": 80,
+    "nightly": 210,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "1503031962763341576",
     "name": "Coastal Redwood Bliss | Little River",
     "title": "Coastal Redwood Bliss | Little River",
@@ -40074,109 +41896,6 @@
       0,
       2,
       3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.5,
-    "lat": 37.46646,
-    "lon": -122.44311,
-    "id": "41006901",
-    "name": "Steps to Beach Ocean Retreat / Private Entrance 2",
-    "title": "Steps to Beach Ocean Retreat / Private Entrance 2",
-    "description": "Steps to the beach, with ocean views",
-    "link": "https://www.airbnb.com/rooms/41006901",
-    "rating": 4.99,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-41006901/original/8aefefdd-0880-49c1-ab52-1e9d2b814cff.jpeg",
-    "area": "Half Moon Bay and Pescadero",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 240,
-       "value_score": 67,
-       "price_vs_area_pct": -17,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.8 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Steps to Beach Ocean Retreat / Private Entrance 2",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 36,
-    "value_score": 67,
-    "nightly": 240,
-    "curated": false,
-    "weather": {
-     "hi": [
-      57,
-      57,
-      56,
-      59,
-      61,
-      64,
-      68,
-      69,
-      69,
-      70,
-      63,
-      61
-     ],
-     "lo": [
-      44,
-      42,
-      44,
-      45,
-      47,
-      49,
-      52,
-      54,
-      54,
-      52,
-      47,
-      46
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      5,
-      4,
-      1,
-      1,
-      2,
-      3,
-      4,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      1,
-      0,
       0,
       0,
       0,
@@ -40758,27 +42477,27 @@
    },
    {
     "drive_hours": 0.5,
-    "lat": 37.45359,
-    "lon": -122.43497,
-    "id": "1646712371405407804",
-    "name": "Poplar Beach Residence: Walk to Beach & Downtown",
-    "title": "Poplar Beach Residence: Walk to Beach & Downtown",
-    "description": "Architect-designed, with a private patio",
-    "link": "https://www.airbnb.com/rooms/1646712371405407804",
-    "rating": 5.0,
+    "lat": 37.45564,
+    "lon": -122.34177,
+    "id": "1233508088158446851",
+    "name": "Tent 03 - Overlook w/ocean view",
+    "title": "Tent 03 - Overlook w/ocean view",
+    "description": "Ocean views, private deck, and fire pit",
+    "link": "https://www.airbnb.com/rooms/1233508088158446851",
+    "rating": 4.98,
     "reviews": 0,
     "guest_favorite": true,
     "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1646712371405407804/original/b353b25d-5c53-47c4-b795-d8401f031bc9.png",
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1233508088158446851/original/f6726036-ad0c-42b2-b7f5-cddabae4f2a7.jpeg",
     "area": "Half Moon Bay and Pescadero",
     "seen": "2026-12-10",
     "by_group": {
      "two": {
       "planned": {
-       "nightly": 295,
-       "value_score": 47,
-       "price_vs_area_pct": 2,
+       "nightly": 230,
+       "value_score": 71,
+       "price_vs_area_pct": -21,
        "check_in": "2027-01-15",
        "checked": "2026-12-10"
       }
@@ -40787,18 +42506,22 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.8 mi)"
+      "kind": "hill",
+      "text": "On a hill, 530 ft above the land around"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"overlook\"), and the map agrees"
      }
     ],
     "why_points": 3,
-    "kind": "Poplar Beach Residence: Walk to Beach & Downtown",
+    "kind": "Tent 03 - Overlook w/ocean view",
     "unusual": false,
     "comfort": false,
     "categories": [],
     "standout_score": 35,
-    "value_score": 47,
-    "nightly": 295,
+    "value_score": 71,
+    "nightly": 230,
     "curated": false,
     "weather": {
      "hi": [
@@ -40964,6 +42687,122 @@
      "snow": [
       0,
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 0.5,
+    "lat": 37.45395,
+    "lon": -122.34129,
+    "id": "1201837416833902163",
+    "name": "Tent 02 - In-tree w/ocean view",
+    "title": "Tent 02 - In-tree w/ocean view",
+    "description": "Safari tent with ocean views in-tree",
+    "link": "https://www.airbnb.com/rooms/1201837416833902163",
+    "rating": 4.96,
+    "reviews": 0,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1201837416833902163/original/5cd03625-9aac-46d6-8bbd-e81105141204.jpeg",
+    "area": "Half Moon Bay and Pescadero",
+    "seen": "2026-12-10",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 234,
+       "value_score": 69,
+       "price_vs_area_pct": -19,
+       "check_in": "2027-01-15",
+       "checked": "2026-12-10"
+      },
+      "last_minute": {
+       "nightly": 230,
+       "value_score": 74,
+       "price_vs_area_pct": -19,
+       "check_in": "2026-12-18",
+       "checked": "2026-12-10",
+       "discount_pct": 2,
+       "deal": false
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 480 ft above the land around"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"ocean view\"), and the map agrees"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Tent 02 - In-tree w/ocean view",
+    "unusual": false,
+    "comfort": false,
+    "categories": [],
+    "standout_score": 34,
+    "value_score": 69,
+    "nightly": 234,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      57,
+      56,
+      59,
+      61,
+      64,
+      68,
+      69,
+      69,
+      70,
+      63,
+      61
+     ],
+     "lo": [
+      44,
+      42,
+      44,
+      45,
+      47,
+      49,
+      52,
+      54,
+      54,
+      52,
+      47,
+      46
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      5,
+      4,
+      1,
+      1,
+      2,
+      3,
+      4,
+      9,
+      11
+     ],
+     "snow": [
+      0,
+      1,
       0,
       0,
       0,
@@ -41626,212 +43465,6 @@
     }
    },
    {
-    "drive_hours": 0.5,
-    "lat": 37.46121,
-    "lon": -122.44042,
-    "id": "22960649",
-    "name": "Modern Coastal Retreat Near Beach & Downtown",
-    "title": "Modern Coastal Retreat Near Beach & Downtown",
-    "description": "Modern coastal retreat, 5 min to the beach",
-    "link": "https://www.airbnb.com/rooms/22960649",
-    "rating": 4.98,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/c870b420-341b-42d8-a448-bbc113fce56d.jpg",
-    "area": "Half Moon Bay and Pescadero",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 348,
-       "value_score": 31,
-       "price_vs_area_pct": 20,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.7 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Modern Coastal Retreat Near Beach & Downtown",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 33,
-    "value_score": 31,
-    "nightly": 348,
-    "curated": false,
-    "weather": {
-     "hi": [
-      57,
-      57,
-      56,
-      59,
-      61,
-      64,
-      68,
-      69,
-      69,
-      70,
-      63,
-      61
-     ],
-     "lo": [
-      44,
-      42,
-      44,
-      45,
-      47,
-      49,
-      52,
-      54,
-      54,
-      52,
-      47,
-      46
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      5,
-      4,
-      1,
-      1,
-      2,
-      3,
-      4,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.5,
-    "lat": 37.46468,
-    "lon": -122.44441,
-    "id": "38676567",
-    "name": "Steps to Beach Ocean Retreat / Private Entrance 4",
-    "title": "Steps to Beach Ocean Retreat / Private Entrance 4",
-    "description": "Steps to the beach, with ocean views",
-    "link": "https://www.airbnb.com/rooms/38676567",
-    "rating": 4.96,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-38676567/original/1a1d5448-591b-406e-9fac-8fe7594c271e.jpeg",
-    "area": "Half Moon Bay and Pescadero",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 266,
-       "value_score": 57,
-       "price_vs_area_pct": -8,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.9 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Steps to Beach Ocean Retreat / Private Entrance 4",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 33,
-    "value_score": 57,
-    "nightly": 266,
-    "curated": false,
-    "weather": {
-     "hi": [
-      57,
-      57,
-      56,
-      59,
-      61,
-      64,
-      68,
-      69,
-      69,
-      70,
-      63,
-      61
-     ],
-     "lo": [
-      44,
-      42,
-      44,
-      45,
-      47,
-      49,
-      52,
-      54,
-      54,
-      52,
-      47,
-      46
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      5,
-      4,
-      1,
-      1,
-      2,
-      3,
-      4,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
     "id": "5805327",
     "name": "Mendocino Redwoods Cabin w/ Trail to Stream",
     "title": "Mendocino Redwoods Cabin w/ Trail to Stream",
@@ -42046,345 +43679,6 @@
       0,
       2,
       3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.3,
-    "lat": 37.90524,
-    "lon": -122.56839,
-    "id": "1013317274769442790",
-    "name": "Cottage in Mt. Tam & Muir Woods",
-    "title": "Cottage in Mt. Tam & Muir Woods",
-    "description": "On Mt. Tam, 1 min to Muir Woods trail",
-    "link": "https://www.airbnb.com/rooms/1013317274769442790",
-    "rating": 4.95,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/7c005594-3e8f-4525-bd5c-e7b65fcbc208.jpg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 268,
-       "value_score": 50,
-       "price_vs_area_pct": 0,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      },
-      "last_minute": {
-       "nightly": 268,
-       "value_score": 52,
-       "price_vs_area_pct": 0,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10",
-       "discount_pct": 0,
-       "deal": false
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Muir Beach 3 mi"
-     },
-     {
-      "kind": "park",
-      "text": "In Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Cottage",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 32,
-    "value_score": 50,
-    "nightly": 268,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.3,
-    "lat": 37.89989,
-    "lon": -122.56161,
-    "id": "632692877505278565",
-    "name": "Private cottage steps from Muir Woods",
-    "title": "Private cottage steps from Muir Woods",
-    "description": "Private cottage steps from Muir Woods",
-    "link": "https://www.airbnb.com/rooms/632692877505278565",
-    "rating": 4.92,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-632692877505278565/original/4d436607-05a7-44e0-831e-a90854434a7f.jpeg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 223,
-       "value_score": 65,
-       "price_vs_area_pct": -17,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      },
-      "last_minute": {
-       "nightly": 232,
-       "value_score": 66,
-       "price_vs_area_pct": -13,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10",
-       "discount_pct": -4,
-       "deal": false
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Muir Beach 3 mi"
-     },
-     {
-      "kind": "park",
-      "text": "In Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Private cottage steps from Muir Woods",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 32,
-    "value_score": 65,
-    "nightly": 223,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.5,
-    "lat": 37.4596,
-    "lon": -122.4395,
-    "id": "50681243",
-    "name": "Half Moon Bay Coastal Suite-Short Walk to Beach",
-    "title": "Half Moon Bay Coastal Suite-Short Walk to Beach",
-    "description": "Coastal suite with a private patio",
-    "link": "https://www.airbnb.com/rooms/50681243",
-    "rating": 4.95,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50681243/original/69378395-8620-4f16-a880-2bc82fa88571.jpeg",
-    "area": "Half Moon Bay and Pescadero",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 284,
-       "value_score": 51,
-       "price_vs_area_pct": -2,
-       "check_in": "2027-01-15",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.7 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Half Moon Bay Coastal Suite-Short Walk to Beach",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 32,
-    "value_score": 51,
-    "nightly": 284,
-    "curated": false,
-    "weather": {
-     "hi": [
-      57,
-      57,
-      56,
-      59,
-      61,
-      64,
-      68,
-      69,
-      69,
-      70,
-      63,
-      61
-     ],
-     "lo": [
-      44,
-      42,
-      44,
-      45,
-      47,
-      49,
-      52,
-      54,
-      54,
-      52,
-      47,
-      46
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      5,
-      4,
-      1,
-      1,
-      2,
-      3,
-      4,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      1,
-      0,
       0,
       0,
       0,
@@ -42938,218 +44232,6 @@
      "snow": [
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.3,
-    "lat": 37.89986,
-    "lon": -122.56608,
-    "id": "16532973",
-    "name": "Dreamy, Modern Airstream Retreat near Muir Woods",
-    "title": "Dreamy, Modern Airstream Retreat near Muir Woods",
-    "description": "Modern Airstream with a private ipe deck",
-    "link": "https://www.airbnb.com/rooms/16532973",
-    "rating": 4.92,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/81d6ea87-5bc7-4083-a692-8f69ba1bc68e.jpg",
-    "area": "Stinson, Bolinas, Muir Beach",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 244,
-       "value_score": 61,
-       "price_vs_area_pct": -9,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Muir Beach 3 mi"
-     },
-     {
-      "kind": "park",
-      "text": "In Mount Tamalpais State Park"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Dreamy, Modern Airstream Retreat near Muir Woods",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 31,
-    "value_score": 61,
-    "nightly": 244,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      55,
-      56,
-      60,
-      64,
-      67,
-      71,
-      73,
-      71,
-      70,
-      61,
-      56
-     ],
-     "lo": [
-      44,
-      43,
-      44,
-      45,
-      49,
-      50,
-      53,
-      54,
-      54,
-      53,
-      48,
-      46
-     ],
-     "wet": [
-      10,
-      11,
-      15,
-      4,
-      3,
-      0,
-      0,
-      0,
-      3,
-      6,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 0.5,
-    "lat": 37.45435,
-    "lon": -122.43881,
-    "id": "51235556",
-    "name": "Boho beach bungalow- walk to Poplar Beach",
-    "title": "Boho beach bungalow- walk to Poplar Beach",
-    "description": "New bungalow with 12-foot bi-fold doors",
-    "link": "https://www.airbnb.com/rooms/51235556",
-    "rating": 4.91,
-    "reviews": 0,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51235556/original/25b1690c-b0d6-48f8-872f-6e521fef8f7e.jpeg",
-    "area": "Half Moon Bay and Pescadero",
-    "seen": "2026-12-10",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 259,
-       "value_score": 63,
-       "price_vs_area_pct": -9,
-       "check_in": "2026-12-18",
-       "checked": "2026-12-10"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Half Moon Bay (0.8 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Boho beach bungalow- walk to Poplar Beach",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 31,
-    "value_score": 63,
-    "nightly": 259,
-    "curated": false,
-    "weather": {
-     "hi": [
-      57,
-      57,
-      56,
-      59,
-      61,
-      64,
-      68,
-      69,
-      69,
-      70,
-      63,
-      61
-     ],
-     "lo": [
-      44,
-      42,
-      44,
-      45,
-      47,
-      49,
-      52,
-      54,
-      54,
-      52,
-      47,
-      46
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      5,
-      4,
-      1,
-      1,
-      2,
-      3,
-      4,
-      9,
-      11
-     ],
-     "snow": [
-      0,
-      1,
       0,
       0,
       0,
@@ -45409,6 +46491,6 @@
    "at": "2026-12-10T01:44:32+00:00"
   }
  ],
- "generated_at": "2026-12-10T05:38:22.018899+00:00",
+ "generated_at": "2026-12-10T16:00:17.373084+00:00",
  "home": "San Francisco"
 }
