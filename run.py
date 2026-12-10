@@ -10,7 +10,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from radar import airbnb, fares, feeds, flight_deals, stays, weather
+from radar import airbnb, alerts, fares, feeds, flight_deals, stays, weather
 from radar.common import ROOT, SITE_DATA, load_config, load_env, load_json, save_json
 
 OUT = SITE_DATA / "radar.json"
@@ -88,9 +88,14 @@ def main():
     radar["sources"]["weather"]["seconds"] = round(time.time() - started, 1)
     print(f"weather: {radar['sources']['weather']}", flush=True)
 
-    radar["fun_features"] = {
-        k: {"label": v["label"]} for k, v in config["airbnb"]["fun_features"].items()
-    }
+    try:
+        radar["alerts"], note = alerts.run(radar, config, env)
+        radar["sources"]["alerts"] = {"state": "ok", "note": note}
+    except Exception as err:
+        radar["alerts"] = previous.get("alerts", [])
+        radar["sources"]["alerts"] = {"state": "error", "note": str(err)[:300]}
+    print(f"alerts: {radar['sources']['alerts']}", flush=True)
+
     radar["generated_at"] = datetime.now(timezone.utc).isoformat()
     radar["home"] = config["home"]["name"]
     save_json(OUT, radar)

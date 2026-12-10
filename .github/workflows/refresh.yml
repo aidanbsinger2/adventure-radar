@@ -40,6 +40,7 @@ jobs:
       - name: Refresh data
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python run.py
 
       # The data folder holds price history, the SerpApi budget count, and

@@ -86,7 +86,7 @@ def load_env():
             env[key.strip()] = value.strip().strip('"').strip("'")
     # The process environment wins. The scheduled GitHub job has no .env file
     # and gets the key from a repository secret.
-    for key in set(env) | {"SERPAPI_KEY"}:
+    for key in set(env) | {"SERPAPI_KEY", "NTFY_TOPIC"}:
         if os.environ.get(key):
             env[key] = os.environ[key]
     return env

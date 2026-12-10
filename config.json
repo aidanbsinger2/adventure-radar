@@ -326,79 +326,56 @@
         "lon": -121.02
       }
     ],
-    "fun_features": {
-      "unusual": {
-        "label": "Unusual building",
-        "points": 3,
-        "words": [
-          "treehouse",
-          "tree house",
-          "dome",
-          "geodesic",
-          "a-frame",
-          "a frame",
-          "yurt",
-          "tower",
-          "lighthouse",
-          "houseboat",
-          "airstream",
-          "tiny house",
-          "tiny home",
-          "barn",
-          "silo",
-          "water tower",
-          "caboose",
-          "train car",
-          "lookout",
-          "windmill",
-          "schoolhouse",
-          "chapel",
-          "castle"
-        ]
-      },
-      "view": {
-        "label": "Big view",
-        "points": 2,
-        "words": [
-          "ocean view",
-          "ocean views",
-          "oceanfront",
-          "ocean front",
-          "bluff",
-          "cliff",
-          "panoramic",
-          "views",
-          "vista",
-          "ridge",
-          "lakefront",
-          "lake view",
-          "riverfront",
-          "river front",
-          "vineyard view",
-          "overlook",
-          "overlooking",
-          "mountain view"
-        ]
-      },
-      "comfort": {
-        "label": "Designed comfort",
-        "points": 2,
-        "words": [
-          "sauna",
-          "hot tub",
-          "hottub",
-          "cold plunge",
-          "soaking tub",
-          "cedar tub",
-          "outdoor tub",
-          "outdoor bath",
-          "onsen",
-          "outdoor shower",
-          "architect",
-          "architectural",
-          "architect-designed"
-        ]
-      }
+    "standout": {
+      "min_rating": 4.95,
+      "min_reviews": 150,
+      "unusual_min_rating": 4.85,
+      "unusual_min_reviews": 40,
+      "unusual_types": [
+        "treehouse",
+        "tiny home",
+        "dome",
+        "yurt",
+        "barn",
+        "tower",
+        "hut",
+        "tent",
+        "camper/rv",
+        "houseboat",
+        "boat",
+        "castle",
+        "lighthouse",
+        "earthen home",
+        "shipping container",
+        "train",
+        "windmill",
+        "cave",
+        "island",
+        "farm stay",
+        "bus",
+        "ranch"
+      ],
+      "comfort_words": [
+        "sauna",
+        "hot tub",
+        "hottub",
+        "cold plunge",
+        "soaking tub",
+        "cedar tub",
+        "outdoor tub",
+        "outdoor bath",
+        "onsen"
+      ],
+      "max_drive_hours": 4.2
     }
+  },
+  "alerts": {
+    "lookout_min_rating": 4.3,
+    "fare_below_usual": 0.3,
+    "anywhere_min_discount_pct": 60,
+    "anywhere_min_usual_price": 150,
+    "stay_last_minute_pct": 25,
+    "max_per_run": 6,
+    "show_days": 7
   }
 }

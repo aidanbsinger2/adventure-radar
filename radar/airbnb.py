@@ -5,9 +5,17 @@ the next areas). For each area the run sends:
 - one search per group size for a weekend about 5 weeks ahead ("planned"),
 - one search for the next weekend ("last minute"), for the groups that ask for it.
 
-Scores, computed inside one search result (same area, same dates, same group):
-- value: review-adjusted rating compared with the price of the other stays.
-- fun:   points for an unusual building, a big view, and designed comfort.
+The store keeps every stay that a search returned. The website shows only the
+stays that pass a high bar (see `standout` in config.json):
+- a very high rating with many reviews, or
+- an unusual property type (the type that Airbnb sets, for example Dome or
+  Tiny home) with a good rating.
+
+Numbers:
+- value score: review-adjusted rating compared with the price of the other
+  stays in the same search (same area, same dates, same group size).
+- standout score: rating that is pulled toward 4.8 when reviews are few, plus
+  points for an unusual type, a sauna or hot tub, and value.
 A stay that costs much less for the next weekend than for the planned
 weekend gets a last-minute deal flag.
 """
@@ -38,16 +46,6 @@ def _zscores(values):
         return [0.0] * len(values)
     mean, spread = statistics.mean(values), statistics.pstdev(values)
     return [(v - mean) / spread if spread else 0.0 for v in values]
-
-
-def _fun(text, features):
-    hits, points = [], 0
-    for key, feature in features.items():
-        words = sorted(feature["words"], key=len, reverse=True)
-        if re.search(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", text, re.I):
-            hits.append(key)
-            points += feature["points"]
-    return hits, points
 
 
 def _search(key, cfg, area, group, check_in, check_out):
@@ -93,8 +91,8 @@ def _search(key, cfg, area, group, check_in, check_out):
     return out
 
 
-def _score(batch, features):
-    """Add value and fun scores to one search result, in place."""
+def _value(batch):
+    """Add the value score to one search result, in place."""
     rated = [b["rating"] for b in batch if b["rating"]]
     area_mean = statistics.mean(rated) if rated else 4.8
     median_price = statistics.median(b["nightly"] for b in batch)
@@ -107,19 +105,58 @@ def _score(batch, features):
     for b, zq, zp in zip(batch, _zscores(quality), _zscores(price)):
         b["value_score"] = max(0, min(100, round(50 + 18 * (zq - zp))))
         b["price_vs_area_pct"] = round(100 * (b["nightly"] / median_price - 1))
-        b["fun"], b["fun_points"] = _fun(" ".join([b["name"], b["title"], b["description"]]), features)
-        if b["guest_favorite"]:
-            b["fun_points"] += 1
+
+
+def derive(x, cfg, order):
+    """Labels, the standout score, and the pass or fail of the bar for one stored stay.
+
+    Computed from stored fields at each run, so a change to config.json takes
+    effect without a new search. Returns None when the stay does not pass.
+    """
+    bar = cfg["standout"]
+    kind = (x.get("title") or "").split(" in ")[0].strip()
+    unusual = kind.lower() in bar["unusual_types"]
+    words = sorted(bar["comfort_words"], key=len, reverse=True)
+    text = " ".join([x.get("name", ""), x.get("description", "")])
+    comfort = bool(re.search(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", text, re.I))
+    rating, reviews = x.get("rating") or 0, x.get("reviews") or 0
+    passes = (rating >= bar["min_rating"] and reviews >= bar["min_reviews"]) or (
+        unusual and rating >= bar["unusual_min_rating"] and reviews >= bar["unusual_min_reviews"]
+    )
+    if not passes or not x.get("by_group"):
+        return None
+    if (x.get("drive_hours") or 0) > bar.get("max_drive_hours", 99):
+        return None  # the search area was wider than a weekend trip
+    first = next(x["by_group"][k] for k in order + list(x["by_group"]) if k in x["by_group"])
+    main = first.get("planned") or first.get("last_minute")
+    # Rating pulled toward 4.8 with the weight of 100 reviews, on a 0 to 60 scale.
+    adjusted = (reviews * rating + 100 * 4.8) / (reviews + 100)
+    score = 60 * max(0.0, min(1.0, (adjusted - 4.8) / 0.2))
+    score += 20 * unusual + 10 * comfort + 10 * main["value_score"] / 100
+    cats = {x.get("area_category", "")}
+    if unusual:
+        cats.add("quirky")
+    if comfort:
+        cats.add("relaxing")
+    return {
+        **x,
+        "kind": kind,
+        "unusual": unusual,
+        "comfort": comfort,
+        "categories": sorted(c for c in cats if c),
+        "standout_score": round(score),
+        "value_score": main["value_score"],
+        "nightly": main["nightly"],
+    }
 
 
 def fetch(config, env, seeds, force=False):
-    """Return (payload, status). The payload lists every stay seen in the last weeks."""
+    """Return (payload, status). The payload lists the stays that pass the bar."""
     cfg = config["airbnb"]
     key = env.get("SERPAPI_KEY", "").strip()
     store = load_json(STORE_FILE, {"listings": {}, "last_minute_log": []})
     state = load_json(STATE_FILE, {})
     now = datetime.now(timezone.utc)
-    status = None
 
     last = state.get("last_run")
     due = force or not last or now - datetime.fromisoformat(last) >= timedelta(hours=cfg["min_hours_between_runs"])
@@ -136,40 +173,46 @@ def fetch(config, env, seeds, force=False):
         if not ok:
             status = {"state": "cached", "note": note}
         else:
-            status = _run(config, key, store, areas, lm_groups, seeds)
+            status = _run(config, key, store, areas, lm_groups)
             save_json(
                 STATE_FILE,
                 {"last_run": now.isoformat(), "cursor": (cursor + cfg["areas_per_run"]) % len(cfg["areas"])},
             )
             save_json(STORE_FILE, store)
 
-    # Payload: stays seen in the last weeks, best first.
+    # Payload: stays seen in the last weeks that pass the bar, best first.
     cutoff = (date.today() - timedelta(days=KEEP_DAYS)).isoformat()
     order = [g["key"] for g in cfg["groups"]]
-    listings = []
+    area_cat = {a["name"]: a["category"] for a in cfg["areas"]}
+    seed_names = [re.sub(r"^the\s+", "", s["name"].lower()) for s in seeds]
+    listings, seen = [], 0
     for x in store["listings"].values():
-        if x.get("seen", "") < cutoff or not x.get("by_group"):
+        if x.get("seen", "") < cutoff:
             continue
-        first = next(x["by_group"][k] for k in order + list(x["by_group"]) if k in x["by_group"])
-        main = first.get("planned") or first.get("last_minute")
-        listings.append({**x, "value_score": main["value_score"], "nightly": main["nightly"]})
-    listings.sort(key=lambda x: -(x["value_score"] + 10 * x.get("fun_points", 0)))
-    log = store.get("last_minute_log", [])[-8:]
+        seen += 1
+        x["area_category"] = area_cat.get(x.get("area"), "")
+        item = derive(x, cfg, order)
+        if item:
+            item["curated"] = any(n in item["name"].lower() for n in seed_names)
+            listings.append(item)
+    listings.sort(key=lambda x: -x["standout_score"])
     payload = {
         "listings": listings,
-        "last_minute_log": log,
+        "seen": seen,
+        "last_minute_log": store.get("last_minute_log", [])[-8:],
         "groups": [{"key": g["key"], "label": g["label"]} for g in cfg["groups"]],
+        "bar": {k: cfg["standout"][k] for k in ("min_rating", "min_reviews")},
     }
+    if status["state"] in ("ok", "cached"):
+        status["note"] += f"; {len(listings)} of {seen} stays pass the bar"
     return payload, status
 
 
-def _run(config, key, store, areas, lm_groups, seeds):
+def _run(config, key, store, areas, lm_groups):
     cfg, home = config["airbnb"], config["home"]
-    features = cfg["fun_features"]
     today = date.today().isoformat()
     planned_in, planned_out = _weekend(cfg["planned_days_ahead"])
     lm_in, lm_out = _weekend(cfg["last_minute_days_ahead"])
-    seed_names = [re.sub(r"^the\s+", "", s["name"].lower()) for s in seeds]
     errors, found, ratios = [], 0, []
     before = serp.used()["stays"]
 
@@ -181,12 +224,6 @@ def _run(config, key, store, areas, lm_groups, seeds):
         if gps.get("latitude") is not None:
             dist = miles_between(home["lat"], home["lon"], gps["latitude"], gps["longitude"])
             entry["drive_hours"] = round(dist * 1.3 / 54, 1)
-        cats = {area["category"]}
-        if "unusual" in item["fun"]:
-            cats.add("quirky")
-        if "comfort" in item["fun"]:
-            cats.add("relaxing")
-        curated = any(n in item["name"].lower() for n in seed_names)
         price = {
             "nightly": item.pop("nightly"),
             "value_score": item.pop("value_score"),
@@ -195,13 +232,7 @@ def _run(config, key, store, areas, lm_groups, seeds):
             "checked": today,
         }
         entry.update(item)
-        entry.update(
-            area=area["name"],
-            categories=sorted(cats),
-            curated=curated,
-            fun_points=item["fun_points"] + (2 if curated else 0),
-            seen=today,
-        )
+        entry.update(area=area["name"], seen=today)
         slot = entry.setdefault("by_group", {}).setdefault(group["key"], {})
         slot[kind] = price
         store["listings"][item["id"]] = entry
@@ -215,7 +246,7 @@ def _run(config, key, store, areas, lm_groups, seeds):
                 errors.append(f"{area['name']} {group['key']}: {err}")
                 continue
             if batch:
-                _score(batch, features)
+                _value(batch)
                 for item in batch:
                     remember(item, area, group, "planned", planned_in)
                 found += len(batch)
@@ -227,7 +258,7 @@ def _run(config, key, store, areas, lm_groups, seeds):
                 errors.append(f"{area['name']} last minute: {err}")
                 continue
             if batch:
-                _score(batch, features)
+                _value(batch)
                 for item in batch:
                     slot = remember(item, area, group, "last_minute", lm_in)
                     planned, lm = slot.get("planned"), slot["last_minute"]

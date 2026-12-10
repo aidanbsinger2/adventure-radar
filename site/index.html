@@ -106,15 +106,17 @@
   <div class="sub" id="updated">Loading…</div>
 </header>
 <nav><div id="tabs">
-  <a href="#home" data-p="home">Radar hits</a>
+  <a href="#home" data-p="home">Radar</a>
   <a href="#flights" data-p="flights">Flights</a>
   <a href="#stays" data-p="stays">Unique stays</a>
   <a href="#inspiration" data-p="inspiration">Inspiration</a>
 </div></nav>
 <main>
   <div class="page" id="page-home">
-    <h2>Radar hits</h2>
-    <p class="hint">The rare items from all feeds: fresh cancellations, low home-city fares, and the largest discounts. The colored label is the usual weather at that place in the travel month.</p>
+    <h2>New alerts</h2>
+    <p class="hint">Rare items from the last 7 days: a lookout night that opened, a new low fare to a home city, a fare that is 60% or more below the usual fare, or a large last-minute price drop at a top stay.</p>
+    <div class="hits" id="alerts"></div>
+    <h3>Best on the radar now</h3>
     <div class="hits" id="hits"></div>
     <h3>Sections</h3>
     <div class="tiles" id="tiles"></div>
@@ -135,7 +137,7 @@
   </div>
   <div class="page" id="page-stays">
     <h2>Unique stays in Northern California</h2>
-    <p class="hint">Three sources: hand-picked stays from award lists, Airbnb guest favorites from a weekly search, and fire lookouts and cabins on Recreation.gov. The value score compares the review-adjusted rating of an Airbnb stay with the price of similar stays in the same area for the same weekend. A score of 50 is average.</p>
+    <p class="hint">Three sources: hand-picked stays that award lists and writers name, Airbnb stays that pass a high bar, and fire lookouts and cabins on Recreation.gov. The standout score of an Airbnb stay rises with a high rating from many reviews, an unusual property type, and a sauna or hot tub. The value score compares the stay with the price of similar stays in the same area for the same weekend, and 50 is average.</p>
     <div class="subtabs" id="stay-tabs">
       <button data-s="top">Top picks</button>
       <button data-s="ocean">Ocean</button>
@@ -239,22 +241,23 @@ function seedCard(s) {
     wxBlock(s.weather, nextMonth())));
 }
 const mainPrice = (x, group) => { const g = (x.by_group || {})[group] || {}; return g.planned || g.last_minute; };
-function airbnbCard(x, features, group) {
+function airbnbCard(x, group) {
   const g = x.by_group[group], lm = g.last_minute, plan = g.planned, main = plan || lm;
   const tags = [];
   if (lm && lm.deal) tags.push(el("span", { class: "tag hot" }, `Last-minute deal: ${money(lm.nightly)} on ${day(lm.check_in)} (${lm.discount_pct}% less)`));
-  tags.push(el("span", { class: "tag " + (main.value_score >= 80 ? "hot" : main.value_score >= 62 ? "good" : "") }, `Value ${main.value_score}`));
-  if (main.price_vs_area_pct <= -10) tags.push(el("span", { class: "tag good" }, `${-main.price_vs_area_pct}% below similar stays`));
-  if (x.guest_favorite) tags.push(el("span", { class: "tag" }, "Guest favorite"));
-  x.fun.forEach((f) => tags.push(el("span", { class: "tag blue" }, (features[f] || {}).label || f)));
+  tags.push(el("span", { class: "tag " + (x.standout_score >= 65 ? "hot" : "good") }, `Standout ${x.standout_score}`));
+  if (x.unusual) tags.push(el("span", { class: "tag blue" }, x.kind));
+  if (x.comfort) tags.push(el("span", { class: "tag blue" }, "Sauna or hot tub"));
+  tags.push(el("span", { class: "tag" }, `Value ${main.value_score}`));
+  if (main.price_vs_area_pct <= -10) tags.push(el("span", { class: "tag" }, `${-main.price_vs_area_pct}% below similar stays`));
   if (plan && lm && !lm.deal) tags.push(el("span", { class: "tag" }, `Also open ${day(lm.check_in)}: ${money(lm.nightly)}`));
   return el("div", { class: "card" },
     el("img", { src: x.image, alt: "" }),
     el("div", { class: "body" },
       el("a", { class: "title", href: x.link }, x.name),
-      el("div", { class: "meta" }, [x.area, x.bedrooms ? x.bedrooms + " bedroom" + (x.bedrooms > 1 ? "s" : "") : null, x.drive_hours ? "about " + x.drive_hours + " h drive" : null].filter(Boolean).join(" · ")),
+      el("div", { class: "meta" }, [x.unusual ? null : x.kind, x.area, x.bedrooms ? x.bedrooms + " bedroom" + (x.bedrooms > 1 ? "s" : "") : null, x.drive_hours ? "about " + x.drive_hours + " h drive" : null].filter(Boolean).join(" · ")),
       el("div", { class: "price" }, money(main.nightly), el("small", {}, `per night · 2 nights from ${day(main.check_in)}`)),
-      el("div", { class: "meta" }, x.rating ? `★ ${x.rating.toFixed(2)} (${x.reviews} reviews)` : "New stay, no rating"),
+      el("div", { class: "meta" }, `★ ${x.rating.toFixed(2)} · ${x.reviews} reviews`),
       el("div", { class: "tags" }, tags),
       wxBlock(x.weather, monthOf(main.check_in))));
 }
@@ -332,24 +335,27 @@ function render(r) {
   const anywhere = fares.anywhere || [];
   const stays = r.stays || [];
 
-  // Home: hits
+  // Home: alerts from the last days
+  const kindName = { lookout: "Stay", fare: "Flight", anywhere: "Flight", stay: "Stay" };
+  const alerts = r.alerts || [];
+  $("alerts").replaceChildren(...(alerts.length
+    ? alerts.map((a) => el("a", { class: "hit", href: a.link }, el("span", { class: "kind" }, kindName[a.kind] || "New"), el("div", { class: "d" }, el("b", {}, a.title), el("span", { class: "meta" }, `${a.detail} · found ${ago(a.at)}`))))
+    : [empty("No new alert in the last 7 days.")]));
+
+  // Home: the best standing items, one line each
   const hits = [];
-  stays.filter((s) => s.new_open.length).forEach((s) => hits.push(hit("Stay", `Just opened: ${s.name}`, `${s.new_open.slice(0, 3).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, s.weather, monthOf(s.new_open[0]))));
-  routes.forEach((x) => Object.entries(x.trips).forEach(([k, t]) => {
-    const o = t.options.find((p) => p.low);
-    if (o) hits.push(hit("Flight", `SFO to ${x.route} · ${KIND[k].toLowerCase()}`, `${day(o.outbound)} to ${day(o.return)} · ${Math.abs(o.vs_usual_pct)}% below the usual ${money(t.usual_price)}`, money(o.price), o.link, x.weather, monthOf(o.outbound)));
-  }));
-  r.flight_deals.filter((d) => d.home_city).forEach((d) => hits.push(hit("Flight", `Deal to ${d.destination}`, `${d.airline} · ${ago(d.published)} · ${d.source}`, money(d.price), d.link, d.weather, nextMonth())));
-  ["weekend", "week"].forEach((k) => anywhere.filter((d) => d.trip === k).slice(0, 3).forEach((d) => hits.push(hit("Flight", `${d.destination} · ${KIND[k].toLowerCase()}`, `${day(d.outbound)} to ${day(d.return)} · ${d.discount_pct}% below the usual ${money(d.usual_price)}${d.stops === 0 ? " · nonstop" : ""}`, money(d.price), d.link, d.weather, monthOf(d.outbound)))));
   const airList = (r.airbnb || {}).listings || [];
-  airList.forEach((x) => Object.values(x.by_group || {}).forEach((g) => {
-    const lm = g.last_minute;
-    if (lm && lm.deal) hits.push(hit("Stay", `Last-minute: ${x.name}`, `${x.area} · ${day(lm.check_in)} · ${lm.discount_pct}% less than a weekend 5 weeks ahead · per night`, money(lm.nightly), x.link, x.weather, monthOf(lm.check_in)));
-  }));
-  airList.slice(0, 3).forEach((x) => hits.push(hit("Stay", x.name, `${x.area} · value ${x.value_score} · ★ ${x.rating ? x.rating.toFixed(2) : "new"} (${x.reviews}) · per night`, money(x.nightly), x.link, x.weather, nextMonth())));
-  stays.filter((s) => !s.new_open.length && s.full_weekends.length && s.ratings >= 5 && s.rating >= 4.0).slice(0, 3)
+  stays.filter((s) => s.new_open.length).forEach((s) => hits.push(hit("Stay", `Just opened: ${s.name}`, `${s.new_open.slice(0, 3).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, s.weather, monthOf(s.new_open[0]))));
+  routes.forEach((x) => {
+    const [k, t] = Object.entries(x.trips).reduce((p, q) => (q[1].lowest_price < p[1].lowest_price ? q : p));
+    const o = t.options[0];
+    hits.push(hit("Flight", `SFO to ${x.route} · ${KIND[k].toLowerCase()}`, `${day(o.outbound)} to ${day(o.return)} · ${o.vs_usual_pct <= 0 ? Math.abs(o.vs_usual_pct) + "% below" : o.vs_usual_pct + "% above"} the usual ${money(t.usual_price)}`, money(o.price), o.link, x.weather, monthOf(o.outbound)));
+  });
+  anywhere.slice(0, 3).forEach((d) => hits.push(hit("Flight", `${d.destination} · ${KIND[d.trip].toLowerCase()}`, `${day(d.outbound)} to ${day(d.return)} · ${d.discount_pct}% below the usual ${money(d.usual_price)}${d.stops === 0 ? " · nonstop" : ""}`, money(d.price), d.link, d.weather, monthOf(d.outbound))));
+  airList.slice(0, 3).forEach((x) => hits.push(hit("Stay", x.name, `${x.unusual ? x.kind + " · " : ""}${x.area} · ★ ${x.rating.toFixed(2)} (${x.reviews}) · per night`, money(x.nightly), x.link, x.weather, nextMonth())));
+  stays.filter((s) => !s.new_open.length && s.full_weekends.length && s.ratings >= 5 && s.rating >= 4.0).slice(0, 2)
     .forEach((s) => hits.push(hit("Stay", s.name, `Open Fri+Sat ${day(s.full_weekends[0])} · ★ ${s.rating.toFixed(1)} · about ${s.drive_hours} h drive`, null, s.link, s.weather, stayMonth(s))));
-  $("hits").replaceChildren(...(hits.length ? hits : [empty("No rare items at this refresh.")]));
+  $("hits").replaceChildren(...(hits.length ? hits : [empty("No items at this refresh.")]));
 
   // Home: tiles and sources
   const openStays = stays.filter((s) => s.open_weekend_nights.length);
@@ -358,11 +364,11 @@ function render(r) {
     el("a", { class: "tile", href: "#flights" }, el("b", {}, lowest ? "from " + money(lowest) : r.flight_deals.length), el("span", { class: "meta" }, `${routes.length} home routes · ${anywhere.length} anywhere fares · ${r.flight_deals.length} curated deals`)),
     el("a", { class: "tile", href: "#stays" }, el("b", {}, (r.seed_stays || []).length + airList.length + stays.length), el("span", { class: "meta" }, `${(r.seed_stays || []).length} hand-picked · ${airList.length} Airbnb finds · ${openStays.length} of ${stays.length} lookouts and cabins open`)),
     el("a", { class: "tile", href: "#inspiration" }, el("b", {}, r.inspiration.filter((p) => p.norcal).length), el("span", { class: "meta" }, `Northern California posts of ${r.inspiration.length}`)));
-  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", weather: "Weather" };
+  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", weather: "Weather", alerts: "Alerts" };
   $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
 
   // Tab counts
-  const counts = { home: hits.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, inspiration: r.inspiration.length };
+  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, inspiration: r.inspiration.length };
   document.querySelectorAll("#tabs a").forEach((a) => { a.querySelector(".n")?.remove(); a.append(el("span", { class: "n" }, counts[a.dataset.p])); });
 
   // Flights
@@ -379,13 +385,12 @@ function render(r) {
   // Stays
   const air = r.airbnb || { listings: [], groups: [], last_minute_log: [] };
   const seeds = r.seed_stays || [];
-  const feats = r.fun_features || {};
-  const rank = (x) => mainPrice(x, stayGroup).value_score + 10 * x.fun_points;
+  const rank = (x) => x.standout_score;
   let stayCat = "top", stayGroup = (air.groups[0] || {}).key;
   const section = (title, cards, note) => cards.length ? [el("h3", {}, title), note && el("p", { class: "hint" }, note), el("div", { class: "grid" }, cards)] : [];
   const drawStays = () => {
     const mine = air.listings.filter((x) => mainPrice(x, stayGroup)).sort((p, q) => rank(q) - rank(p));
-    const card = (x) => airbnbCard(x, feats, stayGroup);
+    const card = (x) => airbnbCard(x, stayGroup);
     const isDeal = (x) => ((mainPrice(x, stayGroup) && x.by_group[stayGroup].last_minute) || {}).deal;
     const log = air.last_minute_log[air.last_minute_log.length - 1];
     const lmNote = log ? `At the last check, the next weekend was ${Math.abs(log.median_pct)}% ${log.median_pct <= 0 ? "cheaper" : "more expensive"} than a weekend 5 weeks ahead, for ${log.matched} stays that were open on the two dates.` : null;
@@ -395,14 +400,14 @@ function render(r) {
         section("Last-minute deals for the next weekend", mine.filter(isDeal).map(card)),
         lmNote ? [el("p", { class: "hint" }, lmNote)] : [],
         section("Just opened: lookouts and cabins", stays.filter((s) => s.new_open.length).map(stayCard)),
-        section("Best Airbnb finds by value and fun", mine.slice(0, 12).map(card)),
+        section("Best Airbnb stays", mine.slice(0, 12).map(card), air.bar ? `Only stays that pass the bar: a rating of ${air.bar.min_rating} or more with ${air.bar.min_reviews} or more reviews, or an unusual property type with a good rating. ${air.listings.length} of ${air.seen} stays from the search pass.` : null),
       ];
     } else if (stayCat === "lookouts") {
       parts = [section("Fire lookouts and Forest Service cabins", stays.map(stayCard), "Date chips are open Friday and Saturday nights.")];
     } else {
       parts = [
         section("Hand-picked", seeds.filter((s) => s.category === stayCat).map(seedCard)),
-        section("Airbnb finds", mine.filter((x) => x.categories.includes(stayCat)).slice(0, 18).map(card)),
+        section("Airbnb stays that pass the bar", mine.filter((x) => x.categories.includes(stayCat)).slice(0, 18).map(card)),
         ["adventure", "mountain"].includes(stayCat) ? section("Lookouts and cabins with an open weekend night", stays.filter((s) => s.open_weekend_nights.length).map(stayCard)) : [],
       ];
     }
