@@ -253,7 +253,12 @@ function seedCard(s) {
   return el("div", { class: "card" }, el("div", { class: "body" },
     el("a", { class: "title", href: s.link }, s.name),
     el("div", { class: "meta" }, `${s.kind} · ${s.town}${s.drive_hours ? " · about " + s.drive_hours + " h drive" : ""}`),
-    el("div", { class: "tags" }, el("span", { class: "tag good" }, "Hand-picked"), s.splurge && el("span", { class: "tag gold" }, "Splurge")),
+    s.why && el("div", {}, s.why),
+    el("div", { class: "tags" },
+      el("span", { class: "tag good" }, "Named by writers"),
+      s.price_hint && el("span", { class: "tag" }, `${s.price_hint} per night when written`),
+      s.splurge && el("span", { class: "tag gold" }, "Splurge"),
+      s.link_is_article && el("span", { class: "tag" }, "Link opens the article")),
     el("div", { class: "meta" }, "Named by: " + s.named_by),
     wxBlock(s.weather, nextMonth())));
 }
@@ -444,7 +449,7 @@ function render(r) {
       parts = [section("Fire lookouts and Forest Service cabins", stays.map(stayCard), "Date chips are open Friday and Saturday nights.")];
     } else {
       parts = [
-        section("Hand-picked", seeds.filter((s) => s.category === stayCat).map(seedCard)),
+        section("Named by writers and award lists", seeds.filter((s) => s.category === stayCat).map(seedCard)),
         section("Airbnb stays that pass the bar", mine.filter((x) => x.categories.includes(stayCat)).slice(0, 18).map(card)),
         ["adventure", "mountain"].includes(stayCat) ? section("Lookouts and cabins with an open weekend night", stays.filter((s) => s.open_weekend_nights.length).map(stayCard)) : [],
       ];
