@@ -8,22 +8,22 @@
   "events": {
    "state": "ok",
    "note": "Another Planet 98; 19hz 202; DoTheBay 116; Funcheap 22; Venues 493 (stopped early); Cafe du Nord ok",
-   "seconds": 49.4
+   "seconds": 50.7
   },
   "flight_deals": {
    "state": "ok",
    "note": "16 deals",
-   "seconds": 2.0
+   "seconds": 1.8
   },
   "inspiration": {
    "state": "ok",
    "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 6.0
+   "seconds": 5.4
   },
   "stays": {
    "state": "ok",
-   "note": "19 lookouts and cabins; 10 not refreshed (rate limit), last good data shown",
-   "seconds": 101.1
+   "note": "19 lookouts and cabins",
+   "seconds": 196.9
   },
   "fares": {
    "state": "cached",
@@ -38,7 +38,7 @@
   "weather": {
    "state": "ok",
    "note": "195 places with weather",
-   "seconds": 4.5
+   "seconds": 0.0
   },
   "alerts": {
    "state": "ok",
@@ -5922,7 +5922,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 881,
+    "popularity": 882,
     "link": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35224996/37ff2be6-3967-479d-b089-a02abe8afc58.jpg",
     "match": null
@@ -19620,7 +19620,7 @@
    "booked_pct": 40,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      37,
@@ -19718,7 +19718,7 @@
    "booked_pct": 11,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      51,
@@ -19809,7 +19809,7 @@
    "booked_pct": 12,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      54,
@@ -19969,7 +19969,7 @@
    "booked_pct": 93,
    "not_released": 148,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      50,
@@ -20209,7 +20209,7 @@
    "booked_pct": 80,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      44,
@@ -20289,7 +20289,7 @@
    "booked_pct": 55,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      36,
@@ -20369,7 +20369,7 @@
    "booked_pct": 60,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      38,
@@ -20609,7 +20609,7 @@
    "booked_pct": null,
    "not_released": 10,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      45,
@@ -20689,7 +20689,7 @@
    "booked_pct": null,
    "not_released": 0,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      37,
@@ -20929,7 +20929,7 @@
    "booked_pct": null,
    "not_released": 0,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      31,
@@ -47118,6 +47118,6 @@
    "at": "2026-12-10T01:44:32+00:00"
   }
  ],
- "generated_at": "2026-12-10T21:12:13.426938+00:00",
+ "generated_at": "2026-12-10T21:17:25.480781+00:00",
  "home": "San Francisco"
 }
