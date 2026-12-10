@@ -47,6 +47,17 @@ def taste_artists(config):
     return out
 
 
+def playlist_artists():
+    """Artists from the playlists of the account: the private file
+    taste_playlist_artists.txt and the TASTE_PLAYLIST_ARTISTS environment value."""
+    names = []
+    path = ROOT / "taste_playlist_artists.txt"
+    if path.exists():
+        names += path.read_text(encoding="utf-8").splitlines()
+    names += os.environ.get("TASTE_PLAYLIST_ARTISTS", "").splitlines()
+    return sorted({n.strip() for n in names if n.strip()})
+
+
 def taste_genres(config):
     """Genres from config.json, the private file taste_genres.txt, and the
     TASTE_GENRES environment value (one genre on each line)."""
@@ -66,9 +77,18 @@ class ArtistMatch:
     full entry of the lineup, or one full part of a title that lists artists.
     """
 
-    def __init__(self, names):
+    def __init__(self, names, wider=None):
+        self.wider = ArtistMatch(wider) if wider else None
         self.exact = {n.lower() for n in names}
         self.phrase = _matcher([n for n in names if " " in n.strip() and len(n) >= 6])
+
+    def level(self, title, lineup=()):
+        """"artist" for a core artist, "playlist" for a playlist artist, else None."""
+        if self.hit(title, lineup):
+            return "artist"
+        if self.wider and self.wider.hit(title, lineup):
+            return "playlist"
+        return None
 
     def hit(self, title, lineup=()):
         parts = re.split(r"\s*(?:,|\||&|\+|/|\(|\)| w/ | with | b2b | x | and |:| - | presents )\s*", title, flags=re.I)
@@ -97,8 +117,9 @@ def _another_planet(genres, artists):
         title = _clean((e.get("title") or {}).get("rendered"))
         venue = e.get("venue") or {}
         match = None
-        if artists.hit(title, lineup):
-            match = "artist"
+        match = artists.level(title, lineup)
+        if match:
+            pass
         elif genres & {t.lower() for t in tags}:
             match = "genre"
         out.append(
@@ -154,7 +175,7 @@ def _19hz(artists, days):
                 "free": price.lower().startswith("free"),
                 "age": row[6].strip(),
                 "link": link if link.startswith("http") else None,
-                "match": "artist" if artists.hit(row[1]) else None,
+                "match": artists.level(row[1]),
             }
         )
     return out
@@ -188,7 +209,7 @@ def _dothebay(artists, days):
                 "popularity": round(e.get("popularity") or 0),
                 "link": "https://dothebay.com" + (e.get("permalink") or ""),
                 "image": ((e.get("imagery") or {}).get("aws") or {}).get("cover_image_h_250_w_680"),
-                "match": "artist" if artists.hit(e.get("title") or "", lineup) else None,
+                "match": artists.level(e.get("title") or "", lineup),
             }
             if item["id"] not in best:  # keep the first day on which the event shows
                 best[item["id"]] = item
@@ -233,7 +254,8 @@ def fetch(config):
             notes.append(f"{name} failed: {str(err)[:80]}")
 
     names = taste_artists(config)
-    artists = ArtistMatch(names)
+    wider = playlist_artists()
+    artists = ArtistMatch(names, wider)
     genres = taste_genres(config)
     step("Another Planet", "announced", lambda: _another_planet(genres, artists))
     step("19hz", "electronic", lambda: _19hz(artists, cfg["electronic_days"]))
@@ -243,5 +265,5 @@ def fetch(config):
     payload["announced"].sort(key=lambda e: e.get("announced") or "", reverse=True)
     payload["electronic"].sort(key=lambda e: e["start"])
     payload["popular"].sort(key=lambda e: (e["start"][:10], -e["popularity"]))
-    payload["taste"] = {"artists": len(names), "genres": len(genres)}
+    payload["taste"] = {"artists": len(names), "playlist_artists": len(wider), "genres": len(genres)}
     return payload, "; ".join(notes)

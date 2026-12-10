@@ -5,3 +5,4 @@ __pycache__/
 *.tmp
 taste_artists.txt
 taste_genres.txt
+taste_playlist_artists.txt

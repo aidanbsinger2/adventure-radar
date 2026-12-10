@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Read your Spotify taste into taste_artists.txt and taste_genres.txt.
+"""Read your Spotify taste into taste_artists.txt, taste_playlist_artists.txt,
+and taste_genres.txt.
 
 Usage:  python3 spotify_taste.py <spotify client id>
 
@@ -209,16 +210,17 @@ def main():
         names += keep
     except Exception as err:
         print(f"Liked Songs: not read ({err})")
+    core = merge(HERE / "taste_artists.txt", names)
+    print(f"\ntaste_artists.txt now has {len(core)} core artists (top, followed, liked). These give phone alerts.")
     try:
         lists, read, refused = playlists(token)
         keep = [a for a, _ in lists.most_common()]
         print(f"Playlists: read {read} playlists, Spotify refused {refused}, {len(keep)} artists")
-        names += keep
+        more = merge(HERE / "taste_playlist_artists.txt", keep)
+        print(f"taste_playlist_artists.txt now has {len(more)} artists. These show on the page only.")
     except Exception as err:
         print(f"Playlists: not read ({err})")
 
-    artists = merge(HERE / "taste_artists.txt", names)
-    print(f"\ntaste_artists.txt now has {len(artists)} artists.")
     top_genres = [g for g, _ in genres.most_common(30)]
     if top_genres:
         all_genres = merge(HERE / "taste_genres.txt", top_genres)

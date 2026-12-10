@@ -338,7 +338,7 @@ function hit(kind, title, detail, big, link, w, m) {
 const clock = (s) => s && s.length > 10 ? asDate(s).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }).replace(":00", "") : "";
 function eventRow(e) {
   const tags = [];
-  if (e.match) tags.push(el("span", { class: "tag hot" }, e.match === "artist" ? "Your artist" : "Your genre"));
+  if (e.match) tags.push(el("span", { class: "tag " + (e.match === "genre" ? "" : "hot") }, e.match === "artist" ? "Your artist" : e.match === "playlist" ? "In your playlists" : "Your genre"));
   if (e.sold_out) tags.push(el("span", { class: "tag" }, "Sold out"));
   if (e.free) tags.push(el("span", { class: "tag good" }, "Free"));
   else if (e.price && e.price.length <= 22) tags.push(el("span", { class: "tag" }, e.price));
@@ -464,9 +464,10 @@ function render(r) {
   // Events
   const ev = r.events || {};
   const evAnnounced = ev.announced || [], evElectronic = ev.electronic || [], evPopular = ev.popular || [], evCheap = ev.cheap || [];
-  const forYou = [...evAnnounced, ...evElectronic, ...evPopular].filter((e) => e.match).sort((p, q) => (p.start < q.start ? -1 : 1));
+  const level = { artist: 0, playlist: 1, genre: 2 };
+  const forYou = [...evAnnounced, ...evElectronic, ...evPopular].filter((e) => e.match).sort((p, q) => level[p.match] - level[q.match] || (p.start < q.start ? -1 : 1));
   const evHints = {
-    you: `Shows by an artist on the taste list, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} artists and ${(ev.taste || {}).genres || 0} genres now.`,
+    you: `Shows by your Spotify artists, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} core artists (top, followed, and liked), ${(ev.taste || {}).playlist_artists || 0} playlist artists, and ${(ev.taste || {}).genres || 0} genres. Only a core artist gives a phone alert.`,
     announced: "The newest announcements for The Independent, Fox Theater, Greek Theatre, Bill Graham Civic, and other Another Planet venues, with the on-sale date.",
     popular: "The most popular events of each of the next 8 days on DoTheBay: music, comedy, arts, food, and film.",
     free: "Free events from the electronic music list and from DoTheBay, and new posts from Funcheap SF.",
