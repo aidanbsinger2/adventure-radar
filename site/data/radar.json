@@ -1,9 +1,14 @@
 {
  "sources": {
+  "weekend": {
+   "state": "ok",
+   "note": "forecast for 8 places, 2026-12-11 to 2026-12-13",
+   "seconds": 0.2
+  },
   "events": {
    "state": "ok",
    "note": "Another Planet 98; 19hz 183; DoTheBay 116; Funcheap 24; Venues 488 (stopped early); Cafe du Nord ok",
-   "seconds": 54.7
+   "seconds": 62.1
   },
   "flight_deals": {
    "state": "ok",
@@ -18,7 +23,7 @@
   "stays": {
    "state": "ok",
    "note": "19 lookouts and cabins",
-   "seconds": 191.9
+   "seconds": 198.4
   },
   "fares": {
    "state": "cached",
@@ -39,6 +44,280 @@
    "state": "ok",
    "note": "8 new; 8 phone notifications sent"
   }
+ },
+ "weekend": {
+  "friday": "2026-12-11",
+  "days": [
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "places": [
+   {
+    "name": "San Francisco",
+    "about": "Home",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 56,
+      "lo": 44,
+      "rain_pct": 22,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 57,
+      "lo": 47,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 56,
+      "lo": 48,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Point Reyes",
+    "about": "Coast, 1 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 55,
+      "lo": 42,
+      "rain_pct": 1,
+      "rain_in": 0.02,
+      "snow_in": 0,
+      "sky": "Drizzle"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 56,
+      "lo": 42,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 58,
+      "lo": 44,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Healdsburg",
+    "about": "Wine country, 1.5 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 54,
+      "lo": 39,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 58,
+      "lo": 37,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 57,
+      "lo": 39,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Santa Cruz",
+    "about": "Coast, 1.5 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 57,
+      "lo": 46,
+      "rain_pct": 3,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 57,
+      "lo": 48,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 61,
+      "lo": 47,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Mendocino",
+    "about": "Coast, 3 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 52,
+      "lo": 37,
+      "rain_pct": 29,
+      "rain_in": 0.02,
+      "snow_in": 0,
+      "sky": "Drizzle"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 53,
+      "lo": 32,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 57,
+      "lo": 37,
+      "rain_pct": 3,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Big Sur",
+    "about": "Coast, 3 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 57,
+      "lo": 45,
+      "rain_pct": 4,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 60,
+      "lo": 44,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 63,
+      "lo": 47,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Lake Tahoe",
+    "about": "Mountains, 3.5 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 35,
+      "lo": 22,
+      "rain_pct": 20,
+      "rain_in": 0.01,
+      "snow_in": 0.1,
+      "sky": "Snow"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 31,
+      "lo": 22,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 44,
+      "lo": 23,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   },
+   {
+    "name": "Yosemite Valley",
+    "about": "Mountains, 4 h",
+    "days": [
+     {
+      "date": "2026-12-11",
+      "hi": 47,
+      "lo": 36,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-12",
+      "hi": 47,
+      "lo": 33,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     },
+     {
+      "date": "2026-12-13",
+      "hi": 53,
+      "lo": 35,
+      "rain_pct": 0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "sky": "Cloudy"
+     }
+    ]
+   }
+  ]
  },
  "events": {
   "announced": [
@@ -5286,7 +5565,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1497,
+    "popularity": 1498,
     "link": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35523029/7f7d88ab-060d-4b5d-a472-a16e68489b49.jpg",
     "match": null
@@ -5304,7 +5583,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 855,
+    "popularity": 857,
     "link": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35224996/37ff2be6-3967-479d-b089-a02abe8afc58.jpg",
     "match": null
@@ -5376,7 +5655,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 147,
+    "popularity": 148,
     "link": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35764851/9b913ca3-4bce-412c-9abf-9bb7c90a001a.png",
     "match": null
@@ -7094,7 +7373,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 154,
+    "popularity": 155,
     "link": "https://dothebay.com/events/2026/12/16/yung-gravy-the-joyrider-tour-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34068997/abf4410f-3ac8-46b5-abc8-08c6475a8841.png",
     "match": null
@@ -7114,7 +7393,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 129,
+    "popularity": 130,
     "link": "https://dothebay.com/events/2026/12/16/pokey-lafarge-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32094607/c37d16d5-80ac-44cf-b671-1a5326dff697.png",
     "match": null
@@ -42109,7 +42388,7 @@
    "title": "David Kushner at The Castro",
    "detail": "Fri Mar 19 · all ages",
    "link": "https://dothebay.com/events/2027/3/19/david-kushner-tickets",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:dtb:17979388",
@@ -42117,7 +42396,7 @@
    "title": "49 Winchester at August Hall",
    "detail": "Tue Mar 9 · All Ages",
    "link": "https://dothebay.com/events/2027/3/9/49-winchester-tickets",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:cdn:/shows/2027-02-06-the-sways",
@@ -42125,7 +42404,7 @@
    "title": "The Sways at Cafe du Nord",
    "detail": "Sat Feb 6 · price not listed",
    "link": "https://www.ticketweb.com/event/the-sways-with-abigail-rose-cafe-du-nord-tickets/14364964?pl=cafedunord&REFID=clientsitewp",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:dtb:17861736",
@@ -42133,7 +42412,7 @@
    "title": "Bad Suns at August Hall",
    "detail": "Tue Jan 26 · All Ages",
    "link": "https://dothebay.com/events/2027/1/26/bad-suns-disappear-here-a-ten-year-celebration-tickets",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:dtb:17906641",
@@ -42141,7 +42420,7 @@
    "title": "Bad Suns at August Hall",
    "detail": "Mon Jan 25 · All Ages",
    "link": "https://dothebay.com/events/2027/1/25/bad-suns-disappear-here-a-ten-year-celebration-tickets",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:dtb:18007886",
@@ -42149,7 +42428,7 @@
    "title": "Portugal. The Man at The Castro",
    "detail": "Sat Jan 23 · all ages",
    "link": "https://dothebay.com/events/2027/1/23/portugal-the-man-anthony-green-tickets",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:19hz:Sam Feldt:2026-12-18",
@@ -42157,7 +42436,7 @@
    "title": "Sam Feldt at Pure Nightclub",
    "detail": "Fri Dec 18 · $13-24+",
    "link": "https://www.tixr.com/groups/purenightclub/events/sam-feldt-197388",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:ape:84847",
@@ -42165,7 +42444,7 @@
    "title": "Just announced: Beach Weather at The Independent",
    "detail": "Wed Mar 10 · on sale Fri Dec 4 · ON SALE 12/4",
    "link": "https://www.ticketweb.com/event/beach-weather-the-independent-tickets/15070893?pl=independentsf&REFID=clientsitewp",
-   "at": "2026-12-10T05:20:31+00:00"
+   "at": "2026-12-10T05:25:25+00:00"
   },
   {
    "key": "ev:ape:84833",
@@ -42216,6 +42495,6 @@
    "at": "2026-12-10T01:44:32+00:00"
   }
  ],
- "generated_at": "2026-12-10T05:20:32.870798+00:00",
+ "generated_at": "2026-12-10T05:25:27.196549+00:00",
  "home": "San Francisco"
 }
