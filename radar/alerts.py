@@ -7,6 +7,8 @@ Rules (thresholds in config.json under "alerts"):
 - anywhere: a fare from SFO that is very far below the usual fare.
 - stay:     an Airbnb stay that passes the bar and costs much less for the
             next weekend.
+- event:    a show by an artist on the taste list (new announcement, or on
+            the electronic music list).
 
 Each alert has a key. A key alerts one time only. The first run records the
 current keys without a notification, so the start does not send a burst.
@@ -73,6 +75,31 @@ def _candidates(radar, cfg):
                     "price": d["price"],
                 }
             )
+
+    if cfg.get("event_alerts"):
+        for e in (radar.get("events") or {}).get("announced") or []:
+            if e.get("match") == "artist":
+                sale = f" · on sale {_day(e['onsale'])}" if e.get("onsale") else ""
+                out.append(
+                    {
+                        "key": f"ev:{e['id']}",
+                        "kind": "event",
+                        "title": f"Just announced: {e['title']} at {e['venue']}",
+                        "detail": f"{_day(e['start'])}{sale}" + (f" · {e['sale_note']}" if e.get("sale_note") else ""),
+                        "link": e["link"],
+                    }
+                )
+        for e in (radar.get("events") or {}).get("electronic") or []:
+            if e.get("match") == "artist" and e.get("link"):
+                out.append(
+                    {
+                        "key": f"ev:{e['id']}",
+                        "kind": "event",
+                        "title": f"{e['title']} at {e['venue']}",
+                        "detail": f"{_day(e['start'])} · {e.get('price') or 'price not listed'}",
+                        "link": e["link"],
+                    }
+                )
 
     for x in (radar.get("airbnb") or {}).get("listings") or []:
         for group in (x.get("by_group") or {}).values():

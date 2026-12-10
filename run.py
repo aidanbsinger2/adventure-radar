@@ -10,7 +10,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from radar import airbnb, alerts, fares, feeds, flight_deals, stays, weather
+from radar import airbnb, alerts, events, fares, feeds, flight_deals, stays, weather
 from radar.common import ROOT, SITE_DATA, load_config, load_env, load_json, save_json
 
 OUT = SITE_DATA / "radar.json"
@@ -51,6 +51,10 @@ def main():
             note += f"; {failed} not refreshed (rate limit), last good data shown"
         return items, note
 
+    def do_events():
+        return events.fetch(config)
+
+    radar["events"] = step("events", do_events, {})
     radar["flight_deals"] = step("flight_deals", do_deals, [])
     radar["inspiration"] = step("inspiration", do_feeds, [])
     if "--skip-stays" in sys.argv:

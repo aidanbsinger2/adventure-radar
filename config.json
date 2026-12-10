@@ -376,6 +376,40 @@
     "anywhere_min_usual_price": 150,
     "stay_last_minute_pct": 25,
     "max_per_run": 6,
-    "show_days": 7
+    "show_days": 7,
+    "event_alerts": true
+  },
+  "taste": {
+    "artists": [
+      "ZHU"
+    ],
+    "genres": [
+      "electronic",
+      "electro pop",
+      "electro",
+      "house",
+      "deep house",
+      "tech house",
+      "techno",
+      "melodic techno",
+      "disco",
+      "indie",
+      "indie pop",
+      "indie rock",
+      "indie dance",
+      "alternative",
+      "dance",
+      "edm",
+      "synth pop",
+      "downtempo",
+      "danceelectronic",
+      "dance electronic",
+      "electronica",
+      "indie electronic"
+    ]
+  },
+  "events": {
+    "electronic_days": 14,
+    "popular_days": 8
   }
 }

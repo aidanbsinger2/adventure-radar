@@ -75,6 +75,10 @@
   .hit .d b { display: block; }
   .hit .big { font-weight: 750; font-size: 18px; white-space: nowrap; min-width: 62px; text-align: right; }
   .hits { display: grid; gap: 8px; }
+  .hit .when { min-width: 92px; font-size: 13px; font-weight: 650; }
+  .hit .when small { display: block; color: var(--muted); font-weight: 500; }
+  .hit .tags { justify-content: flex-end; max-width: 46%; }
+  @media (max-width: 560px) { .hit .when { grid-row: 1; grid-column: 1; } .hit .tags { grid-row: 3; grid-column: 1 / -1; max-width: none; justify-content: flex-start; } }
   .tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 8px; }
   .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-decoration: none; }
   .tile:hover { border-color: var(--accent); }
@@ -109,6 +113,7 @@
   <a href="#home" data-p="home">Radar</a>
   <a href="#flights" data-p="flights">Flights</a>
   <a href="#stays" data-p="stays">Unique stays</a>
+  <a href="#events" data-p="events">Events</a>
   <a href="#inspiration" data-p="inspiration">Inspiration</a>
 </div></nav>
 <main>
@@ -150,6 +155,18 @@
     </div>
     <div class="subtabs" id="group-tabs"></div>
     <div id="stay-body"></div>
+  </div>
+  <div class="page" id="page-events">
+    <h2>Events in the Bay Area</h2>
+    <p class="hint" id="event-hint"></p>
+    <div class="subtabs" id="event-tabs">
+      <button data-s="you">For you</button>
+      <button data-s="announced">Just announced</button>
+      <button data-s="popular">Popular</button>
+      <button data-s="free">Free and cheap</button>
+      <button data-s="electronic">Electronic</button>
+    </div>
+    <div class="hits" id="event-list"></div>
   </div>
   <div class="page" id="page-inspiration">
     <h2>Inspiration</h2>
@@ -312,6 +329,26 @@ function hit(kind, title, detail, big, link, w, m) {
     big && el("span", { class: "big" }, big));
 }
 
+// ---- events ----
+const clock = (s) => s && s.length > 10 ? asDate(s).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }).replace(":00", "") : "";
+function eventRow(e) {
+  const tags = [];
+  if (e.match) tags.push(el("span", { class: "tag hot" }, e.match === "artist" ? "Your artist" : "Your genre"));
+  if (e.sold_out) tags.push(el("span", { class: "tag" }, "Sold out"));
+  if (e.free) tags.push(el("span", { class: "tag good" }, "Free"));
+  else if (e.price && e.price.length <= 22) tags.push(el("span", { class: "tag" }, e.price));
+  if (e.sale_note) tags.push(el("span", { class: "tag gold" }, e.sale_note));
+  if (e.onsale) tags.push(el("span", { class: "tag " + (new Date(e.onsale) > new Date() ? "gold" : "") }, `${new Date(e.onsale) > new Date() ? "On sale" : "On sale since"} ${day(e.onsale)}${new Date(e.onsale) > new Date() ? ", " + clock(e.onsale) : ""}`));
+  (e.genres || []).slice(0, 2).forEach((g) => tags.push(el("span", { class: "tag" }, g)));
+  if (e.category && !e.genres) tags.push(el("span", { class: "tag" }, e.category));
+  const lineup = (e.lineup || []).filter((a) => a && a !== e.title).slice(0, 3).join(", ");
+  const meta = [e.venue, e.city, lineup ? "with " + lineup : null, e.ongoing ? "ongoing" : null, e.source].filter(Boolean).join(" · ");
+  return el("a", { class: "hit", href: e.link },
+    el("div", { class: "when" }, e.start ? day(e.start) : "New post", el("small", {}, e.start ? clock(e.start) : ago(e.posted))),
+    el("div", { class: "d" }, el("b", {}, e.title), el("span", { class: "meta" }, meta)),
+    el("div", { class: "tags" }, tags));
+}
+
 // ---- pages ----
 function subtabs(id, draw, first) {
   const box = $(id);
@@ -321,7 +358,7 @@ function subtabs(id, draw, first) {
 }
 function showPage() {
   const want = location.hash.slice(1);
-  const page = ["home", "flights", "stays", "inspiration"].includes(want) ? want : "home";
+  const page = ["home", "flights", "stays", "events", "inspiration"].includes(want) ? want : "home";
   document.querySelectorAll(".page").forEach((p) => p.classList.toggle("on", p.id === "page-" + page));
   document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.dataset.p === page));
   window.scrollTo(0, 0);
@@ -336,7 +373,7 @@ function render(r) {
   const stays = r.stays || [];
 
   // Home: alerts from the last days
-  const kindName = { lookout: "Stay", fare: "Flight", anywhere: "Flight", stay: "Stay" };
+  const kindName = { lookout: "Stay", fare: "Flight", anywhere: "Flight", stay: "Stay", event: "Event" };
   const alerts = r.alerts || [];
   $("alerts").replaceChildren(...(alerts.length
     ? alerts.map((a) => el("a", { class: "hit", href: a.link }, el("span", { class: "kind" }, kindName[a.kind] || "New"), el("div", { class: "d" }, el("b", {}, a.title), el("span", { class: "meta" }, `${a.detail} · found ${ago(a.at)}`))))
@@ -363,12 +400,13 @@ function render(r) {
   $("tiles").replaceChildren(
     el("a", { class: "tile", href: "#flights" }, el("b", {}, lowest ? "from " + money(lowest) : r.flight_deals.length), el("span", { class: "meta" }, `${routes.length} home routes · ${anywhere.length} anywhere fares · ${r.flight_deals.length} curated deals`)),
     el("a", { class: "tile", href: "#stays" }, el("b", {}, (r.seed_stays || []).length + airList.length + stays.length), el("span", { class: "meta" }, `${(r.seed_stays || []).length} hand-picked · ${airList.length} Airbnb finds · ${openStays.length} of ${stays.length} lookouts and cabins open`)),
+    el("a", { class: "tile", href: "#events" }, el("b", {}, ((r.events || {}).announced || []).filter((e) => e.match).length + " for you"), el("span", { class: "meta" }, `${((r.events || {}).announced || []).length} new announcements · ${((r.events || {}).popular || []).length} popular events · ${((r.events || {}).electronic || []).filter((e) => e.free).length} free electronic events`)),
     el("a", { class: "tile", href: "#inspiration" }, el("b", {}, r.inspiration.filter((p) => p.norcal).length), el("span", { class: "meta" }, `Northern California posts of ${r.inspiration.length}`)));
-  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", weather: "Weather", alerts: "Alerts" };
+  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", events: "Events", weather: "Weather", alerts: "Alerts" };
   $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
 
   // Tab counts
-  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, inspiration: r.inspiration.length };
+  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, events: ((r.events || {}).announced || []).length + ((r.events || {}).electronic || []).length + ((r.events || {}).popular || []).length, inspiration: r.inspiration.length };
   document.querySelectorAll("#tabs a").forEach((a) => { a.querySelector(".n")?.remove(); a.append(el("span", { class: "n" }, counts[a.dataset.p])); });
 
   // Flights
@@ -417,6 +455,27 @@ function render(r) {
   $("group-tabs").replaceChildren(...air.groups.map((g) => el("button", { "data-s": g.key }, "Airbnb for: " + g.label)));
   if (air.groups.length) subtabs("group-tabs", (g) => { stayGroup = g; drawStays(); }, stayGroup);
   subtabs("stay-tabs", (s) => { stayCat = s; drawStays(); }, "top");
+
+  // Events
+  const ev = r.events || {};
+  const evAnnounced = ev.announced || [], evElectronic = ev.electronic || [], evPopular = ev.popular || [], evCheap = ev.cheap || [];
+  const forYou = [...evAnnounced, ...evElectronic, ...evPopular].filter((e) => e.match).sort((p, q) => (p.start < q.start ? -1 : 1));
+  const evHints = {
+    you: `Shows by an artist on the taste list, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} artists and ${(ev.taste || {}).genres || 0} genres now.`,
+    announced: "The newest announcements for The Independent, Fox Theater, Greek Theatre, Bill Graham Civic, and other Another Planet venues, with the on-sale date.",
+    popular: "The most popular events of each of the next 8 days on DoTheBay: music, comedy, arts, food, and film.",
+    free: "Free events from the electronic music list and from DoTheBay, and new posts from Funcheap SF.",
+    electronic: "All Bay Area electronic music events of the next 14 days, from 19hz.info.",
+  };
+  subtabs("event-tabs", (s) => {
+    const items = s === "you" ? forYou
+      : s === "announced" ? evAnnounced.slice(0, 60)
+      : s === "popular" ? evPopular
+      : s === "free" ? [...evElectronic.filter((e) => e.free), ...evPopular.filter((e) => e.free)].sort((p, q) => (p.start < q.start ? -1 : 1)).concat(evCheap)
+      : evElectronic;
+    $("event-hint").textContent = evHints[s];
+    $("event-list").replaceChildren(...(items.length ? items.map(eventRow) : [empty("No events in this group.")]));
+  }, forYou.length ? "you" : "announced");
 
   // Inspiration
   subtabs("insp-tabs", (s) => {
