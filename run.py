@@ -10,7 +10,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from radar import airbnb, alerts, events, fares, feeds, flight_deals, stays, weather, weekend
+from radar import airbnb, alerts, brief, events, fares, feeds, flight_deals, setting, stays, weather, weekend
 from radar.common import ROOT, SITE_DATA, load_config, load_env, load_json, save_json
 
 OUT = SITE_DATA / "radar.json"
@@ -96,6 +96,16 @@ def main():
         radar["sources"]["weather"] = {"state": "error", "note": str(err)[:300]}
     radar["sources"]["weather"]["seconds"] = round(time.time() - started, 1)
     print(f"weather: {radar['sources']['weather']}", flush=True)
+
+    # Setting groups for the stays that writers name, and the weekend text.
+    try:
+        places = setting.load_places()
+        for seed in radar["seed_stays"]:
+            seed["settings"] = setting.seed_settings(seed, places)
+        radar["brief"] = brief.build(radar, config)
+    except Exception as err:
+        radar["brief"] = {"greeting": config["brief"]["greeting"], "headline": "", "text": [], "picks": []}
+        print(f"brief: failed {err}", flush=True)
 
     try:
         radar["alerts"], note = alerts.run(radar, config, env)

@@ -124,6 +124,7 @@ def annotate(radar, config):
             if spot:
                 dist = miles_between(home["lat"], home["lon"], spot[0], spot[1])
                 seed["drive_hours"] = round(dist * 1.3 / 54, 1)
+                seed["lat"], seed["lon"] = spot[0], spot[1]
                 by_coords(seed, spot[0], spot[1])
         areas = {a["name"]: a for a in config.get("airbnb", {}).get("areas", [])}
         area_weather = {}

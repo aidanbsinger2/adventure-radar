@@ -127,3 +127,34 @@ def reasons(x, elev, places, coast_area):
 
 def load_places():
     return load_json(ROOT / "places.json", {"towns": [], "parks": []})
+
+
+UNUSUAL = re.compile(r"treehouse|yurt|dome|tower|lighthouse|airstream|a-frame|tiny|train|houseboat|human nest|hut|tent|caboose|lookout", re.I)
+LODGING = re.compile(r"hotel|inn|lodge|resort|cottage|motor|hostel|b&b|bed and breakfast", re.I)
+
+
+def seed_settings(seed, places):
+    """Setting groups for a stay that writers name. The position is the town,
+    so the groups come from the town, the category, and the type of stay."""
+    out = set()
+    if seed.get("category") == "ocean":
+        out.add("ocean")
+    if seed.get("category") in ("adventure", "mountain"):
+        out.add("park")
+    if seed.get("category") == "quirky" or UNUSUAL.search(seed.get("kind") or ""):
+        out.add("unusual")
+    if seed.get("splurge"):
+        out.add("splurge")
+    if seed.get("lat") is not None:
+        towns = sorted((miles_between(seed["lat"], seed["lon"], t["lat"], t["lon"]), t) for t in places["towns"])
+        if any(t.get("wine") and d <= 5.0 for d, t in towns):
+            out.add("wine")
+        if towns and towns[0][0] <= 1.5 and LODGING.search(seed.get("kind") or ""):
+            out.add("town")
+        for park in places["parks"]:
+            dlat = max(park["south"] - seed["lat"], 0, seed["lat"] - park["north"]) * 69.0
+            dlon = max(park["west"] - seed["lon"], 0, seed["lon"] - park["east"]) * 69.0 * math.cos(math.radians(seed["lat"]))
+            if math.hypot(dlat, dlon) <= 2.0:
+                out.add("park")
+                break
+    return sorted(out)

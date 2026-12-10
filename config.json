@@ -230,10 +230,10 @@
     }
   },
   "airbnb": {
-    "min_hours_between_runs": 160,
+    "min_hours_between_runs": 120,
     "areas_per_run": 7,
     "planned_days_ahead": 35,
-    "last_minute_days_ahead": 2,
+    "last_minute_days_ahead": 1,
     "last_minute_deal_pct": 15,
     "guest_favorite": true,
     "groups": [
@@ -513,7 +513,11 @@
       "max_drive_hours": 4.2,
       "setting_min_rating": 4.85,
       "setting_min_reviews": 40
-    }
+    },
+    "search_weekdays": [
+      2,
+      3
+    ]
   },
   "alerts": {
     "lookout_min_rating": 4.3,
@@ -683,5 +687,9 @@
         "lon": -119.59
       }
     ]
+  },
+  "brief": {
+    "greeting": "Hi Sophie and Aidan",
+    "powder_inches": 6
   }
 }

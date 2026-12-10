@@ -184,6 +184,10 @@ def fetch(config, env, seeds, force=False):
 
     last = state.get("last_run")
     due = force or not last or now - datetime.fromisoformat(last) >= timedelta(hours=cfg["min_hours_between_runs"])
+    # The weekly search runs on set weekdays (Wednesday or Thursday), so the
+    # last-minute price is for the weekend that comes next.
+    if due and not force and last and now.weekday() not in cfg.get("search_weekdays", range(7)):
+        due = False
     if not key:
         status = {"state": "off", "note": "No SERPAPI_KEY in .env"}
     elif not due:
