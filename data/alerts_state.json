@@ -24,9 +24,19 @@
   "ev:cdn:/shows/2027-02-06-the-sways": "2026-12-10",
   "ev:dtb:17979388": "2026-12-10",
   "ev:dtb:18173027": "2026-12-10",
-  "ev:dtb:18149252": "2026-12-10"
+  "ev:dtb:18149252": "2026-12-10",
+  "lm:1680791101429917343:2026-12-18": "2026-12-10"
  },
  "recent": [
+  {
+   "key": "lm:1680791101429917343:2026-12-18",
+   "kind": "stay",
+   "title": "Last-minute: Seaside cottage with ocean views by the beach $262 per night",
+   "detail": "Jenner and Bodega Bay · Fri Dec 18 · 28% less than a weekend 5 weeks ahead · rating 5.0 (0)",
+   "link": "https://www.airbnb.com/rooms/1680791101429917343",
+   "price": 262,
+   "at": "2026-12-10T05:38:21+00:00"
+  },
   {
    "key": "ev:dtb:18173027",
    "kind": "event",
