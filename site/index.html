@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventure Radar</title>
+<style>
+  :root {
+    --bg: #f6f3ec; --card: #ffffff; --ink: #1c2321; --muted: #66706b; --line: #e2ddd0;
+    --accent: #d9541e; --accent-soft: #fbe6da; --green: #2f6b4f; --green-soft: #dff0e6;
+    --gold: #a97a10; --gold-soft: #f8edcf; --blue: #2c6a9c; --blue-soft: #e0edf7;
+    --shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 18px rgba(0,0,0,.05);
+    --t-cold: #7fb2e0; --t-cool: #8fd0c8; --t-mild: #9ad08a; --t-warm: #f2b866; --t-hot: #ec7b5c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121715; --card: #1b2220; --ink: #ecefe9; --muted: #98a39d; --line: #2b3532;
+      --accent: #ff8a55; --accent-soft: #40241a; --green: #7fd1a5; --green-soft: #1d3a2d;
+      --gold: #e8c15a; --gold-soft: #3a3016; --blue: #8cc1ee; --blue-soft: #1b2f40; --shadow: none;
+      --t-cold: #3f6f9c; --t-cool: #3d8279; --t-mild: #4f8a45; --t-warm: #b07a2a; --t-hot: #b24d33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  a { color: inherit; }
+  header { padding: 24px 16px 10px; max-width: 1180px; margin: 0 auto; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -.02em; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 13.5px; }
+  nav { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav div { max-width: 1180px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 6px; overflow-x: auto; }
+  nav a, .subtabs button { text-decoration: none; padding: 7px 14px; border-radius: 99px; font: inherit; font-weight: 600; font-size: 14px;
+    color: var(--muted); white-space: nowrap; border: 1px solid transparent; background: none; cursor: pointer; }
+  nav a:hover, .subtabs button:hover { background: var(--card); color: var(--ink); }
+  nav a.on { background: var(--ink); color: var(--bg); }
+  nav a .n { opacity: .6; font-weight: 500; margin-left: 5px; }
+  .subtabs { display: flex; gap: 6px; margin: 4px 0 16px; flex-wrap: wrap; }
+  .subtabs button { border-color: var(--line); background: var(--card); font-size: 13.5px; padding: 5px 12px; }
+  .subtabs button.on { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  main { max-width: 1180px; margin: 0 auto; padding: 18px 16px 60px; }
+  .page { display: none; }
+  .page.on { display: block; }
+  h2 { font-size: 20px; margin: 0 0 2px; letter-spacing: -.01em; }
+  h3 { font-size: 13px; margin: 26px 0 8px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  h4 { font-size: 12px; margin: 6px 0 0; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 0 0 14px; max-width: 760px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .card > img { width: 100%; height: 150px; object-fit: cover; display: block; background: var(--line); }
+  .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+  .title { font-weight: 650; font-size: 15.5px; line-height: 1.3; text-decoration: none; }
+  a.title:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 99px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); text-decoration: none; white-space: nowrap; }
+  .tag.hot { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 650; }
+  .tag.good { background: var(--green-soft); color: var(--green); border-color: transparent; font-weight: 600; }
+  .tag.gold { background: var(--gold-soft); color: var(--gold); border-color: transparent; font-weight: 600; }
+  .tag.blue { background: var(--blue-soft); color: var(--blue); border-color: transparent; font-weight: 600; }
+  a.tag:hover { filter: brightness(.95); }
+  .price { font-size: 22px; font-weight: 750; letter-spacing: -.02em; }
+  .price small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+  .wx { border-top: 1px dashed var(--line); padding-top: 8px; margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+  .wx-line { font-size: 13px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .strip { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; }
+  .strip i { font-style: normal; font-size: 9.5px; text-align: center; padding: 2px 0; border-radius: 3px; color: rgba(0,0,0,.62); font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .strip i { color: rgba(255,255,255,.8); } }
+  .strip i.now { outline: 2px solid var(--ink); }
+  .hit { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px; display: flex; gap: 12px; align-items: center; text-decoration: none; }
+  .hit:hover { border-color: var(--accent); }
+  .hit .kind { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); min-width: 54px; }
+  .hit .d { flex: 1; min-width: 0; }
+  .hit .d b { display: block; }
+  .hit .big { font-weight: 750; font-size: 18px; white-space: nowrap; min-width: 62px; text-align: right; }
+  .hits { display: grid; gap: 8px; }
+  .tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 8px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-decoration: none; }
+  .tile:hover { border-color: var(--accent); }
+  .tile b { display: block; font-size: 24px; letter-spacing: -.02em; }
+  .notice { background: var(--gold-soft); border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-bottom: 14px; }
+  .empty { color: var(--muted); font-style: italic; grid-column: 1 / -1; }
+  .bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: 12px; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); background: var(--card); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chip::before { content: "●"; margin-right: 5px; color: var(--green); }
+  .chip.off::before { color: var(--gold); } .chip.error::before { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  td, th { text-align: left; padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; }
+  @media (max-width: 560px) {
+    .hit { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; align-items: baseline; }
+    .hit .kind { grid-row: 1; grid-column: 1; min-width: 0; }
+    .hit .big { grid-row: 1; grid-column: 2; }
+    .hit .d { grid-row: 2; grid-column: 1 / -1; }
+    .hit .tag { grid-row: 3; grid-column: 1 / -1; justify-self: start; }
+    nav div { scrollbar-width: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Adventure <span>Radar</span></h1>
+  <div class="sub" id="updated">Loading…</div>
+</header>
+<nav><div id="tabs">
+  <a href="#home" data-p="home">Radar hits</a>
+  <a href="#flights" data-p="flights">Flights</a>
+  <a href="#stays" data-p="stays">Unique stays</a>
+  <a href="#inspiration" data-p="inspiration">Inspiration</a>
+</div></nav>
+<main>
+  <div class="page" id="page-home">
+    <h2>Radar hits</h2>
+    <p class="hint">The rare items from all feeds: fresh cancellations, low home-city fares, and the largest discounts. The colored label is the usual weather at that place in the travel month.</p>
+    <div class="hits" id="hits"></div>
+    <h3>Sections</h3>
+    <div class="tiles" id="tiles"></div>
+    <h3>Data sources</h3>
+    <div class="chips" id="sources"></div>
+  </div>
+  <div class="page" id="page-flights">
+    <h2>Flights from SFO</h2>
+    <p class="hint">Weekend trips leave Thursday or Friday and return Sunday or Monday. One-week trips leave Thursday to Saturday and return the next Saturday to Monday. Weather is the usual weather at the destination in the travel month. The 12 boxes are January to December, colored by the usual high temperature.</p>
+    <div id="fare-notice"></div>
+    <div class="subtabs" id="flight-tabs">
+      <button data-s="home">Home cities</button>
+      <button data-s="any-weekend">Anywhere: weekend</button>
+      <button data-s="any-week">Anywhere: one week</button>
+      <button data-s="curated">Curated deals</button>
+    </div>
+    <div class="grid" id="flight-grid"></div>
+  </div>
+  <div class="page" id="page-stays">
+    <h2>Unique stays in Northern California</h2>
+    <p class="hint">Three sources: hand-picked stays from award lists, Airbnb guest favorites from a weekly search, and fire lookouts and cabins on Recreation.gov. The value score compares the review-adjusted rating of an Airbnb stay with the price of similar stays in the same area for the same weekend. A score of 50 is average.</p>
+    <div class="subtabs" id="stay-tabs">
+      <button data-s="top">Top picks</button>
+      <button data-s="ocean">Ocean</button>
+      <button data-s="mountain">Mountain</button>
+      <button data-s="adventure">Adventure</button>
+      <button data-s="relaxing">Relaxing</button>
+      <button data-s="quirky">Quirky</button>
+      <button data-s="luxury">Luxury</button>
+      <button data-s="lookouts">Lookouts and cabins</button>
+    </div>
+    <div class="subtabs" id="group-tabs"></div>
+    <div id="stay-body"></div>
+  </div>
+  <div class="page" id="page-inspiration">
+    <h2>Inspiration</h2>
+    <p class="hint">New posts about unusual stays from seven editorial feeds.</p>
+    <div class="subtabs" id="insp-tabs">
+      <button data-s="norcal">Northern California</button>
+      <button data-s="all">All</button>
+    </div>
+    <div class="grid" id="insp-grid"></div>
+  </div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") n.className = v;
+    else if (k === "href") { if (/^https?:\/\//.test(v)) { n.href = v; n.target = "_blank"; n.rel = "noopener noreferrer"; } else if (v[0] === "#") n.href = v; }
+    else if (k === "src") { if (/^https?:\/\//.test(v)) { n.src = v; n.loading = "lazy"; n.referrerPolicy = "no-referrer"; n.onerror = () => n.remove(); } }
+    else n.setAttribute(k, v);
+  }
+  for (const kid of kids.flat(3)) if (kid != null && kid !== false) n.append(kid.nodeType ? kid : String(kid));
+  return n;
+}
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const KIND = { weekend: "Weekend", week: "One week" };
+const money = (n) => n == null ? "" : "$" + Number(n).toLocaleString("en-US");
+const asDate = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s);
+const day = (s) => s ? asDate(s).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }) : "";
+const ago = (s) => { if (!s) return ""; const h = (Date.now() - new Date(s)) / 36e5; return h < 1 ? "just now" : h < 24 ? Math.round(h) + " h ago" : Math.round(h / 24) + " d ago"; };
+const empty = (text) => el("p", { class: "empty" }, text);
+const nextMonth = () => (new Date().getMonth() + 1) % 12;
+const monthOf = (s) => s ? asDate(s).getMonth() : nextMonth();
+
+// ---- weather ----
+function wxWords(w, m) {
+  const hi = w.hi[m], snow = w.snow[m], wet = w.wet[m];
+  const temp = hi >= 88 ? "Hot" : hi >= 75 ? "Warm" : hi >= 62 ? "Mild" : hi >= 48 ? "Cool" : "Cold";
+  const extra = snow >= 12 ? "snow season" : wet >= 14 ? "wet" : wet <= 4 ? "dry" : "";
+  const cls = snow >= 12 ? "blue" : temp === "Warm" || temp === "Mild" ? (wet >= 14 ? "gold" : "good") : temp === "Hot" ? "gold" : temp === "Cold" ? "blue" : "";
+  return { text: temp + (extra ? ", " + extra : ""), cls };
+}
+const tempColor = (hi) => `var(--t-${hi >= 88 ? "hot" : hi >= 75 ? "warm" : hi >= 62 ? "mild" : hi >= 48 ? "cool" : "cold"})`;
+function wxTag(w, m) {
+  if (!w || w.hi[m] == null) return null;
+  const words = wxWords(w, m);
+  return el("span", { class: "tag " + words.cls, title: `${MONTHS[m]} usual: high ${w.hi[m]}°F, low ${w.lo[m]}°F, ${w.wet[m]} wet days, ${w.snow[m]} in of snow` }, `${MONTHS[m]}: ${words.text}`);
+}
+function wxBlock(w, m) {
+  if (!w || w.hi[m] == null) return null;
+  const detail = `${w.hi[m]}° / ${w.lo[m]}°F · ${w.wet[m]} wet days` + (w.snow[m] >= 1 ? ` · ${w.snow[m]} in snow` : "");
+  return el("div", { class: "wx" },
+    el("div", { class: "wx-line" }, wxTag(w, m), el("span", { class: "meta" }, detail)),
+    el("div", { class: "strip" }, MONTHS.map((name, i) => el("i", { class: i === m ? "now" : "", style: `background:${tempColor(w.hi[i])}`,
+      title: `${name}: ${w.hi[i]}° / ${w.lo[i]}°F, ${w.wet[i]} wet days${w.snow[i] >= 1 ? ", " + w.snow[i] + " in snow" : ""}` }, name[0]))));
+}
+
+// ---- cards ----
+const stayMonth = (s) => monthOf((s.full_weekends[0] || s.open_weekend_nights[0]) || null);
+function stayCard(s) {
+  const tags = [];
+  if (s.stale_error) tags.push(el("span", { class: "tag gold" }, "Not checked at this refresh"));
+  else {
+    if (s.stale) tags.push(el("span", { class: "tag" }, "Data from an earlier refresh"));
+    if (s.new_open.length) tags.push(el("span", { class: "tag hot" }, "Just opened: " + s.new_open.slice(0, 3).map(day).join(", ")));
+    if (s.season_closed) tags.push(el("span", { class: "tag" }, "No dates released now"));
+    else if (!s.open_weekend_nights.length) tags.push(el("span", { class: "tag gold" }, "No open weekend night: watching"));
+  }
+  const dates = (s.full_weekends.length ? s.full_weekends : s.open_weekend_nights).slice(0, 6)
+    .map((d) => el("a", { class: "tag good", href: s.link }, (s.full_weekends.length ? "Fri+Sat " : "") + day(d)));
+  return el("div", { class: "card" },
+    el("img", { src: s.image, alt: "" }),
+    el("div", { class: "body" },
+      el("a", { class: "title", href: s.link }, s.name),
+      el("div", { class: "meta" }, `${s.kind} · ${s.area}`),
+      el("div", { class: "meta" }, `${s.ratings ? "★ " + s.rating.toFixed(1) + " (" + s.ratings + ")" : "No ratings"} · about ${s.drive_hours} h drive`),
+      s.booked_pct != null && el("div", { class: "meta" }, `${s.booked_pct}% of released nights are booked`),
+      s.booked_pct != null && el("div", { class: "bar" }, el("i", { style: `width:${s.booked_pct}%` })),
+      el("div", { class: "tags" }, tags, dates),
+      wxBlock(s.weather, stayMonth(s))));
+}
+function seedCard(s) {
+  return el("div", { class: "card" }, el("div", { class: "body" },
+    el("a", { class: "title", href: s.link }, s.name),
+    el("div", { class: "meta" }, `${s.kind} · ${s.town}${s.drive_hours ? " · about " + s.drive_hours + " h drive" : ""}`),
+    el("div", { class: "tags" }, el("span", { class: "tag good" }, "Hand-picked"), s.splurge && el("span", { class: "tag gold" }, "Splurge")),
+    el("div", { class: "meta" }, "Named by: " + s.named_by),
+    wxBlock(s.weather, nextMonth())));
+}
+const mainPrice = (x, group) => { const g = (x.by_group || {})[group] || {}; return g.planned || g.last_minute; };
+function airbnbCard(x, features, group) {
+  const g = x.by_group[group], lm = g.last_minute, plan = g.planned, main = plan || lm;
+  const tags = [];
+  if (lm && lm.deal) tags.push(el("span", { class: "tag hot" }, `Last-minute deal: ${money(lm.nightly)} on ${day(lm.check_in)} (${lm.discount_pct}% less)`));
+  tags.push(el("span", { class: "tag " + (main.value_score >= 80 ? "hot" : main.value_score >= 62 ? "good" : "") }, `Value ${main.value_score}`));
+  if (main.price_vs_area_pct <= -10) tags.push(el("span", { class: "tag good" }, `${-main.price_vs_area_pct}% below similar stays`));
+  if (x.guest_favorite) tags.push(el("span", { class: "tag" }, "Guest favorite"));
+  x.fun.forEach((f) => tags.push(el("span", { class: "tag blue" }, (features[f] || {}).label || f)));
+  if (plan && lm && !lm.deal) tags.push(el("span", { class: "tag" }, `Also open ${day(lm.check_in)}: ${money(lm.nightly)}`));
+  return el("div", { class: "card" },
+    el("img", { src: x.image, alt: "" }),
+    el("div", { class: "body" },
+      el("a", { class: "title", href: x.link }, x.name),
+      el("div", { class: "meta" }, [x.area, x.bedrooms ? x.bedrooms + " bedroom" + (x.bedrooms > 1 ? "s" : "") : null, x.drive_hours ? "about " + x.drive_hours + " h drive" : null].filter(Boolean).join(" · ")),
+      el("div", { class: "price" }, money(main.nightly), el("small", {}, `per night · 2 nights from ${day(main.check_in)}`)),
+      el("div", { class: "meta" }, x.rating ? `★ ${x.rating.toFixed(2)} (${x.reviews} reviews)` : "New stay, no rating"),
+      el("div", { class: "tags" }, tags),
+      wxBlock(x.weather, monthOf(main.check_in))));
+}
+function curatedCard(d) {
+  return el("div", { class: "card" }, el("div", { class: "body" },
+    el("a", { class: "title", href: d.link }, d.destination || d.title),
+    el("div", { class: "price" }, money(d.price), el("small", {}, "round trip")),
+    el("div", { class: "meta" }, [d.airline, ago(d.published), d.source].filter(Boolean).join(" · ")),
+    d.home_city && el("div", { class: "tags" }, el("span", { class: "tag hot" }, "Home city")),
+    wxBlock(d.weather, nextMonth())));
+}
+function anywhereCard(d) {
+  return el("div", { class: "card" },
+    el("img", { src: d.image, alt: "" }),
+    el("div", { class: "body" },
+      el("a", { class: "title", href: d.link }, d.destination),
+      el("div", { class: "price" }, money(d.price), el("small", {}, `usually ${money(d.usual_price)}`)),
+      el("div", { class: "tags" }, el("span", { class: "tag hot" }, `${d.discount_pct}% below usual`), el("span", { class: "tag" }, `${day(d.outbound)} to ${day(d.return)}`), d.stops === 0 && el("span", { class: "tag good" }, "Nonstop")),
+      el("div", { class: "meta" }, [d.airline, d.about].filter(Boolean).join(" · ")),
+      wxBlock(d.weather, monthOf(d.outbound))));
+}
+function tripTable(kind, t) {
+  const rows = t.options.slice(0, 4).map((o) => el("tr", {},
+    el("td", {}, el("a", { href: o.link }, `${day(o.outbound)} to ${day(o.return)}`)),
+    el("td", {}, el("b", {}, money(o.price))),
+    el("td", {}, el("span", { class: "tag " + (o.low ? "hot" : "") }, (o.vs_usual_pct > 0 ? "+" : "") + o.vs_usual_pct + "%"))));
+  return [el("h4", {}, `${KIND[kind]} · usual ${money(t.usual_price)}`),
+    el("table", {}, el("tr", {}, el("th", {}, "Dates"), el("th", {}, "Fare"), el("th", {}, "vs usual")), rows)];
+}
+const bestTrip = (r) => Object.values(r.trips).reduce((a, b) => (b.lowest_price < a.lowest_price ? b : a));
+function routeCard(r) {
+  const best = bestTrip(r);
+  return el("div", { class: "card" }, el("div", { class: "body" },
+    el("div", { class: "title" }, "SFO to " + r.route),
+    el("div", { class: "price" }, money(best.lowest_price), el("small", {}, "lowest round trip")),
+    ["weekend", "week"].filter((k) => r.trips[k]).map((k) => tripTable(k, r.trips[k])),
+    wxBlock(r.weather, monthOf(best.options[0].outbound))));
+}
+function inspCard(p) {
+  return el("div", { class: "card" },
+    el("img", { src: p.image, alt: "" }),
+    el("div", { class: "body" },
+      el("a", { class: "title", href: p.link }, p.title),
+      el("div", { class: "meta" }, `${p.source} · ${ago(p.published)}`),
+      el("div", { class: "tags" }, p.norcal && el("span", { class: "tag good" }, "NorCal"), p.tags.slice(0, 4).map((t) => el("span", { class: "tag" }, t)))));
+}
+function hit(kind, title, detail, big, link, w, m) {
+  return el("a", { class: "hit", href: link },
+    el("span", { class: "kind" }, kind),
+    el("div", { class: "d" }, el("b", {}, title), el("span", { class: "meta" }, detail)),
+    wxTag(w, m),
+    big && el("span", { class: "big" }, big));
+}
+
+// ---- pages ----
+function subtabs(id, draw, first) {
+  const box = $(id);
+  const pick = (s) => { [...box.children].forEach((b) => b.classList.toggle("on", b.dataset.s === s)); draw(s); };
+  box.onclick = (e) => { const b = e.target.closest("button"); if (b) pick(b.dataset.s); };
+  pick(first);
+}
+function showPage() {
+  const want = location.hash.slice(1);
+  const page = ["home", "flights", "stays", "inspiration"].includes(want) ? want : "home";
+  document.querySelectorAll(".page").forEach((p) => p.classList.toggle("on", p.id === "page-" + page));
+  document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.dataset.p === page));
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", showPage);
+
+function render(r) {
+  $("updated").textContent = `${r.home} · updated ${new Date(r.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}`;
+  const fares = r.fares || {};
+  const routes = (fares.routes || []).filter((x) => x.trips);
+  const anywhere = fares.anywhere || [];
+  const stays = r.stays || [];
+
+  // Home: hits
+  const hits = [];
+  stays.filter((s) => s.new_open.length).forEach((s) => hits.push(hit("Stay", `Just opened: ${s.name}`, `${s.new_open.slice(0, 3).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, s.weather, monthOf(s.new_open[0]))));
+  routes.forEach((x) => Object.entries(x.trips).forEach(([k, t]) => {
+    const o = t.options.find((p) => p.low);
+    if (o) hits.push(hit("Flight", `SFO to ${x.route} · ${KIND[k].toLowerCase()}`, `${day(o.outbound)} to ${day(o.return)} · ${Math.abs(o.vs_usual_pct)}% below the usual ${money(t.usual_price)}`, money(o.price), o.link, x.weather, monthOf(o.outbound)));
+  }));
+  r.flight_deals.filter((d) => d.home_city).forEach((d) => hits.push(hit("Flight", `Deal to ${d.destination}`, `${d.airline} · ${ago(d.published)} · ${d.source}`, money(d.price), d.link, d.weather, nextMonth())));
+  ["weekend", "week"].forEach((k) => anywhere.filter((d) => d.trip === k).slice(0, 3).forEach((d) => hits.push(hit("Flight", `${d.destination} · ${KIND[k].toLowerCase()}`, `${day(d.outbound)} to ${day(d.return)} · ${d.discount_pct}% below the usual ${money(d.usual_price)}${d.stops === 0 ? " · nonstop" : ""}`, money(d.price), d.link, d.weather, monthOf(d.outbound)))));
+  const airList = (r.airbnb || {}).listings || [];
+  airList.forEach((x) => Object.values(x.by_group || {}).forEach((g) => {
+    const lm = g.last_minute;
+    if (lm && lm.deal) hits.push(hit("Stay", `Last-minute: ${x.name}`, `${x.area} · ${day(lm.check_in)} · ${lm.discount_pct}% less than a weekend 5 weeks ahead · per night`, money(lm.nightly), x.link, x.weather, monthOf(lm.check_in)));
+  }));
+  airList.slice(0, 3).forEach((x) => hits.push(hit("Stay", x.name, `${x.area} · value ${x.value_score} · ★ ${x.rating ? x.rating.toFixed(2) : "new"} (${x.reviews}) · per night`, money(x.nightly), x.link, x.weather, nextMonth())));
+  stays.filter((s) => !s.new_open.length && s.full_weekends.length && s.ratings >= 5 && s.rating >= 4.0).slice(0, 3)
+    .forEach((s) => hits.push(hit("Stay", s.name, `Open Fri+Sat ${day(s.full_weekends[0])} · ★ ${s.rating.toFixed(1)} · about ${s.drive_hours} h drive`, null, s.link, s.weather, stayMonth(s))));
+  $("hits").replaceChildren(...(hits.length ? hits : [empty("No rare items at this refresh.")]));
+
+  // Home: tiles and sources
+  const openStays = stays.filter((s) => s.open_weekend_nights.length);
+  const lowest = routes.length ? Math.min(...routes.map((x) => bestTrip(x).lowest_price)) : null;
+  $("tiles").replaceChildren(
+    el("a", { class: "tile", href: "#flights" }, el("b", {}, lowest ? "from " + money(lowest) : r.flight_deals.length), el("span", { class: "meta" }, `${routes.length} home routes · ${anywhere.length} anywhere fares · ${r.flight_deals.length} curated deals`)),
+    el("a", { class: "tile", href: "#stays" }, el("b", {}, (r.seed_stays || []).length + airList.length + stays.length), el("span", { class: "meta" }, `${(r.seed_stays || []).length} hand-picked · ${airList.length} Airbnb finds · ${openStays.length} of ${stays.length} lookouts and cabins open`)),
+    el("a", { class: "tile", href: "#inspiration" }, el("b", {}, r.inspiration.filter((p) => p.norcal).length), el("span", { class: "meta" }, `Northern California posts of ${r.inspiration.length}`)));
+  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", weather: "Weather" };
+  $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
+
+  // Tab counts
+  const counts = { home: hits.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, inspiration: r.inspiration.length };
+  document.querySelectorAll("#tabs a").forEach((a) => { a.querySelector(".n")?.remove(); a.append(el("span", { class: "n" }, counts[a.dataset.p])); });
+
+  // Flights
+  const fs = r.sources.fares || {};
+  $("fare-notice").replaceChildren(...(fs.state === "off" ? [el("div", { class: "notice" }, "Fare tracking is off. Add the SerpApi key to the .env file and run the refresh.")] : fs.state === "error" ? [el("div", { class: "notice" }, "Fare check failed: " + fs.note)] : []));
+  subtabs("flight-tabs", (s) => {
+    const items = s === "home" ? routes.map(routeCard)
+      : s === "curated" ? r.flight_deals.map(curatedCard)
+      : anywhere.filter((d) => d.trip === (s === "any-week" ? "week" : "weekend")).map(anywhereCard);
+    $("flight-grid").className = "grid" + (s === "home" ? " wide" : "");
+    $("flight-grid").replaceChildren(...(items.length ? items : [empty("No items.")]));
+  }, routes.length ? "home" : "curated");
+
+  // Stays
+  const air = r.airbnb || { listings: [], groups: [], last_minute_log: [] };
+  const seeds = r.seed_stays || [];
+  const feats = r.fun_features || {};
+  const rank = (x) => mainPrice(x, stayGroup).value_score + 10 * x.fun_points;
+  let stayCat = "top", stayGroup = (air.groups[0] || {}).key;
+  const section = (title, cards, note) => cards.length ? [el("h3", {}, title), note && el("p", { class: "hint" }, note), el("div", { class: "grid" }, cards)] : [];
+  const drawStays = () => {
+    const mine = air.listings.filter((x) => mainPrice(x, stayGroup)).sort((p, q) => rank(q) - rank(p));
+    const card = (x) => airbnbCard(x, feats, stayGroup);
+    const isDeal = (x) => ((mainPrice(x, stayGroup) && x.by_group[stayGroup].last_minute) || {}).deal;
+    const log = air.last_minute_log[air.last_minute_log.length - 1];
+    const lmNote = log ? `At the last check, the next weekend was ${Math.abs(log.median_pct)}% ${log.median_pct <= 0 ? "cheaper" : "more expensive"} than a weekend 5 weeks ahead, for ${log.matched} stays that were open on the two dates.` : null;
+    let parts = [];
+    if (stayCat === "top") {
+      parts = [
+        section("Last-minute deals for the next weekend", mine.filter(isDeal).map(card)),
+        lmNote ? [el("p", { class: "hint" }, lmNote)] : [],
+        section("Just opened: lookouts and cabins", stays.filter((s) => s.new_open.length).map(stayCard)),
+        section("Best Airbnb finds by value and fun", mine.slice(0, 12).map(card)),
+      ];
+    } else if (stayCat === "lookouts") {
+      parts = [section("Fire lookouts and Forest Service cabins", stays.map(stayCard), "Date chips are open Friday and Saturday nights.")];
+    } else {
+      parts = [
+        section("Hand-picked", seeds.filter((s) => s.category === stayCat).map(seedCard)),
+        section("Airbnb finds", mine.filter((x) => x.categories.includes(stayCat)).slice(0, 18).map(card)),
+        ["adventure", "mountain"].includes(stayCat) ? section("Lookouts and cabins with an open weekend night", stays.filter((s) => s.open_weekend_nights.length).map(stayCard)) : [],
+      ];
+    }
+    const kids = parts.flat(3).filter(Boolean);
+    $("stay-body").replaceChildren(...(kids.length ? kids : [empty("No stays in this group.")]));
+  };
+  $("group-tabs").replaceChildren(...air.groups.map((g) => el("button", { "data-s": g.key }, "Airbnb for: " + g.label)));
+  if (air.groups.length) subtabs("group-tabs", (g) => { stayGroup = g; drawStays(); }, stayGroup);
+  subtabs("stay-tabs", (s) => { stayCat = s; drawStays(); }, "top");
+
+  // Inspiration
+  subtabs("insp-tabs", (s) => {
+    const items = r.inspiration.filter((p) => s === "all" || p.norcal);
+    $("insp-grid").replaceChildren(...(items.length ? items.map(inspCard) : [empty("No posts match.")]));
+  }, "norcal");
+  showPage();
+}
+showPage();
+fetch("data/radar.json", { cache: "no-store" }).then((x) => { if (!x.ok) throw new Error(x.status); return x.json(); }).then(render)
+  .catch((e) => { $("updated").textContent = "No data. Run: python3 run.py (" + e.message + ")"; });
+</script>
+</body>
+</html>

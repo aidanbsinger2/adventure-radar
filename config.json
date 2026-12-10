@@ -1,0 +1,404 @@
+{
+  "home": {
+    "name": "San Francisco",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "airport": "SFO"
+  },
+  "flight_deal_feeds": [
+    "https://www.theflightdeal.com/category/flight-deals/sfo/feed/"
+  ],
+  "home_routes": [
+    {
+      "name": "Boston",
+      "arrival_id": "BOS",
+      "match": [
+        "boston"
+      ],
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    {
+      "name": "New York",
+      "arrival_id": "/m/02_286",
+      "match": [
+        "new york",
+        "newark"
+      ],
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    {
+      "name": "Washington DC",
+      "arrival_id": "/m/0rh6k",
+      "match": [
+        "washington"
+      ],
+      "lat": 38.9,
+      "lon": -77.04
+    },
+    {
+      "name": "Toronto",
+      "arrival_id": "YYZ",
+      "match": [
+        "toronto"
+      ],
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    {
+      "name": "Nantucket",
+      "arrival_id": "ACK",
+      "match": [
+        "nantucket"
+      ],
+      "lat": 41.28,
+      "lon": -70.1
+    }
+  ],
+  "fares": {
+    "min_hours_between_runs": 120,
+    "days_ahead": 180,
+    "first_day_offset": 7,
+    "low_ratio": 0.75,
+    "deals_min_discount_pct": 40,
+    "trips": [
+      {
+        "nights": 2,
+        "kind": "weekend"
+      },
+      {
+        "nights": 3,
+        "kind": "weekend"
+      },
+      {
+        "nights": 7,
+        "kind": "week"
+      },
+      {
+        "nights": 9,
+        "kind": "week"
+      }
+    ],
+    "rules": {
+      "weekend": {
+        "out": [
+          3,
+          4
+        ],
+        "back": [
+          6,
+          0
+        ]
+      },
+      "week": {
+        "out": [
+          3,
+          4,
+          5
+        ],
+        "back": [
+          5,
+          6,
+          0
+        ]
+      }
+    },
+    "anywhere_durations": [
+      {
+        "kind": "week",
+        "travel_duration": 1
+      },
+      {
+        "kind": "weekend",
+        "travel_duration": 2
+      }
+    ]
+  },
+  "stays": {
+    "max_miles": 300,
+    "months_ahead": 6,
+    "name_pattern": "LOOKOUT|CABIN|GUARD STATION|HUT|CHALET|BUNKHOUSE",
+    "name_exclude": "CAMPGROUND|PICNIC",
+    "max_campsites": 25,
+    "site_types": "CABIN|LOOKOUT|YURT",
+    "searches": [
+      "q=lookout&fq=entity_type%3Acampground&fq=state_code%3ACalifornia&size=100",
+      "fq=entity_type%3Acampground&fq=campsite_type%3ALOOKOUT&fq=state_code%3ACalifornia&size=100",
+      "fq=entity_type%3Acampground&fq=campsite_type%3ACABIN%20NONELECTRIC&fq=state_code%3ACalifornia&size=100",
+      "fq=entity_type%3Acampground&fq=campsite_type%3ACABIN%20ELECTRIC&fq=state_code%3ACalifornia&size=100"
+    ],
+    "exclude_areas": [
+      "Sequoia National Forest"
+    ]
+  },
+  "editorial_feeds": [
+    {
+      "name": "Field Mag",
+      "url": "https://www.fieldmag.com/feed"
+    },
+    {
+      "name": "Dwell",
+      "url": "https://www.dwell.com/@dwell/rss"
+    },
+    {
+      "name": "Cabin Porn",
+      "url": "https://cabinporn.com/feed"
+    },
+    {
+      "name": "Sunset",
+      "url": "https://www.sunset.com/feed"
+    },
+    {
+      "name": "7x7",
+      "url": "https://www.7x7.com/feeds/travel.rss"
+    },
+    {
+      "name": "Host Unusual",
+      "url": "https://hostunusual.com/feed/"
+    },
+    {
+      "name": "Hipcamp Journal",
+      "url": "https://www.hipcamp.com/journal/feed"
+    }
+  ],
+  "stay_keywords": [
+    "cabin",
+    "treehouse",
+    "tree house",
+    "a-frame",
+    "lookout",
+    "yurt",
+    "dome",
+    "houseboat",
+    "tiny house",
+    "airstream",
+    "glamping",
+    "hot spring",
+    "lighthouse",
+    "airbnb",
+    "hut",
+    "cottage",
+    "retreat",
+    "lodge",
+    "inn",
+    "campsite"
+  ],
+  "region_keywords": [
+    "california",
+    "norcal",
+    "northern california",
+    "bay area",
+    "san francisco",
+    "marin",
+    "point reyes",
+    "sonoma",
+    "napa",
+    "mendocino",
+    "big sur",
+    "santa cruz",
+    "monterey",
+    "carmel",
+    "tahoe",
+    "truckee",
+    "yosemite",
+    "sierra",
+    "shasta",
+    "lassen",
+    "humboldt",
+    "redwood",
+    "sea ranch",
+    "bodega",
+    "guerneville",
+    "russian river",
+    "half moon bay",
+    "pescadero",
+    "inverness",
+    "stinson",
+    "tomales",
+    "mammoth",
+    "nevada city"
+  ],
+  "serpapi": {
+    "monthly_cap": 230,
+    "reserve": 10,
+    "caps": {
+      "fares": 150,
+      "stays": 80
+    }
+  },
+  "airbnb": {
+    "min_hours_between_runs": 160,
+    "areas_per_run": 5,
+    "planned_days_ahead": 35,
+    "last_minute_days_ahead": 2,
+    "last_minute_deal_pct": 15,
+    "guest_favorite": true,
+    "groups": [
+      {
+        "key": "two",
+        "label": "2 people",
+        "adults": 2,
+        "bedrooms": null,
+        "nightly_min": 100,
+        "nightly_max": 400,
+        "last_minute": true
+      },
+      {
+        "key": "group",
+        "label": "Group of 6",
+        "adults": 6,
+        "bedrooms": 3,
+        "nightly_min": 200,
+        "nightly_max": 800,
+        "last_minute": false
+      }
+    ],
+    "areas": [
+      {
+        "name": "Russian River",
+        "q": "Guerneville, CA",
+        "category": "relaxing",
+        "lat": 38.5,
+        "lon": -122.99
+      },
+      {
+        "name": "Sonoma Coast",
+        "q": "Bodega Bay, CA",
+        "category": "ocean",
+        "lat": 38.33,
+        "lon": -123.05
+      },
+      {
+        "name": "Mendocino Coast",
+        "q": "Mendocino, CA",
+        "category": "ocean",
+        "lat": 39.31,
+        "lon": -123.8
+      },
+      {
+        "name": "Point Reyes",
+        "q": "Inverness, CA",
+        "category": "ocean",
+        "lat": 38.1,
+        "lon": -122.86
+      },
+      {
+        "name": "Healdsburg",
+        "q": "Healdsburg, CA",
+        "category": "relaxing",
+        "lat": 38.61,
+        "lon": -122.87
+      },
+      {
+        "name": "Napa Valley",
+        "q": "Calistoga, CA",
+        "category": "relaxing",
+        "lat": 38.58,
+        "lon": -122.58
+      },
+      {
+        "name": "Santa Cruz Mountains",
+        "q": "Boulder Creek, CA",
+        "category": "mountain",
+        "lat": 37.13,
+        "lon": -122.12
+      },
+      {
+        "name": "Big Sur and Carmel",
+        "q": "Big Sur, CA",
+        "category": "ocean",
+        "lat": 36.27,
+        "lon": -121.81
+      },
+      {
+        "name": "North Lake Tahoe",
+        "q": "Truckee, CA",
+        "category": "mountain",
+        "lat": 39.33,
+        "lon": -120.18
+      },
+      {
+        "name": "Gold Country",
+        "q": "Nevada City, CA",
+        "category": "mountain",
+        "lat": 39.26,
+        "lon": -121.02
+      }
+    ],
+    "fun_features": {
+      "unusual": {
+        "label": "Unusual building",
+        "points": 3,
+        "words": [
+          "treehouse",
+          "tree house",
+          "dome",
+          "geodesic",
+          "a-frame",
+          "a frame",
+          "yurt",
+          "tower",
+          "lighthouse",
+          "houseboat",
+          "airstream",
+          "tiny house",
+          "tiny home",
+          "barn",
+          "silo",
+          "water tower",
+          "caboose",
+          "train car",
+          "lookout",
+          "windmill",
+          "schoolhouse",
+          "chapel",
+          "castle"
+        ]
+      },
+      "view": {
+        "label": "Big view",
+        "points": 2,
+        "words": [
+          "ocean view",
+          "ocean views",
+          "oceanfront",
+          "ocean front",
+          "bluff",
+          "cliff",
+          "panoramic",
+          "views",
+          "vista",
+          "ridge",
+          "lakefront",
+          "lake view",
+          "riverfront",
+          "river front",
+          "vineyard view",
+          "overlook",
+          "overlooking",
+          "mountain view"
+        ]
+      },
+      "comfort": {
+        "label": "Designed comfort",
+        "points": 2,
+        "words": [
+          "sauna",
+          "hot tub",
+          "hottub",
+          "cold plunge",
+          "soaking tub",
+          "cedar tub",
+          "outdoor tub",
+          "outdoor bath",
+          "onsen",
+          "outdoor shower",
+          "architect",
+          "architectural",
+          "architect-designed"
+        ]
+      }
+    }
+  }
+}

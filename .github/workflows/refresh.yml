@@ -1,0 +1,62 @@
+name: Refresh radar
+
+on:
+  schedule:
+    - cron: "17 14 * * *" # each day at 14:17 UTC (6:17 am Pacific in winter)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "site/index.html"
+      - "radar/**"
+      - "run.py"
+      - "config.json"
+      - "stays_seed.json"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Refresh data
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python run.py
+
+      # The data folder holds price history, the SerpApi budget count, and
+      # caches. The next run needs these files, so the job commits them.
+      - name: Save data in the repository
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Daily data refresh"
+          git push
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5

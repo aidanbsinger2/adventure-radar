@@ -1,0 +1,402 @@
+[
+ {
+  "name": "The Sea Ranch Lodge",
+  "town": "Sea Ranch",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Coastal lodge",
+  "link": "https://thesearanchlodge.com",
+  "named_by": "Michelin 1 Key, Condé Nast Readers' Choice",
+  "splurge": false
+ },
+ {
+  "name": "Timber Cove Resort",
+  "town": "Jenner",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Cliff resort",
+  "link": "https://timbercoveresort.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "The Lodge at Bodega Bay",
+  "town": "Bodega Bay",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Coastal lodge",
+  "link": "https://lodgeatbodegabay.com",
+  "named_by": "Condé Nast Readers' Choice, Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Harbor House Inn",
+  "town": "Elk",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Cliff inn",
+  "link": "https://theharborhouseinn.com",
+  "named_by": "Michelin 1 Key",
+  "splurge": false
+ },
+ {
+  "name": "SCP Mendocino Inn & Farm",
+  "town": "Little River",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Inn and farm",
+  "link": "https://scphotel.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "La Bahia Hotel & Spa",
+  "town": "Santa Cruz",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Beach hotel",
+  "link": "https://labahiahotel.com",
+  "named_by": "Michelin 1 Key, Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "East Brother Light Station",
+  "town": "Richmond",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Lighthouse bed and breakfast on an island",
+  "link": "https://ebls.org",
+  "named_by": "US Lighthouse Society, 7x7",
+  "splurge": false
+ },
+ {
+  "name": "Point Cabrillo Light Station",
+  "town": "Mendocino",
+  "state": "California",
+  "category": "ocean",
+  "kind": "Lighthouse keeper cottages",
+  "link": "https://pointcabrillo.org",
+  "named_by": "US Lighthouse Society",
+  "splurge": false
+ },
+ {
+  "name": "Edgewood Tahoe Resort",
+  "town": "Stateline",
+  "state": "Nevada",
+  "category": "mountain",
+  "kind": "Lake resort",
+  "link": "https://edgewoodtahoe.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Desolation Hotel Hope Valley",
+  "town": "Markleeville",
+  "state": "California",
+  "category": "mountain",
+  "kind": "Cabins and yurts",
+  "link": "https://desolationhotel.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Station House Inn",
+  "town": "South Lake Tahoe",
+  "state": "California",
+  "category": "mountain",
+  "kind": "Inn",
+  "link": "https://stationhouseinn.com",
+  "named_by": "Condé Nast Readers' Choice",
+  "splurge": false
+ },
+ {
+  "name": "AutoCamp Yosemite",
+  "town": "Midpines",
+  "state": "California",
+  "category": "mountain",
+  "kind": "Airstreams and cabins",
+  "link": "https://autocamp.com",
+  "named_by": "Field Mag",
+  "splurge": false
+ },
+ {
+  "name": "The Holbrooke Hotel",
+  "town": "Grass Valley",
+  "state": "California",
+  "category": "mountain",
+  "kind": "Gold Rush hotel",
+  "link": "https://holbrooke.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Cozy Luxury Yurt at Lazy Dog Ranch",
+  "town": "Nevada City",
+  "state": "California",
+  "category": "mountain",
+  "kind": "Yurt",
+  "link": "https://www.hipcamp.com",
+  "named_by": "Hipcamp Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Treebones Resort",
+  "town": "Big Sur",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Yurts and a human nest",
+  "link": "https://treebonesresort.com",
+  "named_by": "Sunset Travel Awards 2026, Field Mag",
+  "splurge": false
+ },
+ {
+  "name": "Waterfall Camp",
+  "town": "Mendocino",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Camp",
+  "link": "https://www.hipcamp.com",
+  "named_by": "Hipcamp Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Salmon Creek Ranch",
+  "town": "Bodega Bay",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Ranch camp",
+  "link": "https://www.hipcamp.com",
+  "named_by": "Hipcamp Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "The Oak Show",
+  "town": "Albion",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Camp",
+  "link": "https://www.hipcamp.com",
+  "named_by": "Hipcamp Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Mendocino Grove",
+  "town": "Mendocino",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Glamping tents",
+  "link": "https://mendocinogrove.com",
+  "named_by": "Field Mag",
+  "splurge": false
+ },
+ {
+  "name": "Wildhaven Sonoma",
+  "town": "Healdsburg",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Safari tents",
+  "link": "https://wildhavensonoma.com",
+  "named_by": "Field Mag",
+  "splurge": false
+ },
+ {
+  "name": "The Spectacular Spyglass Treehouse",
+  "town": "Occidental",
+  "state": "California",
+  "category": "adventure",
+  "kind": "Treehouse with sauna",
+  "link": "https://www.vrbo.com/3724140",
+  "named_by": "Airbnb most wish-listed in California 2025",
+  "splurge": false
+ },
+ {
+  "name": "Wilbur Hot Springs",
+  "town": "Williams",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Hot spring resort",
+  "link": "https://wilburhotsprings.com",
+  "named_by": "CaliHotSprings, Territory Supply",
+  "splurge": false
+ },
+ {
+  "name": "Vichy Springs Resort",
+  "town": "Ukiah",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Hot spring resort",
+  "link": "https://vichysprings.com",
+  "named_by": "CaliHotSprings",
+  "splurge": false
+ },
+ {
+  "name": "Orr Hot Springs",
+  "town": "Ukiah",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Hot spring resort",
+  "link": "https://orrhotsprings.org",
+  "named_by": "CaliHotSprings",
+  "splurge": false
+ },
+ {
+  "name": "Sierra Hot Springs",
+  "town": "Sierraville",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Hot spring lodge",
+  "link": "https://sierrahotsprings.org",
+  "named_by": "CaliHotSprings",
+  "splurge": false
+ },
+ {
+  "name": "Harbin Hot Springs",
+  "town": "Middletown",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Hot spring retreat",
+  "link": "https://harbin.org",
+  "named_by": "CaliHotSprings",
+  "splurge": false
+ },
+ {
+  "name": "Indian Springs Calistoga",
+  "town": "Calistoga",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Mineral pool resort",
+  "link": "https://indianspringscalistoga.com",
+  "named_by": "CaliHotSprings",
+  "splurge": false
+ },
+ {
+  "name": "The Sonoma Spyglass",
+  "town": "Sebastopol",
+  "state": "California",
+  "category": "relaxing",
+  "kind": "Tiny house with sauna",
+  "link": "https://www.vrbo.com/4158782",
+  "named_by": "Rexby guide of katyandryanroam",
+  "splurge": false
+ },
+ {
+  "name": "Dr. Wilkinson's Backyard Resort",
+  "town": "Calistoga",
+  "state": "California",
+  "category": "quirky",
+  "kind": "Retro motor lodge with mud baths",
+  "link": "https://drwilkinson.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Dawn Ranch",
+  "town": "Guerneville",
+  "state": "California",
+  "category": "quirky",
+  "kind": "River cabins",
+  "link": "https://dawnranch.com",
+  "named_by": "Sunset Travel Awards 2026, Mr and Mrs Smith",
+  "splurge": false
+ },
+ {
+  "name": "The National Exchange Hotel",
+  "town": "Nevada City",
+  "state": "California",
+  "category": "quirky",
+  "kind": "Victorian hotel",
+  "link": "https://thenationalexchangehotel.com",
+  "named_by": "Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "The Andiron Seaside Inn & Cabins",
+  "town": "Little River",
+  "state": "California",
+  "category": "quirky",
+  "kind": "Vintage cabins",
+  "link": "https://theandiron.com",
+  "named_by": "The Bold Italic",
+  "splurge": false
+ },
+ {
+  "name": "HI Pigeon Point Lighthouse Hostel",
+  "town": "Pescadero",
+  "state": "California",
+  "category": "quirky",
+  "kind": "Lighthouse hostel",
+  "link": "https://www.hiusa.org",
+  "named_by": "US Lighthouse Society",
+  "splurge": false
+ },
+ {
+  "name": "The Cottages at Little Saint",
+  "town": "Healdsburg",
+  "state": "California",
+  "category": "quirky",
+  "kind": "Cottages",
+  "link": "https://littlesainthealdsburg.com",
+  "named_by": "Michelin 1 Key, Sunset Travel Awards 2026",
+  "splurge": false
+ },
+ {
+  "name": "Post Ranch Inn",
+  "town": "Big Sur",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Cliff resort",
+  "link": "https://postranchinn.com",
+  "named_by": "Michelin 3 Keys",
+  "splurge": true
+ },
+ {
+  "name": "Alila Ventana Big Sur",
+  "town": "Big Sur",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Resort",
+  "link": "https://ventanabigsur.com",
+  "named_by": "Michelin 2 Keys, Sunset Travel Awards 2026",
+  "splurge": true
+ },
+ {
+  "name": "Auberge du Soleil",
+  "town": "Rutherford",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Wine country resort",
+  "link": "https://aubergeresorts.com",
+  "named_by": "Michelin 3 Keys, Condé Nast Readers' Choice",
+  "splurge": true
+ },
+ {
+  "name": "Montage Healdsburg",
+  "town": "Healdsburg",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Vineyard resort",
+  "link": "https://montagehotels.com",
+  "named_by": "Michelin 2 Keys, Sunset Travel Awards 2026",
+  "splurge": true
+ },
+ {
+  "name": "The Madrona",
+  "town": "Healdsburg",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Mansion hotel",
+  "link": "https://themadronahotel.com",
+  "named_by": "Michelin 2 Keys, Condé Nast Readers' Choice",
+  "splurge": true
+ },
+ {
+  "name": "Farmhouse Inn",
+  "town": "Forestville",
+  "state": "California",
+  "category": "luxury",
+  "kind": "Country inn",
+  "link": "https://farmhouseinn.com",
+  "named_by": "Condé Nast Readers' Choice, Sunset Travel Awards 2026",
+  "splurge": true
+ }
+]
