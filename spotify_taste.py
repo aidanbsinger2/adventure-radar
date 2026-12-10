@@ -2,13 +2,15 @@
 """Read your Spotify taste into taste_artists.txt, taste_playlist_artists.txt,
 and taste_genres.txt.
 
-Usage:  python3 spotify_taste.py <spotify client id>
+Usage:  python3 spotify_taste.py <spotify client id> [--reset]
 
 Sources in the Spotify account:
 - top artists (last month, last 6 months, all time) and followed artists,
-- Liked Songs: each artist with 2 or more liked songs,
-- playlists: each artist with a song in a playlist of the account,
+- playlists and Liked Songs: each artist with a song in a playlist,
 - the genres that Spotify gives for the top and followed artists.
+
+Core artists (phone alerts): top artists, followed artists, and artists with
+many songs in the playlists. All other playlist artists show on the page only.
 
 One-time setup in the Spotify developer dashboard (developer.spotify.com):
 create an app, select "Web API", and add this redirect URI exactly:
@@ -41,6 +43,7 @@ SCOPES = "user-top-read user-follow-read user-library-read playlist-read-private
 HERE = Path(__file__).resolve().parent
 MAX_LIKED = 4000  # liked songs to read
 MAX_PLAYLISTS = 100
+CORE_MIN_SONGS = 8  # songs in the playlists that make an artist a core artist
 API = "https://api.spotify.com/v1"
 
 
@@ -198,35 +201,44 @@ def merge(path, new):
 
 
 def main():
-    if len(sys.argv) != 2:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 1:
         sys.exit(__doc__)
-    token = authorize(sys.argv[1].strip())
+    if "--reset" in sys.argv:  # start the lists again, for example after a rule change
+        for name in ("taste_artists.txt", "taste_playlist_artists.txt"):
+            (HERE / name).unlink(missing_ok=True)
+    token = authorize(args[0].strip())
     names, genres = top_and_followed(token)
     print(f"Top and followed artists: {len(set(names))}")
-    try:
-        liked, read = liked_songs(token)
-        keep = [a for a, n in liked.most_common() if n >= 2]
-        print(f"Liked Songs: read {read} songs, {len(keep)} artists with 2 or more liked songs")
-        names += keep
-    except Exception as err:
-        print(f"Liked Songs: not read ({err})")
-    core = merge(HERE / "taste_artists.txt", names)
-    print(f"\ntaste_artists.txt now has {len(core)} core artists (top, followed, liked). These give phone alerts.")
+
+    songs = Counter()  # songs per artist in the playlists and in Liked Songs
     try:
         lists, read, refused = playlists(token)
-        keep = [a for a, _ in lists.most_common()]
-        print(f"Playlists: read {read} playlists, Spotify refused {refused}, {len(keep)} artists")
-        more = merge(HERE / "taste_playlist_artists.txt", keep)
-        print(f"taste_playlist_artists.txt now has {len(more)} artists. These show on the page only.")
+        songs.update(lists)
+        print(f"Playlists: read {read} playlists, Spotify refused {refused}, {len(lists)} artists")
     except Exception as err:
         print(f"Playlists: not read ({err})")
+    try:
+        liked, read = liked_songs(token)
+        songs.update(liked)  # Liked Songs counts as one more playlist
+        print(f"Liked Songs: read {read} songs")
+    except Exception as err:
+        print(f"Liked Songs: not read ({err})")
+    for n in (3, 5, 8, 12, 20):
+        print(f"  artists with {n} or more songs: {sum(1 for c in songs.values() if c >= n)}")
 
+    # Core artists give phone alerts: top, followed, and many songs in the playlists.
+    heavy = [a for a, c in songs.most_common() if c >= CORE_MIN_SONGS]
+    core = merge(HERE / "taste_artists.txt", names + heavy)
+    core_set = {c.lower() for c in core}
+    rest = [a for a, _ in songs.most_common() if a.lower() not in core_set]
+    more = merge(HERE / "taste_playlist_artists.txt", rest)
+    print(f"\ntaste_artists.txt: {len(core)} core artists (top, followed, or {CORE_MIN_SONGS}+ songs). These give phone alerts.")
+    print(f"taste_playlist_artists.txt: {len(more)} more playlist artists. These show on the page only.")
     top_genres = [g for g, _ in genres.most_common(30)]
     if top_genres:
         all_genres = merge(HERE / "taste_genres.txt", top_genres)
         print(f"taste_genres.txt now has {len(all_genres)} genres. Most frequent: " + ", ".join(top_genres[:10]))
-    else:
-        print("Spotify gave no genres for these artists.")
 
 
 if __name__ == "__main__":
