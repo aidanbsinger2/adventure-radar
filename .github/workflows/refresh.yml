@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 14 * * *" # each day at 14:17 UTC (6:17 am Pacific in winter)
   workflow_dispatch:
+    inputs:
+      force_airbnb:
+        description: "Run the Airbnb search now (the monthly budget still applies)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -44,7 +49,7 @@ jobs:
           TASTE_ARTISTS: ${{ secrets.TASTE_ARTISTS }}
           TASTE_GENRES: ${{ secrets.TASTE_GENRES }}
           TASTE_PLAYLIST_ARTISTS: ${{ secrets.TASTE_PLAYLIST_ARTISTS }}
-        run: python run.py
+        run: python run.py ${{ inputs.force_airbnb && '--force-airbnb' || '' }}
 
       # The data folder holds price history, the SerpApi budget count, and
       # caches. The next run needs these files, so the job commits them.

@@ -1,0 +1,503 @@
+{
+ "towns": [
+  {
+   "name": "Mendocino",
+   "lat": 39.3075,
+   "lon": -123.7989,
+   "wine": false
+  },
+  {
+   "name": "Elk",
+   "lat": 39.1302,
+   "lon": -123.7178,
+   "wine": false
+  },
+  {
+   "name": "Gualala",
+   "lat": 38.7657,
+   "lon": -123.5281,
+   "wine": false
+  },
+  {
+   "name": "Jenner",
+   "lat": 38.4496,
+   "lon": -123.1156,
+   "wine": false
+  },
+  {
+   "name": "Bodega Bay",
+   "lat": 38.3332,
+   "lon": -123.0481,
+   "wine": false
+  },
+  {
+   "name": "Point Reyes Station",
+   "lat": 38.0691,
+   "lon": -122.8069,
+   "wine": false
+  },
+  {
+   "name": "Inverness",
+   "lat": 38.101,
+   "lon": -122.8569,
+   "wine": false
+  },
+  {
+   "name": "Stinson Beach",
+   "lat": 37.9005,
+   "lon": -122.6444,
+   "wine": false
+  },
+  {
+   "name": "Bolinas",
+   "lat": 37.9094,
+   "lon": -122.6864,
+   "wine": false
+  },
+  {
+   "name": "Muir Beach",
+   "lat": 37.8621,
+   "lon": -122.5814,
+   "wine": false
+  },
+  {
+   "name": "Half Moon Bay",
+   "lat": 37.4635,
+   "lon": -122.4286,
+   "wine": false
+  },
+  {
+   "name": "Pescadero",
+   "lat": 37.2549,
+   "lon": -122.3814,
+   "wine": false
+  },
+  {
+   "name": "Carmel-by-the-Sea",
+   "lat": 36.5552,
+   "lon": -121.9233,
+   "wine": false
+  },
+  {
+   "name": "Pacific Grove",
+   "lat": 36.6177,
+   "lon": -121.9166,
+   "wine": false
+  },
+  {
+   "name": "Capitola",
+   "lat": 36.9752,
+   "lon": -121.9533,
+   "wine": false
+  },
+  {
+   "name": "Healdsburg",
+   "lat": 38.6105,
+   "lon": -122.8692,
+   "wine": true
+  },
+  {
+   "name": "Geyserville",
+   "lat": 38.7077,
+   "lon": -122.9025,
+   "wine": true
+  },
+  {
+   "name": "Calistoga",
+   "lat": 38.5788,
+   "lon": -122.5797,
+   "wine": true
+  },
+  {
+   "name": "St. Helena",
+   "lat": 38.5052,
+   "lon": -122.4703,
+   "wine": true
+  },
+  {
+   "name": "Yountville",
+   "lat": 38.4016,
+   "lon": -122.3608,
+   "wine": true
+  },
+  {
+   "name": "Glen Ellen",
+   "lat": 38.3641,
+   "lon": -122.5242,
+   "wine": true
+  },
+  {
+   "name": "Kenwood",
+   "lat": 38.4138,
+   "lon": -122.5461,
+   "wine": true
+  },
+  {
+   "name": "Sonoma",
+   "lat": 38.2919,
+   "lon": -122.458,
+   "wine": true
+  },
+  {
+   "name": "Philo",
+   "lat": 39.0657,
+   "lon": -123.445,
+   "wine": true
+  },
+  {
+   "name": "Boonville",
+   "lat": 39.0091,
+   "lon": -123.3661,
+   "wine": true
+  },
+  {
+   "name": "Guerneville",
+   "lat": 38.5019,
+   "lon": -122.9961,
+   "wine": false
+  },
+  {
+   "name": "Occidental",
+   "lat": 38.4074,
+   "lon": -122.9483,
+   "wine": false
+  },
+  {
+   "name": "Sebastopol",
+   "lat": 38.4021,
+   "lon": -122.8239,
+   "wine": true
+  },
+  {
+   "name": "Nevada City",
+   "lat": 39.2617,
+   "lon": -121.0178,
+   "wine": false
+  },
+  {
+   "name": "Truckee",
+   "lat": 39.328,
+   "lon": -120.1833,
+   "wine": false
+  },
+  {
+   "name": "Tahoe City",
+   "lat": 39.1721,
+   "lon": -120.1388,
+   "wine": false
+  },
+  {
+   "name": "Murphys",
+   "lat": 38.1377,
+   "lon": -120.4594,
+   "wine": true
+  },
+  {
+   "name": "Carmel Valley Village",
+   "lat": 36.5061,
+   "lon": -121.7659,
+   "wine": true
+  },
+  {
+   "name": "Sausalito",
+   "lat": 37.8591,
+   "lon": -122.4852,
+   "wine": false
+  },
+  {
+   "name": "Tiburon",
+   "lat": 37.8735,
+   "lon": -122.4566,
+   "wine": false
+  },
+  {
+   "name": "Big Sur",
+   "lat": 36.2702,
+   "lon": -121.8075,
+   "wine": false
+  },
+  {
+   "name": "Little River",
+   "lat": 39.2707,
+   "lon": -123.7883,
+   "wine": false
+  },
+  {
+   "name": "Albion",
+   "lat": 39.2235,
+   "lon": -123.7686,
+   "wine": false
+  },
+  {
+   "name": "Point Arena",
+   "lat": 38.9088,
+   "lon": -123.6931,
+   "wine": false
+  },
+  {
+   "name": "Tomales",
+   "lat": 38.2463,
+   "lon": -122.9056,
+   "wine": false
+  },
+  {
+   "name": "Duncans Mills",
+   "lat": 38.4538,
+   "lon": -123.055,
+   "wine": false
+  },
+  {
+   "name": "Graton",
+   "lat": 38.4363,
+   "lon": -122.8697,
+   "wine": false
+  }
+ ],
+ "parks": [
+  {
+   "name": "Point Reyes National Seashore",
+   "south": 37.8964,
+   "north": 38.2447,
+   "west": -123.0286,
+   "east": -122.7012
+  },
+  {
+   "name": "Mount Tamalpais State Park",
+   "south": 37.8672,
+   "north": 37.9265,
+   "west": -122.6651,
+   "east": -122.5537
+  },
+  {
+   "name": "Muir Woods National Monument",
+   "south": 37.887,
+   "north": 37.904,
+   "west": -122.6011,
+   "east": -122.5612
+  },
+  {
+   "name": "Samuel P. Taylor State Park",
+   "south": 38.0021,
+   "north": 38.047,
+   "west": -122.7472,
+   "east": -122.6982
+  },
+  {
+   "name": "Tomales Bay State Park",
+   "south": 38.0749,
+   "north": 38.1787,
+   "west": -122.9079,
+   "east": -122.8352
+  },
+  {
+   "name": "Sonoma Coast State Park",
+   "south": 38.2982,
+   "north": 38.4857,
+   "west": -123.183,
+   "east": -122.9986
+  },
+  {
+   "name": "Salt Point State Park",
+   "south": 38.551,
+   "north": 38.6287,
+   "west": -123.3721,
+   "east": -123.2826
+  },
+  {
+   "name": "Armstrong Redwoods State Natural Reserve",
+   "south": 38.5309,
+   "north": 38.5524,
+   "west": -123.0302,
+   "east": -122.9978
+  },
+  {
+   "name": "Russian Gulch State Park",
+   "south": 39.3212,
+   "north": 39.3376,
+   "west": -123.815,
+   "east": -123.744
+  },
+  {
+   "name": "Van Damme State Park",
+   "south": 39.2622,
+   "north": 39.2888,
+   "west": -123.8038,
+   "east": -123.7152
+  },
+  {
+   "name": "Mendocino Headlands State Park",
+   "south": 39.304,
+   "north": 39.3041,
+   "west": -123.8026,
+   "east": -123.8025
+  },
+  {
+   "name": "MacKerricher State Park",
+   "south": 39.4461,
+   "north": 39.5576,
+   "west": -123.815,
+   "east": -123.7568
+  },
+  {
+   "name": "Hendy Woods State Park",
+   "south": 39.0543,
+   "north": 39.0857,
+   "west": -123.4883,
+   "east": -123.4555
+  },
+  {
+   "name": "Big Basin Redwoods State Park",
+   "south": 37.0946,
+   "north": 37.2163,
+   "west": -122.3176,
+   "east": -122.1557
+  },
+  {
+   "name": "Henry Cowell Redwoods State Park",
+   "south": 37.0093,
+   "north": 37.1059,
+   "west": -122.1423,
+   "east": -122.0345
+  },
+  {
+   "name": "Butano State Park",
+   "south": 37.1847,
+   "north": 37.2297,
+   "west": -122.3498,
+   "east": -122.2566
+  },
+  {
+   "name": "Año Nuevo State Park",
+   "south": 37.107,
+   "north": 37.1947,
+   "west": -122.3634,
+   "east": -122.3041
+  },
+  {
+   "name": "Wilder Ranch State Park",
+   "south": 36.9518,
+   "north": 37.0496,
+   "west": -122.2288,
+   "east": -122.0689
+  },
+  {
+   "name": "Point Lobos State Natural Reserve",
+   "south": 36.5056,
+   "north": 36.5243,
+   "west": -121.9549,
+   "east": -121.9286
+  },
+  {
+   "name": "Garrapata State Park",
+   "south": 36.4177,
+   "north": 36.4994,
+   "west": -121.937,
+   "east": -121.8894
+  },
+  {
+   "name": "Pfeiffer Big Sur State Park",
+   "south": 36.2335,
+   "north": 36.2699,
+   "west": -121.7966,
+   "east": -121.7523
+  },
+  {
+   "name": "Julia Pfeiffer Burns State Park",
+   "south": 36.1466,
+   "north": 36.1925,
+   "west": -121.6989,
+   "east": -121.6418
+  },
+  {
+   "name": "Andrew Molera State Park",
+   "south": 36.2493,
+   "north": 36.3099,
+   "west": -121.861,
+   "east": -121.7965
+  },
+  {
+   "name": "Yosemite National Park",
+   "south": 37.4921,
+   "north": 38.1863,
+   "west": -119.8862,
+   "east": -119.1995
+  },
+  {
+   "name": "Emerald Bay State Park",
+   "south": 38.9475,
+   "north": 38.9734,
+   "west": -120.112,
+   "east": -120.0741
+  },
+  {
+   "name": "D. L. Bliss State Park",
+   "south": 38.9656,
+   "north": 39.0032,
+   "west": -120.1117,
+   "east": -120.084
+  },
+  {
+   "name": "Sugar Pine Point State Park",
+   "south": 39.0192,
+   "north": 39.0651,
+   "west": -120.1691,
+   "east": -120.1109
+  },
+  {
+   "name": "Donner Memorial State Park",
+   "south": 39.2859,
+   "north": 39.3271,
+   "west": -120.3099,
+   "east": -120.2268
+  },
+  {
+   "name": "Robert Louis Stevenson State Park",
+   "south": 38.5916,
+   "north": 38.685,
+   "west": -122.6503,
+   "east": -122.5443
+  },
+  {
+   "name": "Bothe-Napa Valley State Park",
+   "south": 38.528,
+   "north": 38.5534,
+   "west": -122.5873,
+   "east": -122.5072
+  },
+  {
+   "name": "Jack London State Historic Park",
+   "south": 38.3311,
+   "north": 38.3591,
+   "west": -122.5745,
+   "east": -122.5318
+  },
+  {
+   "name": "Sugarloaf Ridge State Park",
+   "south": 38.4295,
+   "north": 38.4947,
+   "west": -122.5722,
+   "east": -122.4781
+  },
+  {
+   "name": "South Yuba River State Park",
+   "south": 39.2763,
+   "north": 39.3455,
+   "west": -121.2072,
+   "east": -120.8712
+  },
+  {
+   "name": "Gualala Point Regional Park",
+   "south": 38.7552,
+   "north": 38.7688,
+   "west": -123.534,
+   "east": -123.5141
+  },
+  {
+   "name": "Manchester State Park",
+   "south": 38.9517,
+   "north": 39.0065,
+   "west": -123.7603,
+   "east": -123.6849
+  }
+ ]
+}

@@ -231,7 +231,7 @@
   },
   "airbnb": {
     "min_hours_between_runs": 160,
-    "areas_per_run": 5,
+    "areas_per_run": 7,
     "planned_days_ahead": 35,
     "last_minute_days_ahead": 2,
     "last_minute_deal_pct": 15,
@@ -245,92 +245,217 @@
         "nightly_min": 100,
         "nightly_max": 400,
         "last_minute": true
-      },
-      {
-        "key": "group",
-        "label": "Group of 6",
-        "adults": 6,
-        "bedrooms": 3,
-        "nightly_min": 200,
-        "nightly_max": 800,
-        "last_minute": false
       }
     ],
     "areas": [
       {
-        "name": "Russian River",
-        "q": "Guerneville, CA",
-        "category": "relaxing",
-        "lat": 38.5,
-        "lon": -122.99
-      },
-      {
-        "name": "Sonoma Coast",
-        "q": "Bodega Bay, CA",
+        "name": "Mendocino",
         "category": "ocean",
-        "lat": 38.33,
-        "lon": -123.05
+        "lat": 39.305,
+        "lon": -123.795,
+        "box": [
+          39.375,
+          -123.69,
+          39.235,
+          -123.87
+        ]
       },
       {
-        "name": "Mendocino Coast",
-        "q": "Mendocino, CA",
+        "name": "Elk and Albion",
         "category": "ocean",
-        "lat": 39.31,
-        "lon": -123.8
+        "lat": 39.18,
+        "lon": -123.74,
+        "box": [
+          39.25,
+          -123.64,
+          39.11,
+          -123.82
+        ]
       },
       {
-        "name": "Point Reyes",
-        "q": "Inverness, CA",
+        "name": "Sea Ranch and Gualala",
         "category": "ocean",
-        "lat": 38.1,
-        "lon": -122.86
+        "lat": 38.73,
+        "lon": -123.47,
+        "box": [
+          38.8,
+          -123.37,
+          38.66,
+          -123.55
+        ]
       },
       {
-        "name": "Healdsburg",
-        "q": "Healdsburg, CA",
+        "name": "Jenner and Bodega Bay",
+        "category": "ocean",
+        "lat": 38.39,
+        "lon": -123.07,
+        "box": [
+          38.46,
+          -122.98,
+          38.32,
+          -123.16
+        ]
+      },
+      {
+        "name": "Point Reyes and Inverness",
+        "category": "ocean",
+        "lat": 38.08,
+        "lon": -122.83,
+        "box": [
+          38.15,
+          -122.74,
+          38.01,
+          -122.92
+        ]
+      },
+      {
+        "name": "Stinson, Bolinas, Muir Beach",
+        "category": "ocean",
+        "lat": 37.89,
+        "lon": -122.63,
+        "box": [
+          37.96,
+          -122.54,
+          37.82,
+          -122.72
+        ]
+      },
+      {
+        "name": "Half Moon Bay and Pescadero",
+        "category": "ocean",
+        "lat": 37.36,
+        "lon": -122.4,
+        "box": [
+          37.49,
+          -122.33,
+          37.23,
+          -122.47
+        ]
+      },
+      {
+        "name": "Carmel",
+        "category": "ocean",
+        "lat": 36.53,
+        "lon": -121.92,
+        "box": [
+          36.6,
+          -121.81,
+          36.46,
+          -121.99
+        ]
+      },
+      {
+        "name": "Big Sur",
+        "category": "ocean",
+        "lat": 36.25,
+        "lon": -121.78,
+        "box": [
+          36.37,
+          -121.66,
+          36.07,
+          -121.86
+        ]
+      },
+      {
+        "name": "Healdsburg and Dry Creek",
         "category": "relaxing",
-        "lat": 38.61,
-        "lon": -122.87
+        "lat": 38.63,
+        "lon": -122.9,
+        "box": [
+          38.7,
+          -122.81,
+          38.56,
+          -122.99
+        ]
       },
       {
-        "name": "Napa Valley",
-        "q": "Calistoga, CA",
+        "name": "Calistoga and St. Helena",
         "category": "relaxing",
-        "lat": 38.58,
-        "lon": -122.58
+        "lat": 38.54,
+        "lon": -122.52,
+        "box": [
+          38.61,
+          -122.43,
+          38.47,
+          -122.61
+        ]
       },
       {
-        "name": "Santa Cruz Mountains",
-        "q": "Boulder Creek, CA",
+        "name": "Glen Ellen and Kenwood",
+        "category": "relaxing",
+        "lat": 38.39,
+        "lon": -122.53,
+        "box": [
+          38.46,
+          -122.44,
+          38.32,
+          -122.62
+        ]
+      },
+      {
+        "name": "Anderson Valley",
+        "category": "relaxing",
+        "lat": 39.04,
+        "lon": -123.41,
+        "box": [
+          39.11,
+          -123.32,
+          38.97,
+          -123.5
+        ]
+      },
+      {
+        "name": "Russian River redwoods",
+        "category": "relaxing",
+        "lat": 38.46,
+        "lon": -122.98,
+        "box": [
+          38.53,
+          -122.89,
+          38.39,
+          -123.07
+        ]
+      },
+      {
+        "name": "Tahoe West Shore",
         "category": "mountain",
-        "lat": 37.13,
-        "lon": -122.12
+        "lat": 39.13,
+        "lon": -120.16,
+        "box": [
+          39.2,
+          -120.09,
+          39.0,
+          -120.21
+        ]
       },
       {
-        "name": "Big Sur and Carmel",
-        "q": "Big Sur, CA",
-        "category": "ocean",
-        "lat": 36.27,
-        "lon": -121.81
-      },
-      {
-        "name": "North Lake Tahoe",
-        "q": "Truckee, CA",
-        "category": "mountain",
-        "lat": 39.33,
-        "lon": -120.18
-      },
-      {
-        "name": "Gold Country",
-        "q": "Nevada City, CA",
+        "name": "Nevada City",
         "category": "mountain",
         "lat": 39.26,
-        "lon": -121.02
+        "lon": -121.02,
+        "box": [
+          39.33,
+          -120.93,
+          39.19,
+          -121.11
+        ]
+      },
+      {
+        "name": "Yosemite West and Wawona",
+        "category": "mountain",
+        "lat": 37.6,
+        "lon": -119.7,
+        "box": [
+          37.7,
+          -119.6,
+          37.5,
+          -119.8
+        ]
       }
     ],
     "standout": {
-      "min_rating": 4.95,
-      "min_reviews": 150,
+      "min_rating": 4.9,
+      "min_reviews": 100,
       "unusual_min_rating": 4.85,
       "unusual_min_reviews": 40,
       "unusual_types": [
@@ -368,7 +493,9 @@
         "outdoor bath",
         "onsen"
       ],
-      "max_drive_hours": 4.2
+      "max_drive_hours": 4.2,
+      "setting_min_rating": 4.85,
+      "setting_min_reviews": 40
     }
   },
   "alerts": {

@@ -12,13 +12,14 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE_DATA = ROOT / "site" / "data"
 
+UA_APP = "adventure-radar/1.0 (hobby project)"
 UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 
 
-def http_get(url, timeout=30, retries=2, pause=1.5):
+def http_get(url, timeout=30, retries=2, pause=1.5, ua=None):
     """GET a URL and return the body as bytes."""
     last = None
     for attempt in range(retries + 1):
@@ -26,7 +27,7 @@ def http_get(url, timeout=30, retries=2, pause=1.5):
             req = urllib.request.Request(
                 url,
                 headers={
-                    "User-Agent": UA,
+                    "User-Agent": ua or UA,
                     "Accept": "*/*",
                     "Accept-Encoding": "gzip",
                 },

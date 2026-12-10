@@ -25,7 +25,7 @@ import statistics
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from . import serp
+from . import serp, setting
 from .common import DATA, load_json, miles_between, save_json
 
 STATE_FILE = DATA / "airbnb_state.json"
@@ -52,7 +52,6 @@ def _search(key, cfg, area, group, check_in, check_out):
     nights = (check_out - check_in).days
     params = {
         "engine": "airbnb",
-        "q": area["q"],
         "check_in_date": check_in.isoformat(),
         "check_out_date": check_out.isoformat(),
         "adults": group["adults"],
@@ -61,6 +60,10 @@ def _search(key, cfg, area, group, check_in, check_out):
         "max_price": group["nightly_max"] * nights,
         "currency": "USD",
     }
+    if area.get("box"):  # north, east, south, west: only stays inside this map area
+        params["map_bounds"] = ",".join(str(v) for v in area["box"])
+    else:
+        params["q"] = area["q"]
     if group.get("bedrooms"):
         params["bedrooms"] = group["bedrooms"]
     if cfg.get("guest_favorite"):
@@ -121,23 +124,35 @@ def derive(x, cfg, order):
     comfort = bool(re.search(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", text, re.I))
     rating, reviews = x.get("rating") or 0, x.get("reviews") or 0
     passes = (rating >= bar["min_rating"] and reviews >= bar["min_reviews"]) or (
+        len(x.get("why") or []) >= 2 and rating >= bar["setting_min_rating"] and reviews >= bar["setting_min_reviews"]
+    ) or (
         unusual and rating >= bar["unusual_min_rating"] and reviews >= bar["unusual_min_reviews"]
     )
     if not passes or not x.get("by_group"):
         return None
     if (x.get("drive_hours") or 0) > bar.get("max_drive_hours", 99):
         return None  # the search area was wider than a weekend trip
+    if x.get("lat") is None or not x.get("why"):
+        return None  # no map position, or the map gives no reason to go there
     first = next(x["by_group"][k] for k in order + list(x["by_group"]) if k in x["by_group"])
     main = first.get("planned") or first.get("last_minute")
     # Rating pulled toward 4.8 with the weight of 100 reviews, on a 0 to 60 scale.
     adjusted = (reviews * rating + 100 * 4.8) / (reviews + 100)
     score = 60 * max(0.0, min(1.0, (adjusted - 4.8) / 0.2))
-    score += 20 * unusual + 10 * comfort + 10 * main["value_score"] / 100
-    cats = {x.get("area_category", "")}
+    score = 0.5 * score + min(40, 7 * x.get("why_points", 0))  # the place counts most
+    score += 8 * unusual + 6 * comfort + 6 * main["value_score"] / 100
+    kinds = {w["kind"] for w in x["why"]}
+    cats = set()
+    if "ocean" in kinds:
+        cats.add("ocean")
+    if "wine" in kinds or comfort:
+        cats.add("relaxing")
+    if "park" in kinds:
+        cats.update({"adventure"} | ({"mountain"} if x.get("area_category") == "mountain" else set()))
+    if x.get("area_category") == "mountain":
+        cats.add("mountain")
     if unusual:
         cats.add("quirky")
-    if comfort:
-        cats.add("relaxing")
     return {
         **x,
         "kind": kind,
@@ -186,11 +201,16 @@ def fetch(config, env, seeds, force=False):
     area_cat = {a["name"]: a["category"] for a in cfg["areas"]}
     seed_names = [re.sub(r"^the\s+", "", s["name"].lower()) for s in seeds]
     listings, seen = [], 0
-    for x in store["listings"].values():
-        if x.get("seen", "") < cutoff:
-            continue
+    places = setting.load_places()
+    recent = [x for x in store["listings"].values() if x.get("seen", "") >= cutoff]
+    located = [x for x in recent if x.get("lat") is not None and (x.get("rating") or 0) >= 4.8]
+    elev = setting.elevations(located)
+    coast = {a["name"] for a in cfg["areas"] if a["category"] == "ocean"}
+    for x in recent:
         seen += 1
         x["area_category"] = area_cat.get(x.get("area"), "")
+        if x.get("lat") is not None:
+            x["why"], x["why_points"] = setting.reasons(x, elev.get(x["id"]), places, x.get("area") in coast)
         item = derive(x, cfg, order)
         if item:
             item["curated"] = any(n in item["name"].lower() for n in seed_names)
@@ -201,7 +221,7 @@ def fetch(config, env, seeds, force=False):
         "seen": seen,
         "last_minute_log": store.get("last_minute_log", [])[-8:],
         "groups": [{"key": g["key"], "label": g["label"]} for g in cfg["groups"]],
-        "bar": {k: cfg["standout"][k] for k in ("min_rating", "min_reviews")},
+        "bar": {k: cfg["standout"][k] for k in ("min_rating", "min_reviews", "setting_min_rating", "setting_min_reviews")},
     }
     if status["state"] in ("ok", "cached"):
         status["note"] += f"; {len(listings)} of {seen} stays pass the bar"
@@ -224,6 +244,7 @@ def _run(config, key, store, areas, lm_groups):
         if gps.get("latitude") is not None:
             dist = miles_between(home["lat"], home["lon"], gps["latitude"], gps["longitude"])
             entry["drive_hours"] = round(dist * 1.3 / 54, 1)
+            entry["lat"], entry["lon"] = round(gps["latitude"], 5), round(gps["longitude"], 5)
         price = {
             "nightly": item.pop("nightly"),
             "value_score": item.pop("value_score"),

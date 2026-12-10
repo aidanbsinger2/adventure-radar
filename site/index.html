@@ -150,7 +150,7 @@
   </div>
   <div class="page" id="page-stays">
     <h2>Unique stays in Northern California</h2>
-    <p class="hint">Three sources: hand-picked stays that award lists and writers name, Airbnb stays that pass a high bar, and fire lookouts and cabins on Recreation.gov. The standout score of an Airbnb stay rises with a high rating from many reviews, an unusual property type, and a sauna or hot tub. The value score compares the stay with the price of similar stays in the same area for the same weekend, and 50 is average.</p>
+    <p class="hint">Three sources: stays that award lists and writers name, Airbnb stays for two in beautiful places, and fire lookouts and cabins on Recreation.gov. Each Airbnb stay shows the reason from the map in green, for example "Ocean within 0.5 mi" or "Walk to Mendocino". The value score compares the price with similar stays in the same area for the same weekend, and 50 is average.</p>
     <div class="subtabs" id="stay-tabs">
       <button data-s="top">Top picks</button>
       <button data-s="ocean">Ocean</button>
@@ -276,7 +276,7 @@ function airbnbCard(x, group) {
   const g = x.by_group[group], lm = g.last_minute, plan = g.planned, main = plan || lm;
   const tags = [];
   if (lm && lm.deal) tags.push(el("span", { class: "tag hot" }, `Last-minute deal: ${money(lm.nightly)} on ${day(lm.check_in)} (${lm.discount_pct}% less)`));
-  tags.push(el("span", { class: "tag " + (x.standout_score >= 65 ? "hot" : "good") }, `Standout ${x.standout_score}`));
+  (x.why || []).forEach((w) => tags.push(el("span", { class: "tag good" }, w.text)));
   if (x.unusual) tags.push(el("span", { class: "tag blue" }, x.kind));
   if (x.comfort) tags.push(el("span", { class: "tag blue" }, "Sauna or hot tub"));
   tags.push(el("span", { class: "tag" }, `Value ${main.value_score}`));
@@ -489,7 +489,7 @@ function render(r) {
         section("Last-minute deals for the next weekend", mine.filter(isDeal).map(card)),
         lmNote ? [el("p", { class: "hint" }, lmNote)] : [],
         section("Just opened: lookouts and cabins", stays.filter((s) => s.new_open.length).map(stayCard)),
-        section("Best Airbnb stays", mine.slice(0, 12).map(card), air.bar ? `Only stays that pass the bar: a rating of ${air.bar.min_rating} or more with ${air.bar.min_reviews} or more reviews, or an unusual property type with a good rating. ${air.listings.length} of ${air.seen} stays from the search pass.` : null),
+        section("Best Airbnb stays", mine.slice(0, 12).map(card), air.bar ? `A stay shows only when the map gives a reason: the ocean or a lake is near, a small town is in walking distance, the stay is in wine country, or a park is near. The green labels are those reasons. The rating must be ${air.bar.min_rating} or more with ${air.bar.min_reviews} or more reviews, or ${air.bar.setting_min_rating} or more with two reasons. ${air.listings.length} of ${air.seen} stays from the search pass.` : null),
       ];
     } else if (stayCat === "lookouts") {
       parts = [section("Fire lookouts and Forest Service cabins", stays.map(stayCard), "Date chips are open Friday and Saturday nights.")];
@@ -504,6 +504,7 @@ function render(r) {
     $("stay-body").replaceChildren(...(kids.length ? kids : [empty("No stays in this group.")]));
   };
   $("group-tabs").replaceChildren(...air.groups.map((g) => el("button", { "data-s": g.key }, "Airbnb for: " + g.label)));
+  $("group-tabs").style.display = air.groups.length > 1 ? "" : "none";
   if (air.groups.length) subtabs("group-tabs", (g) => { stayGroup = g; drawStays(); }, stayGroup);
   subtabs("stay-tabs", (s) => { stayCat = s; drawStays(); }, "top");
 
