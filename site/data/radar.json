@@ -3,17 +3,17 @@
   "flight_deals": {
    "state": "ok",
    "note": "16 deals",
-   "seconds": 1.8
+   "seconds": 1.9
   },
   "inspiration": {
    "state": "ok",
    "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 8.4
+   "seconds": 4.9
   },
   "stays": {
    "state": "ok",
-   "note": "19 lookouts and cabins; 10 not refreshed (rate limit), last good data shown",
-   "seconds": 75.6
+   "note": "19 lookouts and cabins",
+   "seconds": 188.6
   },
   "fares": {
    "state": "cached",
@@ -1596,7 +1596,7 @@
    "booked_pct": 40,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      37,
@@ -1694,7 +1694,7 @@
    "booked_pct": 11,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      51,
@@ -1785,7 +1785,7 @@
    "booked_pct": 12,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      54,
@@ -1945,7 +1945,7 @@
    "booked_pct": 93,
    "not_released": 148,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      50,
@@ -2185,7 +2185,7 @@
    "booked_pct": 80,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      44,
@@ -2265,7 +2265,7 @@
    "booked_pct": 55,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      36,
@@ -2345,7 +2345,7 @@
    "booked_pct": 60,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      38,
@@ -2585,7 +2585,7 @@
    "booked_pct": null,
    "not_released": 10,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      45,
@@ -2665,7 +2665,7 @@
    "booked_pct": null,
    "not_released": 0,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      37,
@@ -2905,7 +2905,7 @@
    "booked_pct": null,
    "not_released": 0,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      31,
@@ -50088,6 +50088,6 @@
    "label": "Designed comfort"
   }
  },
- "generated_at": "2026-12-10T00:41:22.597231+00:00",
+ "generated_at": "2026-12-10T00:45:25.638441+00:00",
  "home": "San Francisco"
 }
