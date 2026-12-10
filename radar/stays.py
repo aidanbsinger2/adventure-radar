@@ -84,7 +84,7 @@ def _nights(fid, cfg):
                 # "Available" on any site wins over every other status.
                 if status == "Available" or day not in nights:
                     nights[day] = status
-        time.sleep(1.2)
+        time.sleep(1.6)
     return nights
 
 
@@ -95,7 +95,13 @@ def fetch(config, previous_stays=()):
     previous = load_json(STATE_FILE, {})
     last_good = {s["id"]: s for s in previous_stays if not s.get("stale_error")}
     state, out, limited = {}, [], False
-    for fid, stay in _candidates(cfg, home).items():
+    # Check the stays with the oldest data first. When Recreation.gov limits the
+    # request rate, the next run then starts with the stays that were skipped.
+    candidates = sorted(
+        _candidates(cfg, home).items(),
+        key=lambda pair: previous.get(pair[0], {}).get("checked_at", ""),
+    )
+    for fid, stay in candidates:
         nights, error = {}, None
         if limited:
             error = "skipped: Recreation.gov rate limit"
@@ -133,7 +139,11 @@ def fetch(config, previous_stays=()):
         new_open = (
             [d for d in weekend if d not in set(prev.get("open", []))] if prev else []
         )
-        state[fid] = {"open": open_days, "checked": today}
+        state[fid] = {
+            "open": open_days,
+            "checked": today,
+            "checked_at": datetime.now().isoformat(timespec="seconds"),
+        }
         total = booked + len(open_days)
         stay.update(
             {
