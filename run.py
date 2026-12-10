@@ -10,7 +10,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from radar import airbnb, alerts, events, fares, feeds, flight_deals, stays, weather
+from radar import airbnb, alerts, events, fares, feeds, flight_deals, stays, weather, weekend
 from radar.common import ROOT, SITE_DATA, load_config, load_env, load_json, save_json
 
 OUT = SITE_DATA / "radar.json"
@@ -50,6 +50,11 @@ def main():
         if failed:
             note += f"; {failed} not refreshed (rate limit), last good data shown"
         return items, note
+
+    def do_weekend():
+        return weekend.fetch(config)
+
+    radar["weekend"] = step("weekend", do_weekend, {})
 
     def do_events():
         return events.fetch(config)

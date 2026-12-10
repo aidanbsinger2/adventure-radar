@@ -487,5 +487,57 @@
         "city": "Berkeley"
       }
     ]
+  },
+  "weekend": {
+    "places": [
+      {
+        "name": "San Francisco",
+        "about": "Home",
+        "lat": 37.775,
+        "lon": -122.419
+      },
+      {
+        "name": "Point Reyes",
+        "about": "Coast, 1 h",
+        "lat": 38.07,
+        "lon": -122.81
+      },
+      {
+        "name": "Healdsburg",
+        "about": "Wine country, 1.5 h",
+        "lat": 38.61,
+        "lon": -122.87
+      },
+      {
+        "name": "Santa Cruz",
+        "about": "Coast, 1.5 h",
+        "lat": 36.97,
+        "lon": -122.03
+      },
+      {
+        "name": "Mendocino",
+        "about": "Coast, 3 h",
+        "lat": 39.31,
+        "lon": -123.8
+      },
+      {
+        "name": "Big Sur",
+        "about": "Coast, 3 h",
+        "lat": 36.27,
+        "lon": -121.81
+      },
+      {
+        "name": "Lake Tahoe",
+        "about": "Mountains, 3.5 h",
+        "lat": 39.17,
+        "lon": -120.14
+      },
+      {
+        "name": "Yosemite Valley",
+        "about": "Mountains, 4 h",
+        "lat": 37.74,
+        "lon": -119.59
+      }
+    ]
   }
 }

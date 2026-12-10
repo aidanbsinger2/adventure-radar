@@ -79,6 +79,10 @@
   .hit .when small { display: block; color: var(--muted); font-weight: 500; }
   .hit .tags { justify-content: flex-end; max-width: 46%; }
   @media (max-width: 560px) { .hit .when { grid-row: 1; grid-column: 1; } .hit .tags { grid-row: 3; grid-column: 1 / -1; max-width: none; justify-content: flex-start; } }
+  .wk-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); }
+  .wk { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .wk b { font-size: 15px; } .wk .meta { margin-left: 6px; }
+  .wk table { margin-top: 4px; font-size: 13px; } .wk td { border: 0; padding: 2px 8px 2px 0; }
   .tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 8px; }
   .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-decoration: none; }
   .tile:hover { border-color: var(--accent); }
@@ -110,7 +114,7 @@
   <div class="sub" id="updated">Loading…</div>
 </header>
 <nav><div id="tabs">
-  <a href="#home" data-p="home">Radar</a>
+  <a href="#home" data-p="home">This weekend</a>
   <a href="#flights" data-p="flights">Flights</a>
   <a href="#stays" data-p="stays">Unique stays</a>
   <a href="#events" data-p="events">Events</a>
@@ -118,7 +122,11 @@
 </div></nav>
 <main>
   <div class="page" id="page-home">
-    <h2>New alerts</h2>
+    <h2 id="wk-title">This weekend</h2>
+    <p class="hint">The weather forecast for Friday to Sunday, your shows, popular events, and stays that are open for these dates.</p>
+    <div class="wk-grid" id="wk-weather"></div>
+    <div id="wk-body"></div>
+    <h2 style="margin-top:34px">New alerts</h2>
     <p class="hint">Rare items from the last 7 days: a lookout night that opened, a new low fare to a home city, a fare that is 60% or more below the usual fare, or a large last-minute price drop at a top stay.</p>
     <div class="hits" id="alerts"></div>
     <h3>Best on the radar now</h3>
@@ -380,6 +388,41 @@ function render(r) {
   const anywhere = (fares.anywhere || []).filter((d) => d.price <= 300 || d.discount_pct >= 60);
   const stays = r.stays || [];
 
+  // Home: this weekend
+  const wk = r.weekend || {};
+  if (wk.days) {
+    const inWeekend = (s) => s && wk.days.includes(s.slice(0, 10));
+    $("wk-title").textContent = `This weekend: ${day(wk.days[0])} to ${day(wk.days[2])}`;
+    const sky = (d) => d.snow_in >= 1 ? `Snow ${d.snow_in} in` : d.rain_pct >= 50 ? `Rain ${d.rain_pct}%` : d.sky;
+    const skyClass = (d) => d.snow_in >= 1 ? "blue" : d.rain_pct >= 50 ? "gold" : d.sky === "Clear" || d.sky === "Mostly clear" ? "good" : "";
+    $("wk-weather").replaceChildren(...(wk.places || []).map((p) => el("div", { class: "wk" },
+      el("b", {}, p.name), el("span", { class: "meta" }, p.about),
+      el("table", {}, p.days.map((d) => el("tr", {},
+        el("td", {}, asDate(d.date).toLocaleDateString("en-US", { weekday: "short" })),
+        el("td", {}, el("b", {}, `${d.hi}°`), ` / ${d.lo}°`),
+        el("td", {}, el("span", { class: "tag " + skyClass(d) }, sky(d)))))))));
+    const evAll = r.events || {};
+    const pool = [...(evAll.venues || []), ...(evAll.announced || []), ...(evAll.electronic || []), ...(evAll.popular || [])].filter((e) => inWeekend(e.start) && !e.sold_out);
+    const seen = new Set();
+    const uniq = (items) => items.filter((e) => { const k = e.title.toLowerCase().replace(/\W+/g, "").slice(0, 24) + e.start.slice(0, 10); if (seen.has(k)) return false; seen.add(k); return true; });
+    const order = { artist: 0, playlist: 1, genre: 2 };
+    const mine = uniq(pool.filter((e) => e.match).sort((p, q) => order[p.match] - order[q.match] || (p.start < q.start ? -1 : 1)));
+    const popular = uniq((evAll.popular || []).filter((e) => inWeekend(e.start) && !e.ongoing && !e.sold_out).sort((p, q) => q.popularity - p.popularity)).slice(0, 6);
+    const free = uniq(pool.filter((e) => e.free).sort((p, q) => (p.start < q.start ? -1 : 1))).slice(0, 5);
+    const openStays = (r.stays || []).filter((s) => s.open_weekend_nights.some((n) => wk.days.includes(n)));
+    const lm = ((r.airbnb || {}).listings || []).filter((x) => Object.values(x.by_group || {}).some((g) => g.last_minute && g.last_minute.check_in === wk.friday)).slice(0, 6);
+    const part = (title, rows) => rows.length ? [el("h3", {}, title), el("div", { class: "hits" }, rows)] : [];
+    $("wk-body").replaceChildren(...[
+      part("Your shows this weekend", mine.slice(0, 8).map(eventRow)),
+      part("Popular this weekend", popular.map(eventRow)),
+      part("Free this weekend", free.map(eventRow)),
+      part("Open stays for this weekend", [
+        ...openStays.map((s) => hit("Stay", s.name, `${s.kind} · open ${s.open_weekend_nights.filter((n) => wk.days.includes(n)).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, null, 0)),
+        ...lm.map((x) => { const g = Object.values(x.by_group).find((q) => q.last_minute && q.last_minute.check_in === wk.friday).last_minute; return hit("Stay", x.name, `${x.area} · ★ ${x.rating.toFixed(2)} (${x.reviews}) · Fri to Sun · per night`, money(g.nightly), x.link, null, 0); }),
+      ]),
+    ].flat(3));
+  }
+
   // Home: alerts from the last days
   const kindName = { lookout: "Stay", fare: "Flight", anywhere: "Flight", stay: "Stay", event: "Event" };
   const alerts = r.alerts || [];
@@ -410,7 +453,7 @@ function render(r) {
     el("a", { class: "tile", href: "#stays" }, el("b", {}, (r.seed_stays || []).length + airList.length + stays.length), el("span", { class: "meta" }, `${(r.seed_stays || []).length} hand-picked · ${airList.length} Airbnb finds · ${openStays.length} of ${stays.length} lookouts and cabins open`)),
     el("a", { class: "tile", href: "#events" }, el("b", {}, [...((r.events || {}).announced || []), ...((r.events || {}).venues || [])].filter((e) => e.match === "artist").length + " by your artists"), el("span", { class: "meta" }, `${((r.events || {}).announced || []).length} new announcements · ${((r.events || {}).popular || []).length} popular events · ${((r.events || {}).electronic || []).filter((e) => e.free).length} free electronic events`)),
     el("a", { class: "tile", href: "#inspiration" }, el("b", {}, r.inspiration.filter((p) => p.norcal).length), el("span", { class: "meta" }, `Northern California posts of ${r.inspiration.length}`)));
-  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", events: "Events", weather: "Weather", alerts: "Alerts" };
+  const names = { flight_deals: "Flight deal feed", inspiration: "Editorial feeds", stays: "Recreation.gov", fares: "Google Flights fares", airbnb: "Airbnb search", events: "Events", weather: "Weather", weekend: "Weekend forecast", alerts: "Alerts" };
   $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
 
   // Tab counts
