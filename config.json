@@ -634,6 +634,47 @@
         "slug": "the-uc-theatre",
         "city": "Berkeley"
       }
+    ],
+    "city_days": 10,
+    "guide_days": 12,
+    "guide_words": [
+      "weekend",
+      "things to do",
+      "this week",
+      "holiday",
+      "christmas",
+      "market",
+      "festival",
+      "pop-up",
+      "popup",
+      "parade",
+      "new year",
+      "guide",
+      "lights",
+      "free",
+      "best",
+      "secret",
+      "hidden",
+      "opens",
+      "opening"
+    ],
+    "guide_feeds": [
+      {
+        "name": "Secret San Francisco",
+        "url": "https://secretsanfrancisco.com/feed/"
+      },
+      {
+        "name": "Broke-Ass Stuart",
+        "url": "https://brokeassstuart.com/feed/"
+      },
+      {
+        "name": "7x7",
+        "url": "https://www.7x7.com/feeds/feed.rss"
+      },
+      {
+        "name": "The Bold Italic",
+        "url": "https://thebolditalic.com/feed"
+      }
     ]
   },
   "weekend": {

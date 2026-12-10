@@ -114,6 +114,14 @@ def build(radar, config):
         else:
             out["text"].append(f"{prefix}: {lead[0].lower() + lead[1:] if best else lead}{where} on {_day(event['start'])}: {event['title'][:80]}{price}.")
         out["picks"].append({"kind": "Event", "title": event["title"], "detail": f"{_day(event['start'])}{where}", "image": event.get("image"), "link": event.get("link")})
+    # 4. The biggest city event of the weekend, from the Funcheap top lists.
+    city = [e for e in (radar.get("events") or {}).get("city") or [] if e.get("start", "")[:10] in days and e.get("top_rank") == 1]
+    if city:
+        names = list(dict.fromkeys(f"{e['title'].split(':')[0].split('(')[0].strip()} on {_day(e['start'])}" for e in city))
+        out["text"].append("Big in the city: " + "; ".join(names[:3]) + ".")
+        first = next((e for e in city if e["start"][:10] == days[1]), city[0])  # Saturday first
+        if all(p["title"] != first["title"] for p in out["picks"]):
+            out["picks"].append({"kind": "City", "title": first["title"], "detail": f"{_day(first['start'])}" + (f" at {first['venue']}" if first.get("venue") else ""), "image": None, "link": first["link"]})
     for pick in out["picks"]:
         if len(pick["title"]) > 70:
             pick["title"] = pick["title"][:67] + "..."

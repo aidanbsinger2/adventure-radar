@@ -19,13 +19,14 @@ import time
 from datetime import date, datetime, timedelta
 
 from .common import ROOT, get_json, http_get
+from .rss import read_feed
 
 APE = "https://apeconcerts.com/wp-json/wp/v2/tm_event?per_page=100&orderby=date&order=desc"
 HZ = "https://19hz.info/events_BayArea.csv"
 DTB = "https://dothebay.com/events/{y}/{m}/{d}.json"
 DTB_VENUE = "https://dothebay.com/venues/{slug}.json?page={page}"
 CDN = "https://cafedunord.com/shows"
-FUNCHEAP = "https://sf.funcheap.com/wp-json/wp/v2/posts?per_page=40&_fields=date,title,link"
+FUNCHEAP_DAY = "https://sf.funcheap.com/{y}/{m:02d}/{d:02d}/"
 
 
 def _clean(text):
@@ -197,6 +198,8 @@ def _dothebay(artists, days):
         day = date.today() + timedelta(days=offset)
         try:
             data = get_json(DTB.format(y=day.year, m=day.month, d=day.day), timeout=40, retries=1)
+            more = get_json(DTB.format(y=day.year, m=day.month, d=day.day) + "?page=2", timeout=40, retries=1)
+            data["events"] = (data.get("events") or []) + (more.get("events") or [])
         except Exception as err:
             errors.append(str(err))
             break  # do not push a source that refuses requests
@@ -311,29 +314,85 @@ def _venues(artists, cfg):
     return out, errors
 
 
-def _funcheap():
-    out, titles = [], set()
-    for p in get_json(FUNCHEAP, timeout=60):
-        link = p.get("link") or ""
-        title = _clean((p.get("title") or {}).get("rendered"))
-        if link.startswith("http") and title not in titles:
-            titles.add(title)
+def _funcheap_days(days):
+    """Funcheap SF: every listed event of each of the next days, with the
+    "top events" order of the day page (the events that readers open most)."""
+    out, errors, seen = [], [], set()
+    for offset in range(days):
+        day = date.today() + timedelta(days=offset)
+        try:
+            page = http_get(FUNCHEAP_DAY.format(y=day.year, m=day.month, d=day.day), timeout=40, retries=1).decode("utf-8", errors="replace")
+        except Exception as err:
+            errors.append(str(err))
+            break
+        top_block = re.search(r'<div class="fc-topevents">(.*?)</div>', page, re.S)
+        top_links = re.findall(r'<a href="([^"]+)" title="([^"]*)"', top_block.group(1)) if top_block else []
+        top = [html.unescape(u) for u, _ in top_links]
+        # A top event can be on a later page of the day list. Add it from the top list.
+        for rank, (url, title) in enumerate(top_links, 1):
+            url = html.unescape(url)
+            if (url, day.isoformat()) not in seen and f'href="{url}" rel="bookmark"' not in page:
+                seen.add((url, day.isoformat()))
+                out.append({"id": f"fc:{url}:{day.isoformat()}", "source": "Funcheap", "title": html.unescape(title), "start": day.isoformat(),
+                            "venue": None, "city": None, "price": None, "free": False, "top_rank": rank, "top_pick": True, "tags": [], "link": url, "match": None})
+        for classes, body in re.findall(r'<div id="post-\d+" class="tanbox([^"]*)"[^>]*>(.*?)(?=<div id="post-\d+" class="tanbox|<div class="fc-topevents"|$)', page, re.S):
+            link = re.search(r'entry-title">\s*<a href="([^"]+)"[^>]*title="([^"]*)"', body)
+            when = re.search(r'data-event-date="([^"]+)"', body)
+            if not link or not when or when.group(1)[:10] != day.isoformat():
+                continue
+            url = html.unescape(link.group(1))
+            key = (url, day.isoformat())
+            if key in seen:
+                continue
+            seen.add(key)
+            cost = _clean((re.search(r'Cost:</span>\s*(.*?)(?:<div|\|)', body, re.S) or [None, ""])[1])
+            venue = re.findall(r"\|\s*<span>(.*?)</span>", body, re.S)
+            cats = [re.sub(r"[ -]\d+$", "", c).replace("-", " ") for c in re.findall(r"category-([\w-]+)", classes)]
+            cats = [c for c in cats if c not in ("select one location", "in person", "top pick", "sponsored", "select one", "annual event", "promo code")]
+            region = (re.search(r"region-([\w-]+)", classes) or [None, ""])[1].replace("-", " ").title()
             out.append(
                 {
-                    "id": f"fc:{link}",
+                    "id": f"fc:{url}:{day.isoformat()}",
                     "source": "Funcheap",
-                    "title": _clean((p.get("title") or {}).get("rendered")),
-                    "posted": p.get("date"),
-                    "link": link,
+                    "title": html.unescape(link.group(2)),
+                    "start": when.group(1).replace(" ", "T"),
+                    "venue": _clean(venue[-1]) if venue else None,
+                    "city": region or None,
+                    "price": cost[:24] or None,
+                    "free": cost.upper().startswith("FREE"),
+                    "top_rank": top.index(url) + 1 if url in top else None,
+                    "top_pick": "category-top-pick" in classes,
+                    "tags": cats[:4],
+                    "link": url,
+                    "match": None,
                 }
             )
+        time.sleep(0.6)
+    return out, errors
+
+
+def _guides(cfg):
+    """Recent articles about what to do in the city, from local magazines."""
+    word = re.compile("|".join(cfg["guide_words"]), re.I)
+    cutoff = (datetime.now() - timedelta(days=cfg["guide_days"])).isoformat()
+    out = []
+    for feed in cfg["guide_feeds"]:
+        try:
+            items = read_feed(feed["url"])
+        except Exception:
+            continue
+        for item in items:
+            if (item.get("published") or "") < cutoff or not word.search(item["title"]):
+                continue
+            out.append({"id": "guide:" + item["link"], "source": feed["name"], "title": item["title"], "posted": item["published"], "link": item["link"], "image": item.get("image")})
+    out.sort(key=lambda g: g["posted"], reverse=True)
     return out
 
 
 def fetch(config):
     """Return (payload, note). One failed source does not stop the others."""
     taste, cfg = config["taste"], config["events"]
-    payload = {"announced": [], "electronic": [], "popular": [], "cheap": [], "venues": []}
+    payload = {"announced": [], "electronic": [], "popular": [], "city": [], "guides": [], "venues": []}
     notes = []
 
     def step(name, key, fn):
@@ -354,7 +413,8 @@ def fetch(config):
     step("Another Planet", "announced", lambda: _another_planet(genres, artists))
     step("19hz", "electronic", lambda: _19hz(artists, cfg["electronic_days"]))
     step("DoTheBay", "popular", lambda: _dothebay(artists, cfg["popular_days"]))
-    step("Funcheap", "cheap", _funcheap)
+    step("Funcheap", "city", lambda: _funcheap_days(cfg["city_days"]))
+    step("Guides", "guides", lambda: _guides(cfg))
     step("Venues", "venues", lambda: _venues(artists, cfg))
     try:
         payload["venues"] += _cafe_du_nord(artists)
@@ -373,5 +433,6 @@ def fetch(config):
     payload["announced"].sort(key=lambda e: e.get("announced") or "", reverse=True)
     payload["electronic"].sort(key=lambda e: e["start"])
     payload["popular"].sort(key=lambda e: (e["start"][:10], -e["popularity"]))
+    payload["city"].sort(key=lambda e: (e["start"][:10], e["top_rank"] or 99, not e["top_pick"], e["start"]))
     payload["taste"] = {"artists": len(names), "playlist_artists": len(wider), "genres": len(genres)}
     return payload, "; ".join(notes)

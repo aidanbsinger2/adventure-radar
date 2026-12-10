@@ -181,11 +181,12 @@
     <p class="hint" id="event-hint"></p>
     <div class="subtabs" id="event-tabs">
       <button data-s="you">For you</button>
+      <button data-s="city">In the city</button>
       <button data-s="small">Small venues</button>
       <button data-s="announced">Just announced</button>
-      <button data-s="popular">Popular</button>
-      <button data-s="free">Free and cheap</button>
+      <button data-s="free">Free</button>
       <button data-s="electronic">Electronic</button>
+      <button data-s="guides">Guides</button>
     </div>
     <div class="hits" id="event-list"></div>
   </div>
@@ -354,6 +355,8 @@ function hit(kind, title, detail, big, link, w, m) {
 const clock = (s) => s && s.length > 10 ? asDate(s).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }).replace(":00", "") : "";
 function eventRow(e) {
   const tags = [];
+  if (e.top_rank) tags.push(el("span", { class: "tag hot" }, "Top " + e.top_rank + " of the day"));
+  if (e.popularity >= 100) tags.push(el("span", { class: "tag gold" }, "Popular"));
   if (e.match) tags.push(el("span", { class: "tag " + (e.match === "genre" ? "" : "hot") }, e.match === "artist" ? "Your artist" : e.match === "playlist" ? "In your playlists" : "Your genre"));
   if (e.sold_out) tags.push(el("span", { class: "tag" }, "Sold out"));
   if (e.free) tags.push(el("span", { class: "tag good" }, "Free"));
@@ -361,7 +364,7 @@ function eventRow(e) {
   else if (e.price && /\$/.test(e.price) && e.price.length <= 22) tags.push(el("span", { class: "tag" }, e.price));
   if (e.sale_note) tags.push(el("span", { class: "tag gold" }, e.sale_note));
   if (e.onsale) tags.push(el("span", { class: "tag " + (new Date(e.onsale) > new Date() ? "gold" : "") }, `${new Date(e.onsale) > new Date() ? "On sale" : "On sale since"} ${day(e.onsale)}${new Date(e.onsale) > new Date() ? ", " + clock(e.onsale) : ""}`));
-  (e.genres || []).slice(0, 2).forEach((g) => tags.push(el("span", { class: "tag" }, g)));
+  (e.genres || e.tags || []).slice(0, 2).forEach((g) => tags.push(el("span", { class: "tag" }, g)));
   if (e.category && !e.genres) tags.push(el("span", { class: "tag" }, e.category));
   const lineup = (e.lineup || []).filter((a) => a && a !== e.title).slice(0, 3).join(", ");
   const meta = [e.venue, e.city, lineup ? "with " + lineup : null, e.ongoing ? "ongoing" : null, e.source].filter(Boolean).join(" · ");
@@ -424,14 +427,18 @@ function render(r) {
     const uniq = (items) => items.filter((e) => { const k = e.title.toLowerCase().replace(/\W+/g, "").slice(0, 24) + e.start.slice(0, 10); if (seen.has(k)) return false; seen.add(k); return true; });
     const order = { artist: 0, playlist: 1, genre: 2 };
     const mine = uniq(pool.filter((e) => e.match).sort((p, q) => order[p.match] - order[q.match] || (p.start < q.start ? -1 : 1)));
-    const popular = uniq((evAll.popular || []).filter((e) => inWeekend(e.start) && !e.ongoing && !e.sold_out).sort((p, q) => q.popularity - p.popularity)).slice(0, 6);
-    const free = uniq(pool.filter((e) => e.free).sort((p, q) => (p.start < q.start ? -1 : 1))).slice(0, 5);
+    const season = /santa|holiday|christmas|xmas|market|parade|festival|fair|lights|nutcracker|new year|block party/i;
+    const bigCity = uniq([
+      ...(evAll.city || []).filter((e) => inWeekend(e.start) && e.top_rank && e.top_rank <= 4),
+      ...(evAll.popular || []).filter((e) => inWeekend(e.start) && !e.ongoing && !e.sold_out && e.category !== "Music" && (e.popularity >= 60 || season.test(e.title))).sort((p, q) => q.popularity - p.popularity).slice(0, 6),
+    ]).sort((p, q) => (p.start.slice(0, 10) < q.start.slice(0, 10) ? -1 : p.start.slice(0, 10) > q.start.slice(0, 10) ? 1 : (p.top_rank || 50) - (q.top_rank || 50))).slice(0, 14);
+    const free = uniq([...(evAll.city || []).filter((e) => inWeekend(e.start) && e.free && e.top_pick), ...pool.filter((e) => e.free)].sort((p, q) => (p.start < q.start ? -1 : 1))).slice(0, 6);
     const openStays = (r.stays || []).filter((s) => s.open_weekend_nights.some((n) => wk.days.includes(n)));
     const lm = ((r.airbnb || {}).listings || []).filter((x) => Object.values(x.by_group || {}).some((g) => g.last_minute && g.last_minute.check_in === wk.friday)).slice(0, 6);
     const part = (title, rows) => rows.length ? [el("h3", {}, title), el("div", { class: "hits" }, rows)] : [];
     $("wk-body").replaceChildren(...[
       part("Your shows this weekend", mine.slice(0, 8).map(eventRow)),
-      part("Popular this weekend", popular.map(eventRow)),
+      part("Big in the city this weekend", bigCity.map(eventRow)),
       part("Free this weekend", free.map(eventRow)),
       part("Open stays for this weekend", [
         ...openStays.map((s) => hit("Stay", s.name, `${s.kind} · open ${s.open_weekend_nights.filter((n) => wk.days.includes(n)).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, null, 0)),
@@ -474,7 +481,7 @@ function render(r) {
   $("sources").replaceChildren(...Object.entries(r.sources).map(([k, s]) => el("span", { class: "chip " + s.state, title: s.note || "" }, `${names[k] || k}: ${s.state === "off" ? "needs SerpApi key" : (s.note || s.state).split(";").slice(0, 2).join(";")}`)));
 
   // Tab counts
-  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, events: ((r.events || {}).announced || []).length + ((r.events || {}).electronic || []).length + ((r.events || {}).popular || []).length + ((r.events || {}).venues || []).length, inspiration: r.inspiration.length };
+  const counts = { home: alerts.length, flights: routes.length + anywhere.length + r.flight_deals.length, stays: stays.length + airList.length + (r.seed_stays || []).length, events: ((r.events || {}).announced || []).length + ((r.events || {}).electronic || []).length + ((r.events || {}).popular || []).length + ((r.events || {}).venues || []).length + ((r.events || {}).city || []).length, inspiration: r.inspiration.length };
   document.querySelectorAll("#tabs a").forEach((a) => { a.querySelector(".n")?.remove(); a.append(el("span", { class: "n" }, counts[a.dataset.p])); });
 
   // Flights
@@ -524,24 +531,38 @@ function render(r) {
     groups.forEach(([name, test]) => { const part = items.filter((e) => test(asDate(e.start).getTime())); if (part.length) out.push(el("h3", {}, `${name} (${part.length})`), ...part.map(eventRow)); });
     return out;
   };
+  const evCity = ev.city || [], evGuides = ev.guides || [];
+  const seasonal = /santa|holiday|christmas|xmas|market|parade|festival|fair|lights|nutcracker|new year|block party/i;
+  // The city list: Funcheap top events and top picks, plus popular or seasonal events of DoTheBay that are not concerts.
+  const cityAll = unique([
+    ...evCity.filter((e) => e.top_rank || e.top_pick),
+    ...evPopular.filter((e) => !e.ongoing && e.category !== "Music" && (e.popularity >= 40 || seasonal.test(e.title))),
+  ]).sort((p, q) => p.start.slice(0, 10) < q.start.slice(0, 10) ? -1 : p.start.slice(0, 10) > q.start.slice(0, 10) ? 1 : (p.top_rank || 50) - (q.top_rank || 50) || (q.popularity || 0) - (p.popularity || 0));
+  const byDay = (items, perDay) => {
+    const out = [], days = [...new Set(items.map((e) => e.start.slice(0, 10)))].sort();
+    days.forEach((d) => { const part = items.filter((e) => e.start.slice(0, 10) === d); out.push(el("h3", {}, `${day(d)} (${part.length})`), ...part.slice(0, perDay).map(eventRow)); });
+    return out;
+  };
   const evHints = {
     you: `Shows by your Spotify artists, and new announcements in a genre on the taste list. The taste list has ${(ev.taste || {}).artists || 0} core artists (mainly from the alternative playlists), ${(ev.taste || {}).playlist_artists || 0} more playlist artists, and no rap. Only a core artist gives a phone alert. A green price is less than $100.`,
+    city: "The large and seasonal events of each of the next 10 days: street fairs, markets, parades, pub crawls, and festivals. \"Top of the day\" is the list of the events that Funcheap SF readers open most. \"Popular\" comes from DoTheBay.",
     small: "All shows at small venues: Cafe du Nord, Swedish American Hall, The Chapel, Rickshaw Stop, Bottom of the Hill, Great American Music Hall, The Independent, August Hall, Kilowatt, and others. A green price is less than $100.",
     announced: "The newest announcements for The Independent, Fox Theater, Greek Theatre, Bill Graham Civic, and other Another Planet venues, with the on-sale date.",
-    popular: "The most popular events of each of the next 8 days on DoTheBay: music, comedy, arts, food, and film.",
-    free: "Free events from the electronic music list and from DoTheBay, and new posts from Funcheap SF.",
+    free: "Free events of the next 10 days from Funcheap SF, the electronic music list, and DoTheBay.",
     electronic: "All Bay Area electronic music events of the next 14 days, from 19hz.info.",
+    guides: "New articles about what to do, from Secret San Francisco, Broke-Ass Stuart, 7x7, and The Bold Italic.",
   };
   subtabs("event-tabs", (s) => {
     const rows = s === "you" ? grouped(forYou)
+      : s === "city" ? byDay(cityAll, 14)
       : s === "small" ? grouped(evVenues.filter((e) => e.small).sort(byStart))
       : s === "announced" ? evAnnounced.slice(0, 60).map(eventRow)
-      : s === "popular" ? evPopular.map(eventRow)
-      : s === "free" ? [...evElectronic.filter((e) => e.free), ...evPopular.filter((e) => e.free)].sort(byStart).concat(evCheap).map(eventRow)
+      : s === "free" ? byDay(unique([...evCity.filter((e) => e.free), ...evElectronic.filter((e) => e.free), ...evPopular.filter((e) => e.free && !e.ongoing)]).sort(byStart), 25)
+      : s === "guides" ? evGuides.map(eventRow)
       : grouped(evElectronic);
     $("event-hint").textContent = evHints[s];
     $("event-list").replaceChildren(...(rows.length ? rows : [empty("No events in this group.")]));
-  }, forYou.length ? "you" : "announced");
+  }, "city");
 
   // Inspiration
   subtabs("insp-tabs", (s) => {
