@@ -60,10 +60,12 @@ def _search(key, cfg, area, group, check_in, check_out):
         "max_price": group["nightly_max"] * nights,
         "currency": "USD",
     }
-    if area.get("box"):  # north, east, south, west: only stays inside this map area
-        params["map_bounds"] = ",".join(str(v) for v in area["box"])
-    else:
+    # A search by place name gives review counts and the property type. The map
+    # reasons then drop the stays that are not in a beautiful place.
+    if area.get("q"):
         params["q"] = area["q"]
+    else:  # north, east, south, west
+        params["map_bounds"] = ",".join(str(v) for v in area["box"])
     if group.get("bedrooms"):
         params["bedrooms"] = group["bedrooms"]
     if cfg.get("guest_favorite"):
@@ -123,8 +125,15 @@ def derive(x, cfg, order):
     text = " ".join([x.get("name", ""), x.get("description", "")])
     comfort = bool(re.search(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", text, re.I))
     rating, reviews = x.get("rating") or 0, x.get("reviews") or 0
-    passes = (rating >= bar["min_rating"] and reviews >= bar["min_reviews"]) or (
-        len(x.get("why") or []) >= 2 and rating >= bar["setting_min_rating"] and reviews >= bar["setting_min_reviews"]
+    # A search by map area gives no review count. The Guest favorite badge of
+    # Airbnb then stands in for "many reviews".
+    known = reviews > 0
+    many = reviews >= bar["min_reviews"] if known else bool(x.get("guest_favorite"))
+    some = reviews >= bar["setting_min_reviews"] if known else bool(x.get("guest_favorite"))
+    if not known:
+        reviews = 60  # a neutral weight for the score below
+    passes = (rating >= bar["min_rating"] and many) or (
+        len(x.get("why") or []) >= 2 and rating >= bar["setting_min_rating"] and some
     ) or (
         unusual and rating >= bar["unusual_min_rating"] and reviews >= bar["unusual_min_reviews"]
     )

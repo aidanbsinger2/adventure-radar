@@ -27,7 +27,8 @@
   "kind": "Coastal lodge",
   "link": "https://lodgeatbodegabay.com",
   "named_by": "Condé Nast Readers' Choice, Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://symphony.cdn.tambourine.com/the-lodge-at-bodega-bay/media/lodge-at-bodega-bay-thumbnail-64e8e125815aa.jpg"
  },
  {
   "name": "Harbor House Inn",
@@ -37,7 +38,8 @@
   "kind": "Cliff inn",
   "link": "https://theharborhouseinn.com",
   "named_by": "Michelin 1 Key",
-  "splurge": false
+  "splurge": false,
+  "image": "https://static.wixstatic.com/media/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/72db9d_23813373b2a248f28607e95bd50dd6e2%7Emv2.jpg"
  },
  {
   "name": "SCP Mendocino Inn & Farm",
@@ -47,7 +49,8 @@
   "kind": "Inn and farm",
   "link": "https://scphotel.com",
   "named_by": "Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://scphotel.com/wp-content/uploads/2023/04/Exterior-741-jpg.webp"
  },
  {
   "name": "La Bahia Hotel & Spa",
@@ -57,7 +60,8 @@
   "kind": "Beach hotel",
   "link": "https://labahiahotel.com",
   "named_by": "Michelin 1 Key, Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.labahiahotel.com/content/uploads/2026/08/amenity-pool-scaled.jpg"
  },
  {
   "name": "East Brother Light Station",
@@ -67,7 +71,8 @@
   "kind": "Lighthouse bed and breakfast on an island",
   "link": "https://ebls.org",
   "named_by": "US Lighthouse Society, 7x7",
-  "splurge": false
+  "splurge": false,
+  "image": "https://ebls.org/wp-content/uploads/2022/10/East-Brother-Light-Station-03-scaled.jpg"
  },
  {
   "name": "Point Cabrillo Light Station",
@@ -87,7 +92,8 @@
   "kind": "Lake resort",
   "link": "https://edgewoodtahoe.com",
   "named_by": "Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://edgewoodtahoe.com/wp-content/uploads/2021/04/Edgewood-Tahoe-Resort-Aerial-24-1.jpg"
  },
  {
   "name": "Desolation Hotel Hope Valley",
@@ -97,7 +103,8 @@
   "kind": "Cabins and yurts",
   "link": "https://desolationhotel.com",
   "named_by": "Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://cdn.prod.website-files.com/624e9b63c69115bf3631d9c8/632279bbe4bf88c7d73bed5e_6123f5cf47a690fbaaed320b_ShareImage.png"
  },
  {
   "name": "Station House Inn",
@@ -107,7 +114,8 @@
   "kind": "Inn",
   "link": "https://stationhouseinn.com",
   "named_by": "Condé Nast Readers' Choice",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.stationhouseinn.com/wp-content/uploads/2026/10/station-house-conde-nast-readers-choice-2026.webp"
  },
  {
   "name": "AutoCamp Yosemite",
@@ -117,7 +125,8 @@
   "kind": "Airstreams and cabins",
   "link": "https://autocamp.com",
   "named_by": "Field Mag",
-  "splurge": false
+  "splurge": false,
+  "image": "https://autocamp.com/wp-content/uploads/2023/11/AC-Zion-Matt-Kisiday-print-28-scaled.jpg"
  },
  {
   "name": "The Holbrooke Hotel",
@@ -137,7 +146,8 @@
   "kind": "Yurt",
   "link": "https://www.hipcamp.com",
   "named_by": "Hipcamp Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/image/upload/c_fill,f_auto,g_auto,h_400,q_60,w_780/v1626916641/homepage/W15-2024/W15-USA-BEST-OF-HEADER.png"
  },
  {
   "name": "Treebones Resort",
@@ -147,7 +157,8 @@
   "kind": "Yurts and a human nest",
   "link": "https://treebonesresort.com",
   "named_by": "Sunset Travel Awards 2026, Field Mag",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.treebonesresort.com/wp-content/uploads/2026/04/Yurts-at-Treebones-Resort.webp"
  },
  {
   "name": "Waterfall Camp",
@@ -157,7 +168,8 @@
   "kind": "Camp",
   "link": "https://www.hipcamp.com",
   "named_by": "Hipcamp Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/image/upload/c_fill,f_auto,g_auto,h_400,q_60,w_780/v1626916641/homepage/W15-2024/W15-USA-BEST-OF-HEADER.png"
  },
  {
   "name": "Salmon Creek Ranch",
@@ -167,7 +179,8 @@
   "kind": "Ranch camp",
   "link": "https://www.hipcamp.com",
   "named_by": "Hipcamp Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/image/upload/c_fill,f_auto,g_auto,h_400,q_60,w_780/v1626916641/homepage/W15-2024/W15-USA-BEST-OF-HEADER.png"
  },
  {
   "name": "The Oak Show",
@@ -177,7 +190,8 @@
   "kind": "Camp",
   "link": "https://www.hipcamp.com",
   "named_by": "Hipcamp Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/image/upload/c_fill,f_auto,g_auto,h_400,q_60,w_780/v1626916641/homepage/W15-2024/W15-USA-BEST-OF-HEADER.png"
  },
  {
   "name": "Mendocino Grove",
@@ -197,7 +211,8 @@
   "kind": "Safari tents",
   "link": "https://wildhavensonoma.com",
   "named_by": "Field Mag",
-  "splurge": false
+  "splurge": false,
+  "image": "https://irp.cdn-website.com/177f04c4/dms3rep/multi/opt/Wildhaven+Sonoma+-+Tent+at+night-1920w.jpg"
  },
  {
   "name": "The Spectacular Spyglass Treehouse",
@@ -217,7 +232,8 @@
   "kind": "Hot spring resort",
   "link": "https://wilburhotsprings.com",
   "named_by": "CaliHotSprings, Territory Supply",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.wilburhotsprings.com/wp-content/uploads/2014/03/SA_0309-optimized.jpg"
  },
  {
   "name": "Vichy Springs Resort",
@@ -227,7 +243,8 @@
   "kind": "Hot spring resort",
   "link": "https://vichysprings.com",
   "named_by": "CaliHotSprings",
-  "splurge": false
+  "splurge": false,
+  "image": "https://vichysprings.com/wp-content/uploads/2021/05/logo-trans.png"
  },
  {
   "name": "Orr Hot Springs",
@@ -237,7 +254,8 @@
   "kind": "Hot spring resort",
   "link": "https://orrhotsprings.org",
   "named_by": "CaliHotSprings",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.orrhotsprings.org/uploads/2/6/7/6/26767305/img-8065_orig.jpeg"
  },
  {
   "name": "Sierra Hot Springs",
@@ -267,7 +285,8 @@
   "kind": "Mineral pool resort",
   "link": "https://indianspringscalistoga.com",
   "named_by": "CaliHotSprings",
-  "splurge": false
+  "splurge": false,
+  "image": "https://symphony.cdn.tambourine.com/indian-springs-calistoga/media/indiansprings-homepage-gallery-resort_0000s_0004_indian_springs_56_hr-5be465d8f011d-64c03e794fa62.jpg"
  },
  {
   "name": "The Sonoma Spyglass",
@@ -287,7 +306,8 @@
   "kind": "Retro motor lodge with mud baths",
   "link": "https://drwilkinson.com",
   "named_by": "Sunset Travel Awards 2026",
-  "splurge": false
+  "splurge": false,
+  "image": "https://mds-assets.marriott.com/cdn-cgi/image/f=auto/cms-platform-for-marriott/dr-wilkinsons-backyard-resort-and-mineral-springs-a-member-of-design-hotels/site-images/home/hero-image.jpg?width=1200&height=630"
  },
  {
   "name": "Dawn Ranch",
@@ -297,7 +317,8 @@
   "kind": "River cabins",
   "link": "https://dawnranch.com",
   "named_by": "Sunset Travel Awards 2026, Mr and Mrs Smith",
-  "splurge": false
+  "splurge": false,
+  "image": "https://dawnranch.com/wp-content/uploads/2023/05/DawnRanch_Wordmark_A_V011.gif"
  },
  {
   "name": "The National Exchange Hotel",
@@ -327,7 +348,8 @@
   "kind": "Lighthouse hostel",
   "link": "https://www.hiusa.org",
   "named_by": "US Lighthouse Society",
-  "splurge": false
+  "splurge": false,
+  "image": "https://www.hiusa.org/wp-content/uploads/2020/05/share-hi-usa.png"
  },
  {
   "name": "The Cottages at Little Saint",
@@ -347,7 +369,8 @@
   "kind": "Cliff resort",
   "link": "https://postranchinn.com",
   "named_by": "Michelin 3 Keys",
-  "splurge": true
+  "splurge": true,
+  "image": "https://postranchinn.com/wp-content/uploads/2023/09/Post_House_800x528.jpg"
  },
  {
   "name": "Alila Ventana Big Sur",
@@ -367,7 +390,8 @@
   "kind": "Wine country resort",
   "link": "https://aubergeresorts.com",
   "named_by": "Michelin 3 Keys, Condé Nast Readers' Choice",
-  "splurge": true
+  "splurge": true,
+  "image": "https://dreffui1gbt6t.cloudfront.net/images/SDC_Public-Spaces_Pool_2024_02.jpg"
  },
  {
   "name": "Montage Healdsburg",
@@ -377,7 +401,8 @@
   "kind": "Vineyard resort",
   "link": "https://montagehotels.com",
   "named_by": "Michelin 2 Keys, Sunset Travel Awards 2026",
-  "splurge": true
+  "splurge": true,
+  "image": "https://uploads.montage.com/uploads/2020/01/16132747/MLB-Architectural-Resort-View-Mosaic-Pool-and-Coastline-South-scaled.jpg"
  },
  {
   "name": "The Madrona",
@@ -387,7 +412,8 @@
   "kind": "Mansion hotel",
   "link": "https://themadronahotel.com",
   "named_by": "Michelin 2 Keys, Condé Nast Readers' Choice",
-  "splurge": true
+  "splurge": true,
+  "image": "https://themadronahotel.com/wp-content/uploads/2021/11/Screen-Shot-2021-11-18-at-2.12.33-PM.png"
  },
  {
   "name": "Farmhouse Inn",
@@ -410,7 +436,8 @@
   "splurge": false,
   "why": "A 1970s cabin hand-built by a master mason sits where the Navarro River meets the Pacific, with a hot tub and fire ring that face the water.",
   "price_hint": "$349-$399",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-34205913/original/5f3a2202-3eac-4fb6-b223-3c7b114013c7.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Wren's Crest",
@@ -436,7 +463,8 @@
   "splurge": false,
   "why": "An oceanfront Sea Ranch house remodeled by architect Obie Bowman has vaulted wood ceilings, several decks and a hot tub near the bluff trail.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://searanchabalonebay.com/wp-content/uploads/2025/05/searanchabalonebay.jpg"
  },
  {
   "name": "Sea Ranch Cabin by Joseph Esherick (Mini-Mod #3)",
@@ -462,7 +490,8 @@
   "splurge": false,
   "why": "A 1974 William Turnbull Jr. forest cabin was refurbished around a two-story atrium of stacked windows and left without wall art so the trees and ocean hold the attention.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-21346411/original/ff72e923-9906-4993-8d3f-15b5692b611b.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Oceanfront Vacation Home On The Mendocino Coast",
@@ -475,7 +504,8 @@
   "splurge": false,
   "why": "The house stands on a 180-foot cliff above the Pacific and has warm, eclectic rooms instead of the usual bare beach-rental style.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/bc3d207e-b693-49b0-a101-9b9f7d5d0b89.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Dillon Beach Resort",
@@ -527,7 +557,8 @@
   "splurge": false,
   "why": "A lofty open cabin in the redwoods has a deck with a hammock and a view down a canyon to the ocean.",
   "price_hint": "$239",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQyMzUxNzc=/original/9981a0ff-40b9-4fad-9eeb-816095897a19.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Love Shack with Ocean Views",
@@ -540,7 +571,8 @@
   "splurge": false,
   "why": "A shingled casita with an outdoor surf-themed bathroom overlooks the Pacific and is a short walk from Muir Beach.",
   "price_hint": "$185",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/86e920ab-9b36-4037-8c62-d5ecab229707.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "The Gallery House",
@@ -566,7 +598,8 @@
   "splurge": true,
   "why": "A two-story mid-century treehouse has floor-to-ceiling windows on almost every side and an open view of Monterey Bay.",
   "price_hint": "$521-$667",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-4950937/original/cee9ca76-04b3-4a09-ad54-246154f1458a.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "The Tahoe A-Frame",
@@ -579,7 +612,8 @@
   "splurge": false,
   "why": "A 1963 A-frame was renovated by designers with a Malm fireplace, tall windows and a private hot tub, five minutes on foot from Lake Tahoe.",
   "price_hint": "$518",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://thetahoeaframe.com/wp-content/uploads/2023/10/74073-195056-2835FnD--c12wjGNnZ57vKyCOsDAsdq3aza6qkmDR5hI-6500b70b2889a.jpg"
  },
  {
   "name": "MCM A-Frame",
@@ -592,7 +626,8 @@
   "splurge": true,
   "why": "A wood-paneled A-frame keeps its mid-century furniture, fireplace and amoeba-shaped counter, and has a hot tub.",
   "price_hint": "$554",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1943339/original/32fd9d83-07b4-46b8-ac56-80a93901c523.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Tahoe Pines Treehouse",
@@ -605,7 +640,8 @@
   "splurge": false,
   "why": "A 1970s west-shore cabin full of nooks has a tower bedroom and a hot tub, ten minutes on foot from the lake.",
   "price_hint": "$464",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/b835e8e5-5215-47cb-957d-35873d4d2bf5.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Moondance A-Frame",
@@ -618,7 +654,8 @@
   "splurge": false,
   "why": "A simple A-frame with a wall of windows, a wood stove and a large deck is a low-cost base for west-shore ski weekends.",
   "price_hint": "$255",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/42041631-fd08-4c94-b07f-eabfb560d905.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Wayfare Cabin",
@@ -631,7 +668,8 @@
   "splurge": false,
   "why": "A calm A-frame with knotty pine walls and a wood stove is close to the lake and the Homewood ski area.",
   "price_hint": "$346",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-41710986/original/19fd3bce-4d1e-4a10-8261-84b12a38829c.png?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Little Black Cabin",
@@ -644,7 +682,8 @@
   "splurge": false,
   "why": "A renovated 1940s one-bedroom cabin on the north shore is sized and furnished for two people.",
   "price_hint": "$399",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1069772172901669190/original/4216b420-9ba3-4d84-b61f-1da898b41163.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Constellation Creek",
@@ -670,7 +709,8 @@
   "splurge": false,
   "why": "A bright maximalist cabin near Calaveras Big Trees has ABBA wallpaper, shag rugs and teal appliances instead of the usual rustic decor.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-954572818095138273/original/25caa1d6-d778-40cb-8af3-1d0fb77bbcce.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "A-Frame Cabin with a View",
@@ -683,7 +723,8 @@
   "splurge": false,
   "why": "A two-bedroom A-frame with very tall windows and a wraparound deck looks over trees and Shasta Lake.",
   "price_hint": "$159-$208",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/af8160e6-40c9-4123-b39d-95cd9121cdcd.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Lassen Log Cabin",
@@ -696,7 +737,8 @@
   "splurge": false,
   "why": "A quiet log cabin on three acres is a base for Lassen Volcanic National Park.",
   "price_hint": "$180",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/43e63cd6-37b4-4630-ac2a-4d67137728ea.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Hummingbird Hill",
@@ -709,7 +751,8 @@
   "splurge": false,
   "why": "A 1923 cabin in the Sugarpine neighborhood keeps its original timber frame and clawfoot tub and is ten minutes from the south entrance of Yosemite.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/38b96ffb-5032-4f8e-a69b-f43350215e9b.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Ollie Mayer Hiker's Hut",
@@ -748,7 +791,8 @@
   "splurge": false,
   "why": "The 1939 Sierra Club hut is three miles in from Castle Peak and has a sleeping loft, a wood stove and a two-story outhouse for deep snow.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://9483a395ff419bf71e77-9a13f87be9803cb0a767980e2aee38c5.ssl.cf1.rackcdn.com/u/old-website/peter-grubb-hut-winter-skiing.jpg"
  },
  {
   "name": "Sonoma Treehouse Adventure",
@@ -774,7 +818,8 @@
   "splurge": false,
   "why": "A cabin made of salvaged materials spans a small creek on a sheep farm near Yosemite and has only a bed, shelves and a bucket toilet.",
   "price_hint": "$130",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1527359147/campground-photos/xzqbtoyo6slacblgqaqh/wondernut-farm-the-wilderness-bridge-mountain.jpg"
  },
  {
   "name": "Audrey Edna Cabin at Alpine Ranch",
@@ -787,7 +832,8 @@
   "splurge": false,
   "why": "A land-trust cabin on a ridge with redwood and ocean views is reached by a 1.7-mile walk from Sam McDonald County Park.",
   "price_hint": "from $100",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1676919426/campground-photos/pu2lieqzzjppjzoyni2n/audrey-edna-cabin-at-alpine-ranch-audrey-edna-cabin-at-alpine-ranch-bay-area.jpg"
  },
  {
   "name": "Waldhaus Retreat",
@@ -813,7 +859,8 @@
   "splurge": false,
   "why": "Wall tents next to Jackson State Forest share an outdoor kitchen and a shower built inside the hollow of a lightning-struck tree.",
   "price_hint": "$160",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1627879016/campground-photos/driuryfxuou6xxtc3gwl/heartwood-mendocino-cabin-3-northern-california.jpg"
  },
  {
   "name": "Running Springs Ranch",
@@ -826,7 +873,8 @@
   "splurge": false,
   "why": "Two platform tents with antique beds stand on a lavender farm in the hills near Montgomery Woods and Orr Hot Springs.",
   "price_hint": "$125",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1497721193/campground-photos/oqq2njs5fhk4vk9hnp9f/running-springs-ranch-lavender-glamping-tents-vistas-stars-northern-california-lodging-canvas-tent.jpg"
  },
  {
   "name": "Fernwood Resort",
@@ -839,7 +887,8 @@
   "splurge": false,
   "why": "Canvas tent cabins in the middle of Big Sur are next to a restaurant and an espresso bar, so guests can camp without cooking.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://fernwoodbigsur.com/wp-content/uploads/2024/06/fernwood-logo-200w.png"
  },
  {
   "name": "Redwood Cabin",
@@ -852,7 +901,8 @@
   "splurge": false,
   "why": "A small, bright minimalist cabin in a quiet redwood forest has its own private sauna.",
   "price_hint": "$172",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/48d34cd9-af78-40db-9909-c89ec7057fc3.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Esalen",
@@ -865,7 +915,8 @@
   "splurge": false,
   "why": "The 1960s counterculture institute lets overnight guests soak in hot spring tubs on a cliff above the Pacific.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://cdn.prod.website-files.com/602d8561ae2fe611c947c905/660dec52f597a4d93aeec82e_Hero-workshops-QSternPhotography_Esalen-2022-6-2000x1500.jpg"
  },
  {
   "name": "Boon Hotel and Spa",
@@ -891,7 +942,8 @@
   "splurge": false,
   "why": "A rustic, carefully designed hut in the forest has no Wi-Fi, a gas heater, and an outdoor soaking tub and rain shower.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/9270acc6-4a50-44a4-bb8b-633b29ac4596.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Redwood Treehouse Retreat",
@@ -904,7 +956,8 @@
   "splurge": false,
   "why": "A design-led treehouse hangs in a redwood grove near Occidental and has a hot tub, a fire pit and a heated toilet seat.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/010bcdaa-453d-4033-8e25-e44ed5d6aa06.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Calistoga Motor Lodge and Spa",
@@ -917,7 +970,8 @@
   "splurge": false,
   "why": "A renovated roadside motor lodge has pools fed by geothermal mineral water and is close to Napa Valley trails.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://base44.app/api/apps/6aa413f30080e007ff0bbe5d/files/mp/public/6aa413f30080e007ff0bbe5d/1762d743e_hotel-exterior.jpg"
  },
  {
   "name": "Rollins Lake Retreats",
@@ -930,7 +984,8 @@
   "splurge": false,
   "why": "An eclectic farmhouse a short walk from Rollins Lake has a two-person clawfoot tub with hot water on its deck.",
   "price_hint": "$201",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1684723808/land-photos/xc9ac8gfxgheiovr4200/rollins-lake-retreats-adventures-northern-california.jpg"
  },
  {
   "name": "Wilder Bungalow",
@@ -943,7 +998,8 @@
   "splurge": false,
   "why": "A very small loft cabin on a 40-acre ranch has an outdoor clawfoot tub with a view, less than 30 miles from the south gate of Yosemite.",
   "price_hint": "$98",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1764610018/land-photos/dft8jjlpn4bmnu5rihxk/wilder-bungalow-n-yosemite.jpg"
  },
  {
   "name": "Mar Vista Farm and Cottages",
@@ -982,7 +1038,8 @@
   "splurge": false,
   "why": "A 1957 motel was rebuilt as a modern retreat with fireside cabins in a quiet redwood grove by the Big Sur River.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://www.glenoaksbigsur.com/wp-content/uploads/sites/21/glen-oaks-big-sur-big-sur-cabin-2.jpg"
  },
  {
   "name": "The Mushroom Dome Retreat",
@@ -995,7 +1052,8 @@
   "splurge": false,
   "why": "A small geodesic dome cabin with a loft bed under the round roof stands in the woods near Seacliff State Beach.",
   "price_hint": "$150",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-8357/original/1c8e4649-602e-4812-8504-0584d878d5f7.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Immaculate Vintage Airstream",
@@ -1008,7 +1066,8 @@
   "splurge": false,
   "why": "A restored Airstream between Muir Beach and the Golden Gate headlands has a red retro kitchen and map wallpaper.",
   "price_hint": "$145-$150",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/f6734841-4bd2-4919-b75a-5333907a0389.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Swallowtail Historic Art Studios",
@@ -1021,7 +1080,8 @@
   "splurge": false,
   "why": "A carved Indonesian teak cottage with a hot tub stands on a former 1970s commune where the Grateful Dead are said to have played.",
   "price_hint": "$156",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1541713037/campground-photos/yuptclhfqejw28jooar9/swallowtail-historic-art-studio-swallowtail-historic-art-studios-california-wine-country.png"
  },
  {
   "name": "Jade's Tower",
@@ -1047,7 +1107,8 @@
   "splurge": false,
   "why": "A tiny pond-side cottage that is part hobbit house and part earth home has hand-hewn beams and a mosaic bathroom.",
   "price_hint": "$160",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-50775664/original/73449720-abb8-4d4e-9ac0-2acadf262db2.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Redwood Caboose",
@@ -1060,7 +1121,8 @@
   "splurge": false,
   "why": "A historic railway caboose was joined to a log cabin and set in a redwood forest in the Santa Cruz Mountains.",
   "price_hint": "$190",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-14886949/original/4a178714-e3f7-40e7-bcc6-7e35a06e7505.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Danehill Manor Luxury Tree House",
@@ -1073,7 +1135,8 @@
   "splurge": false,
   "why": "A Danish-style treehouse held in one large tree on the Nicasio hills has a skylight for stars and a deck with wide views.",
   "price_hint": "$500",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-24938417/original/2b795993-47a2-40dd-b867-696c44eb74e2.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Lichen Estate",
@@ -1086,7 +1149,8 @@
   "splurge": false,
   "why": "An Airstream with a full kitchen and a front porch overlooks the vines of an Anderson Valley wine estate.",
   "price_hint": "$225",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51465056/original/1460aaa2-8f73-4efb-8663-b228587de5ab.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Earth Castle Retreat",
@@ -1099,7 +1163,8 @@
   "splurge": false,
   "why": "A plain yurt with a king bed stands in a small forest clearing in the Sierra foothills.",
   "price_hint": "$85",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://dxynby2r8cy0b.cloudfront.net/images/c_limit,f_auto,h_1200,q_60,w_1920/v1497403596/campground-photos/eqge2xjebteonthd0wvc/earth-castle-retreat-secluded-starlit-yurt-northern-california-yurt-hammock-lodging.jpg"
  },
  {
   "name": "Redwood Dome with Home Theater",
@@ -1112,7 +1177,8 @@
   "splurge": false,
   "why": "A two-bedroom dome house in the redwoods has a shaded hot tub and a home theater, 15 minutes from the ocean.",
   "price_hint": "$210",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/79000709-648e-40cd-a715-b26e12558565.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Redwood Architect Cabin",
@@ -1125,7 +1191,8 @@
   "splurge": false,
   "why": "An architect's cabin in the redwoods has unusual angles and levels that look like an M.C. Escher drawing.",
   "price_hint": "$130",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/11167631/2f6c73cd_original.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Point Arena Lighthouse cottages",
@@ -1151,7 +1218,8 @@
   "splurge": false,
   "why": "Custom Airstreams with hotel beds and soaking tubs are parked under redwoods by the Russian River; the operator now calls the site AutoCamp Sonoma.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://autocamp.com/wp-content/uploads/2023/11/Russian-River-3-e1699992082668.jpg"
  },
  {
   "name": "Micro Cabin near Yosemite",
@@ -1164,7 +1232,8 @@
   "splurge": false,
   "why": "A 120-square-foot cabin in the foothills near Yosemite shares a hot tub and a pool.",
   "price_hint": "$140",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-19269566/original/0cc030dc-f79b-4367-bcc7-13919f5a1c8a.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Heller Haus",
@@ -1177,7 +1246,8 @@
   "splurge": true,
   "why": "A multi-level post-and-beam lodge of redwood and alder on the west shore of Lake Tahoe is built around a very large stone fireplace.",
   "price_hint": "$2,060",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-824565960103912524/original/051998dc-0d2e-419d-bae7-04f47af39128.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Lighthus Cabin",
@@ -1190,7 +1260,8 @@
   "splurge": true,
   "why": "A contemporary architect-designed cabin is ten minutes from the Heavenly ski area and twenty from Emerald Bay.",
   "price_hint": "$764",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/miso/Hosting-36775061/original/4d006d7b-5bf5-4c8b-a124-1f1446f0e9a2.jpeg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Tahoe Chronicler",
@@ -1203,7 +1274,8 @@
   "splurge": true,
   "why": "The wooden house that lodged reporters at the 1960 Winter Olympics is full of odd corners and art, a short walk from the Palisades Tahoe lifts.",
   "price_hint": "$1,062",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://i.plumcache.com/listings/e07cb50e-44bc-4100-87f4-ed9124e947a8/15b044ba-86f2-457a-a909-9b1d885cf32c.jpeg?w=720&fit=min&fm=webp"
  },
  {
   "name": "Sky House",
@@ -1216,7 +1288,8 @@
   "splurge": true,
   "why": "A designer villa has 270-degree views of Tomales Bay and Point Reyes, heated floors and a private cinema.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/4190bbcd-43a0-4cef-a358-018c7ca1f984.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Sunset Glidehouse",
@@ -1229,7 +1302,8 @@
   "splurge": true,
   "why": "A sleek prefab house by architect Michelle Kaufmann looks over vineyards and has a hot tub; Airbnb places the house in Hopland.",
   "price_hint": "$691",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/56986119-d9e8-4e1f-b619-e919ad2291da.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Sonoma Vineyard Estate",
@@ -1242,7 +1316,8 @@
   "splurge": true,
   "why": "A four-bedroom estate with a guest house has an infinity pool that faces vineyards, a bike ride from Sonoma Plaza.",
   "price_hint": null,
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/d3fff78e-831b-4189-ac41-d4c0d7fc50ef.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "Ocean Front Luxury Home",
@@ -1268,7 +1343,8 @@
   "splurge": true,
   "why": "A sharply designed modern house near the shore has rain showers, a balcony for watching seals, and calm neutral rooms.",
   "price_hint": "$735",
-  "link_is_article": false
+  "link_is_article": false,
+  "image": "https://a0.muscache.com/im/pictures/f0a1c44a-9db9-436a-841a-aa550b3d9f6e.jpg?im_w=720&width=720&quality=70&auto=webp"
  },
  {
   "name": "The Lodge at Seven Coves",

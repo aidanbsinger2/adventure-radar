@@ -258,7 +258,8 @@
           -123.69,
           39.235,
           -123.87
-        ]
+        ],
+        "q": "Mendocino, CA"
       },
       {
         "name": "Elk and Albion",
@@ -270,7 +271,8 @@
           -123.64,
           39.11,
           -123.82
-        ]
+        ],
+        "q": "Elk, Mendocino County, CA"
       },
       {
         "name": "Sea Ranch and Gualala",
@@ -282,7 +284,8 @@
           -123.37,
           38.66,
           -123.55
-        ]
+        ],
+        "q": "The Sea Ranch, CA"
       },
       {
         "name": "Jenner and Bodega Bay",
@@ -294,7 +297,8 @@
           -122.98,
           38.32,
           -123.16
-        ]
+        ],
+        "q": "Jenner, CA"
       },
       {
         "name": "Point Reyes and Inverness",
@@ -306,7 +310,8 @@
           -122.74,
           38.01,
           -122.92
-        ]
+        ],
+        "q": "Inverness, CA"
       },
       {
         "name": "Stinson, Bolinas, Muir Beach",
@@ -318,7 +323,8 @@
           -122.54,
           37.82,
           -122.72
-        ]
+        ],
+        "q": "Stinson Beach, CA"
       },
       {
         "name": "Half Moon Bay and Pescadero",
@@ -330,7 +336,8 @@
           -122.33,
           37.23,
           -122.47
-        ]
+        ],
+        "q": "Pescadero, CA"
       },
       {
         "name": "Carmel",
@@ -342,7 +349,8 @@
           -121.81,
           36.46,
           -121.99
-        ]
+        ],
+        "q": "Carmel-by-the-Sea, CA"
       },
       {
         "name": "Big Sur",
@@ -354,7 +362,8 @@
           -121.66,
           36.07,
           -121.86
-        ]
+        ],
+        "q": "Big Sur, CA"
       },
       {
         "name": "Healdsburg and Dry Creek",
@@ -366,7 +375,8 @@
           -122.81,
           38.56,
           -122.99
-        ]
+        ],
+        "q": "Healdsburg, CA"
       },
       {
         "name": "Calistoga and St. Helena",
@@ -378,7 +388,8 @@
           -122.43,
           38.47,
           -122.61
-        ]
+        ],
+        "q": "Calistoga, CA"
       },
       {
         "name": "Glen Ellen and Kenwood",
@@ -390,7 +401,8 @@
           -122.44,
           38.32,
           -122.62
-        ]
+        ],
+        "q": "Glen Ellen, CA"
       },
       {
         "name": "Anderson Valley",
@@ -402,7 +414,8 @@
           -123.32,
           38.97,
           -123.5
-        ]
+        ],
+        "q": "Philo, CA"
       },
       {
         "name": "Russian River redwoods",
@@ -414,7 +427,8 @@
           -122.89,
           38.39,
           -123.07
-        ]
+        ],
+        "q": "Guerneville, CA"
       },
       {
         "name": "Tahoe West Shore",
@@ -426,7 +440,8 @@
           -120.09,
           39.0,
           -120.21
-        ]
+        ],
+        "q": "Tahoe City, CA"
       },
       {
         "name": "Nevada City",
@@ -438,7 +453,8 @@
           -120.93,
           39.19,
           -121.11
-        ]
+        ],
+        "q": "Nevada City, CA"
       },
       {
         "name": "Yosemite West and Wawona",
@@ -450,7 +466,8 @@
           -119.6,
           37.5,
           -119.8
-        ]
+        ],
+        "q": "Yosemite West, CA"
       }
     ],
     "standout": {

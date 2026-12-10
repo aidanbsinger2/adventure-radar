@@ -259,7 +259,7 @@ function stayCard(s) {
       wxBlock(s.weather, stayMonth(s))));
 }
 function seedCard(s) {
-  return el("div", { class: "card" }, el("div", { class: "body" },
+  return el("div", { class: "card" }, el("img", { src: s.image, alt: "" }), el("div", { class: "body" },
     el("a", { class: "title", href: s.link }, s.name),
     el("div", { class: "meta" }, `${s.kind} · ${s.town}${s.drive_hours ? " · about " + s.drive_hours + " h drive" : ""}`),
     s.why && el("div", {}, s.why),
@@ -288,7 +288,7 @@ function airbnbCard(x, group) {
       el("a", { class: "title", href: x.link }, x.name),
       el("div", { class: "meta" }, [x.unusual ? null : x.kind, x.area, x.bedrooms ? x.bedrooms + " bedroom" + (x.bedrooms > 1 ? "s" : "") : null, x.drive_hours ? "about " + x.drive_hours + " h drive" : null].filter(Boolean).join(" · ")),
       el("div", { class: "price" }, money(main.nightly), el("small", {}, `per night · 2 nights from ${day(main.check_in)}`)),
-      el("div", { class: "meta" }, `★ ${x.rating.toFixed(2)} · ${x.reviews} reviews`),
+      el("div", { class: "meta" }, `★ ${x.rating.toFixed(2)} · ${x.reviews ? x.reviews + " reviews" : "Airbnb guest favorite"}`),
       el("div", { class: "tags" }, tags),
       wxBlock(x.weather, monthOf(main.check_in))));
 }
@@ -418,7 +418,7 @@ function render(r) {
       part("Free this weekend", free.map(eventRow)),
       part("Open stays for this weekend", [
         ...openStays.map((s) => hit("Stay", s.name, `${s.kind} · open ${s.open_weekend_nights.filter((n) => wk.days.includes(n)).map(day).join(", ")} · about ${s.drive_hours} h drive`, null, s.link, null, 0)),
-        ...lm.map((x) => { const g = Object.values(x.by_group).find((q) => q.last_minute && q.last_minute.check_in === wk.friday).last_minute; return hit("Stay", x.name, `${x.area} · ★ ${x.rating.toFixed(2)} (${x.reviews}) · Fri to Sun · per night`, money(g.nightly), x.link, null, 0); }),
+        ...lm.map((x) => { const g = Object.values(x.by_group).find((q) => q.last_minute && q.last_minute.check_in === wk.friday).last_minute; return hit("Stay", x.name, `${x.area} · ★ ${x.rating.toFixed(2)} · Fri to Sun · per night`, money(g.nightly), x.link, null, 0); }),
       ]),
     ].flat(3));
   }
@@ -440,7 +440,7 @@ function render(r) {
     hits.push(hit("Flight", `SFO to ${x.route} · ${KIND[k].toLowerCase()}`, `${day(o.outbound)} to ${day(o.return)} · ${o.vs_usual_pct <= 0 ? Math.abs(o.vs_usual_pct) + "% below" : o.vs_usual_pct + "% above"} the usual ${money(t.usual_price)}`, money(o.price), o.link, x.weather, monthOf(o.outbound)));
   });
   anywhere.slice(0, 3).forEach((d) => hits.push(hit("Flight", `${d.destination} · ${KIND[d.trip].toLowerCase()}`, `${day(d.outbound)} to ${day(d.return)} · ${d.discount_pct}% below the usual ${money(d.usual_price)}${d.stops === 0 ? " · nonstop" : ""}`, money(d.price), d.link, d.weather, monthOf(d.outbound))));
-  airList.slice(0, 3).forEach((x) => hits.push(hit("Stay", x.name, `${x.unusual ? x.kind + " · " : ""}${x.area} · ★ ${x.rating.toFixed(2)} (${x.reviews}) · per night`, money(x.nightly), x.link, x.weather, nextMonth())));
+  airList.slice(0, 3).forEach((x) => hits.push(hit("Stay", x.name, `${(x.why || []).slice(0, 2).map((w) => w.text).join(" · ")} · ★ ${x.rating.toFixed(2)} · per night`, money(x.nightly), x.link, x.weather, nextMonth())));
   stays.filter((s) => !s.new_open.length && s.full_weekends.length && s.ratings >= 5 && s.rating >= 4.0).slice(0, 2)
     .forEach((s) => hits.push(hit("Stay", s.name, `Open Fri+Sat ${day(s.full_weekends[0])} · ★ ${s.rating.toFixed(1)} · about ${s.drive_hours} h drive`, null, s.link, s.weather, stayMonth(s))));
   $("hits").replaceChildren(...(hits.length ? hits : [empty("No items at this refresh.")]));
