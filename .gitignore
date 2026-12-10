@@ -4,3 +4,4 @@ __pycache__/
 .claude/
 *.tmp
 taste_artists.txt
+taste_genres.txt

@@ -42,6 +42,7 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TASTE_ARTISTS: ${{ secrets.TASTE_ARTISTS }}
+          TASTE_GENRES: ${{ secrets.TASTE_GENRES }}
         run: python run.py
 
       # The data folder holds price history, the SerpApi budget count, and

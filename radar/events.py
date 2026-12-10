@@ -47,6 +47,17 @@ def taste_artists(config):
     return out
 
 
+def taste_genres(config):
+    """Genres from config.json, the private file taste_genres.txt, and the
+    TASTE_GENRES environment value (one genre on each line)."""
+    names = list(config["taste"].get("genres", []))
+    path = ROOT / "taste_genres.txt"
+    if path.exists():
+        names += path.read_text(encoding="utf-8").splitlines()
+    names += os.environ.get("TASTE_GENRES", "").splitlines()
+    return sorted({n.strip().lower() for n in names if n.strip()})
+
+
 class ArtistMatch:
     """Match artist names without false hits from short names.
 
@@ -74,8 +85,8 @@ def _matcher(words):
     return re.compile(r"(?<![\w])(" + "|".join(parts) + r")(?![\w])", re.I)
 
 
-def _another_planet(taste, artists):
-    genres = {g.lower() for g in taste["genres"]}
+def _another_planet(genres, artists):
+    genres = set(genres)
     out = []
     for e in get_json(APE, timeout=60):
         start = (e.get("tm_start_date_time") or "").replace(" ", "T")
@@ -223,7 +234,8 @@ def fetch(config):
 
     names = taste_artists(config)
     artists = ArtistMatch(names)
-    step("Another Planet", "announced", lambda: _another_planet(taste, artists))
+    genres = taste_genres(config)
+    step("Another Planet", "announced", lambda: _another_planet(genres, artists))
     step("19hz", "electronic", lambda: _19hz(artists, cfg["electronic_days"]))
     step("DoTheBay", "popular", lambda: _dothebay(artists, cfg["popular_days"]))
     step("Funcheap", "cheap", _funcheap)
@@ -231,5 +243,5 @@ def fetch(config):
     payload["announced"].sort(key=lambda e: e.get("announced") or "", reverse=True)
     payload["electronic"].sort(key=lambda e: e["start"])
     payload["popular"].sort(key=lambda e: (e["start"][:10], -e["popularity"]))
-    payload["taste"] = {"artists": len(names), "genres": len(taste["genres"])}
+    payload["taste"] = {"artists": len(names), "genres": len(genres)}
     return payload, "; ".join(notes)

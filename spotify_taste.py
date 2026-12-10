@@ -1,19 +1,25 @@
 #!/usr/bin/env python3
-"""Read your Spotify top artists and followed artists into taste_artists.txt.
+"""Read your Spotify taste into taste_artists.txt and taste_genres.txt.
 
 Usage:  python3 spotify_taste.py <spotify client id>
+
+Sources in the Spotify account:
+- top artists (last month, last 6 months, all time) and followed artists,
+- Liked Songs: each artist with 2 or more liked songs,
+- your own playlists: each artist with 3 or more songs in the playlists,
+- the genres that Spotify gives for the top and followed artists.
 
 One-time setup in the Spotify developer dashboard (developer.spotify.com):
 create an app, select "Web API", and add this redirect URI exactly:
     http://127.0.0.1:8888/callback
 
 The script opens the Spotify approval page in the browser. Spotify sends the
-browser back to this computer, and the script reads the artist names. The
-script uses the PKCE sign-in method: no client secret and no password. The
-access token stays in memory and is not saved.
+browser back to this computer, and the script reads the names. The script
+uses the PKCE sign-in method: no client secret and no password. The access
+token stays in memory and is not saved.
 
 A second person can run the script with a second Spotify account. The new
-names are added to the names that are already in the file.
+names are added to the names that are already in the files.
 """
 import base64
 import hashlib
@@ -22,14 +28,19 @@ import json
 import secrets
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import webbrowser
+from collections import Counter
 from pathlib import Path
 
 REDIRECT = "http://127.0.0.1:8888/callback"
-SCOPES = "user-top-read user-follow-read"
-OUT = Path(__file__).resolve().parent / "taste_artists.txt"
+SCOPES = "user-top-read user-follow-read user-library-read playlist-read-private"
+HERE = Path(__file__).resolve().parent
+MAX_LIKED = 4000  # liked songs to read
+MAX_PLAYLISTS = 40
+API = "https://api.spotify.com/v1"
 
 
 def _post(url, fields):
@@ -39,9 +50,16 @@ def _post(url, fields):
 
 
 def _get(url, token):
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read())
+    for _ in range(4):
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as err:
+            if err.code != 429:
+                raise
+            time.sleep(min(int(err.headers.get("Retry-After", "2")) + 1, 30))
+    raise RuntimeError("Spotify limits the request rate. Try again later.")
 
 
 def authorize(client_id):
@@ -102,33 +120,101 @@ def authorize(client_id):
     return token["access_token"]
 
 
-def artists(token):
-    names = []
+def top_and_followed(token):
+    names, genres = [], Counter()
     for span in ("short_term", "medium_term", "long_term"):
-        data = _get(f"https://api.spotify.com/v1/me/top/artists?limit=50&time_range={span}", token)
-        names += [a["name"] for a in data.get("items", [])]
-    url = "https://api.spotify.com/v1/me/following?type=artist&limit=50"
+        for a in _get(f"{API}/me/top/artists?limit=50&time_range={span}", token).get("items", []):
+            names.append(a["name"])
+            genres.update(a.get("genres") or [])
+    url = f"{API}/me/following?type=artist&limit=50"
     while url:
         page = _get(url, token).get("artists", {})
-        names += [a["name"] for a in page.get("items", [])]
+        for a in page.get("items", []):
+            names.append(a["name"])
+            genres.update(a.get("genres") or [])
         url = page.get("next")
-    return names
+    return names, genres
+
+
+def liked_songs(token):
+    count, read = Counter(), 0
+    url = f"{API}/me/tracks?limit=50"
+    while url and read < MAX_LIKED:
+        page = _get(url, token)
+        for item in page.get("items", []):
+            read += 1
+            for a in (item.get("track") or {}).get("artists") or []:
+                if a.get("name"):
+                    count[a["name"]] += 1
+        url = page.get("next")
+    return count, read
+
+
+def own_playlists(token):
+    me = _get(f"{API}/me", token).get("id")
+    count, lists = Counter(), 0
+    url = f"{API}/me/playlists?limit=50"
+    while url and lists < MAX_PLAYLISTS:
+        page = _get(url, token)
+        for pl in page.get("items", []):
+            if not pl or (pl.get("owner") or {}).get("id") != me or lists >= MAX_PLAYLISTS:
+                continue
+            lists += 1
+            tracks = f"{API}/playlists/{pl['id']}/tracks?limit=100&fields=next,items(track(artists(name)))"
+            pages = 0
+            while tracks and pages < 5:
+                data = _get(tracks, token)
+                pages += 1
+                for item in data.get("items", []):
+                    for a in (item.get("track") or {}).get("artists") or []:
+                        if a.get("name"):
+                            count[a["name"]] += 1
+                tracks = data.get("next")
+        url = page.get("next")
+    return count, lists
+
+
+def merge(path, new):
+    old = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    merged, seen = [], set()
+    for name in old + new:
+        name = name.strip()
+        if name and name.lower() not in seen:
+            seen.add(name.lower())
+            merged.append(name)
+    path.write_text("\n".join(merged) + "\n", encoding="utf-8")
+    return merged
 
 
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    found = artists(authorize(sys.argv[1].strip()))
-    old = OUT.read_text(encoding="utf-8").splitlines() if OUT.exists() else []
-    merged, seen = [], set()
-    for name in old + found:
-        name = name.strip()
-        if name and name.lower() not in seen:
-            seen.add(name.lower())
-            merged.append(name)
-    OUT.write_text("\n".join(merged) + "\n", encoding="utf-8")
-    print(f"Read {len(set(found))} artists from Spotify. {OUT.name} now has {len(merged)} artists.")
-    print("First names: " + ", ".join(merged[:12]))
+    token = authorize(sys.argv[1].strip())
+    names, genres = top_and_followed(token)
+    print(f"Top and followed artists: {len(set(names))}")
+    try:
+        liked, read = liked_songs(token)
+        keep = [a for a, n in liked.most_common() if n >= 2]
+        print(f"Liked Songs: read {read} songs, {len(keep)} artists with 2 or more liked songs")
+        names += keep
+    except Exception as err:
+        print(f"Liked Songs: not read ({err})")
+    try:
+        lists, total = own_playlists(token)
+        keep = [a for a, n in lists.most_common() if n >= 3]
+        print(f"Own playlists: read {total} playlists, {len(keep)} artists with 3 or more songs")
+        names += keep
+    except Exception as err:
+        print(f"Own playlists: not read ({err})")
+
+    artists = merge(HERE / "taste_artists.txt", names)
+    print(f"\ntaste_artists.txt now has {len(artists)} artists.")
+    top_genres = [g for g, _ in genres.most_common(30)]
+    if top_genres:
+        all_genres = merge(HERE / "taste_genres.txt", top_genres)
+        print(f"taste_genres.txt now has {len(all_genres)} genres. Most frequent: " + ", ".join(top_genres[:10]))
+    else:
+        print("Spotify gave no genres for these artists.")
 
 
 if __name__ == "__main__":
