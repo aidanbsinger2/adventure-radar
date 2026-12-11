@@ -3,27 +3,27 @@
   "weekend": {
    "state": "ok",
    "note": "forecast for 8 places, 2026-12-11 to 2026-12-13",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "events": {
    "state": "ok",
-   "note": "Another Planet 98; 19hz 202; DoTheBay 256; Funcheap 153; Guides 16; Venues 493 (stopped early); Cafe du Nord ok",
-   "seconds": 60.3
+   "note": "Another Planet 97; 19hz 209; DoTheBay 256; Funcheap 153; Guides 16; Venues 491 (stopped early); Cafe du Nord ok",
+   "seconds": 67.6
   },
   "flight_deals": {
    "state": "ok",
    "note": "16 deals",
-   "seconds": 1.7
+   "seconds": 1.6
   },
   "inspiration": {
    "state": "ok",
-   "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 4.8
+   "note": "31 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
+   "seconds": 5.5
   },
   "stays": {
    "state": "ok",
-   "note": "19 lookouts and cabins; 3 not refreshed (rate limit), last good data shown",
-   "seconds": 162.7
+   "note": "19 lookouts and cabins",
+   "seconds": 192.8
   },
   "fares": {
    "state": "cached",
@@ -61,7 +61,7 @@
       "date": "2026-12-11",
       "hi": 54,
       "lo": 44,
-      "rain_pct": 9,
+      "rain_pct": 13,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -77,12 +77,12 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 57,
-      "lo": 48,
+      "hi": 58,
+      "lo": 46,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Mostly clear"
+      "sky": "Cloudy"
      }
     ]
    },
@@ -92,16 +92,16 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 55,
-      "lo": 40,
+      "hi": 56,
+      "lo": 41,
       "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Fog"
      },
      {
       "date": "2026-12-12",
-      "hi": 56,
+      "hi": 57,
       "lo": 39,
       "rain_pct": 1,
       "rain_in": 0,
@@ -111,7 +111,7 @@
      {
       "date": "2026-12-13",
       "hi": 59,
-      "lo": 45,
+      "lo": 44,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -125,25 +125,25 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 53,
-      "lo": 40,
+      "hi": 54,
+      "lo": 38,
       "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Fog"
      },
      {
       "date": "2026-12-12",
-      "hi": 58,
-      "lo": 39,
+      "hi": 56,
+      "lo": 38,
       "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Mostly clear"
      },
      {
       "date": "2026-12-13",
-      "hi": 60,
+      "hi": 61,
       "lo": 40,
       "rain_pct": 0,
       "rain_in": 0,
@@ -158,26 +158,26 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 56,
+      "hi": 58,
       "lo": 44,
-      "rain_pct": 2,
+      "rain_pct": 13,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Fog"
      },
      {
       "date": "2026-12-12",
       "hi": 58,
-      "lo": 40,
-      "rain_pct": 1,
+      "lo": 42,
+      "rain_pct": 2,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Mostly clear"
      },
      {
       "date": "2026-12-13",
       "hi": 62,
-      "lo": 47,
+      "lo": 43,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -191,9 +191,9 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 52,
-      "lo": 44,
-      "rain_pct": 3,
+      "hi": 54,
+      "lo": 46,
+      "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -201,7 +201,7 @@
      {
       "date": "2026-12-12",
       "hi": 54,
-      "lo": 39,
+      "lo": 45,
       "rain_pct": 2,
       "rain_in": 0,
       "snow_in": 0,
@@ -224,25 +224,25 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 57,
-      "lo": 48,
-      "rain_pct": 5,
-      "rain_in": 0.02,
+      "hi": 59,
+      "lo": 49,
+      "rain_pct": 3,
+      "rain_in": 0,
       "snow_in": 0,
-      "sky": "Drizzle"
+      "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
-      "hi": 62,
+      "hi": 60,
       "lo": 48,
-      "rain_pct": 0,
+      "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
      },
      {
       "date": "2026-12-13",
-      "hi": 64,
+      "hi": 67,
       "lo": 48,
       "rain_pct": 0,
       "rain_in": 0,
@@ -257,17 +257,17 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 38,
-      "lo": 28,
-      "rain_pct": 3,
+      "hi": 37,
+      "lo": 30,
+      "rain_pct": 4,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
      },
      {
       "date": "2026-12-12",
-      "hi": 32,
-      "lo": 20,
+      "hi": 30,
+      "lo": 22,
       "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
@@ -275,8 +275,8 @@
      },
      {
       "date": "2026-12-13",
-      "hi": 48,
-      "lo": 24,
+      "hi": 49,
+      "lo": 22,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -290,8 +290,8 @@
     "days": [
      {
       "date": "2026-12-11",
-      "hi": 48,
-      "lo": 37,
+      "hi": 49,
+      "lo": 38,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
@@ -300,20 +300,20 @@
      {
       "date": "2026-12-12",
       "hi": 48,
-      "lo": 36,
-      "rain_pct": 0,
+      "lo": 37,
+      "rain_pct": 1,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
      },
      {
       "date": "2026-12-13",
-      "hi": 55,
-      "lo": 37,
+      "hi": 53,
+      "lo": 38,
       "rain_pct": 0,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Mostly clear"
+      "sky": "Cloudy"
      }
     ]
    }
@@ -1522,7 +1522,7 @@
     "title": "horsegiirL",
     "lineup": [
      "horsegiirL",
-     "Ali RQ"
+     "ali rq"
     ],
     "start": "2026-12-31T21:00:00",
     "venue": "The Castro",
@@ -2143,28 +2143,6 @@
     "match": null
    },
    {
-    "id": "ape:84477",
-    "source": "Another Planet",
-    "title": "Rango",
-    "lineup": [
-     "MOViES FOR MANiACS",
-     "Rango",
-     "Gore Verbinski"
-    ],
-    "start": "2026-12-10T19:30:00",
-    "venue": "The Castro",
-    "city": "San Francisco",
-    "genres": [
-     "comedy",
-     "film more"
-    ],
-    "link": "https://www.ticketweb.com/event/rango-15th-anniversary-in-35mm-the-castro-theatre-tickets/14440684?theme=APESCASTRO&REFID=clientsitewp",
-    "announced": "2026-11-09T08:30:00",
-    "onsale": null,
-    "sale_note": null,
-    "match": null
-   },
-   {
     "id": "ape:84485",
     "source": "Another Planet",
     "title": "Bitter Christmas",
@@ -2250,229 +2228,6 @@
   ],
   "electronic": [
    {
-    "id": "19hz:Konnex, Cannaba55, Naste, Christafari, Massavish, Curtis Blo:2026-12-10",
-    "source": "19hz",
-    "title": "Konnex, Cannaba55, Naste, Christafari, Massavish, Curtis Blow",
-    "start": "2026-12-10T19:00",
-    "venue": "Mystic Theatre",
-    "city": "Petaluma",
-    "genres": [
-     "drum and bass",
-     "dubstep",
-     "bass music"
-    ],
-    "price": "$21 pre / $26",
-    "free": false,
-    "age": "21+",
-    "link": "https://wl.eventim.us/event/konnex/710214?afflky=MysticTheatre2",
-    "match": null
-   },
-   {
-    "id": "19hz:DAMopendecks:2026-12-10",
-    "source": "19hz",
-    "title": "DAMopendecks",
-    "start": "2026-12-10T19:00",
-    "venue": "7th West",
-    "city": "Oakland",
-    "genres": [
-     "open decks"
-    ],
-    "price": "$5 suggested donation",
-    "free": false,
-    "age": "21+",
-    "link": "https://thedamevent.com/damopendecks",
-    "match": null
-   },
-   {
-    "id": "19hz:House Music Thursday - DJ Lillyfield:2026-12-10",
-    "source": "19hz",
-    "title": "House Music Thursday - DJ Lillyfield",
-    "start": "2026-12-10T19:30",
-    "venue": "The Sea Star",
-    "city": "San Francisco",
-    "genres": [
-     "house"
-    ],
-    "price": "",
-    "free": false,
-    "age": "21 +",
-    "link": "https://www.instagram.com/p/DezuWi5hGa8/",
-    "match": null
-   },
-   {
-    "id": "19hz:Sam Quealy:2026-12-10",
-    "source": "19hz",
-    "title": "Sam Quealy",
-    "start": "2026-12-10T19:59",
-    "venue": "Brick & Mortar Music Hall",
-    "city": "San Francisco",
-    "genres": [
-     "synthpop"
-    ],
-    "price": "$34",
-    "free": false,
-    "age": "All ages",
-    "link": "https://www.ticketweb.com/event/sam-quealy-brick-and-mortar-music-hall-tickets/14260854?REFERRAL_ID=twfb",
-    "match": null
-   },
-   {
-    "id": "19hz:Tradworms, Spring Trio, Fugitive Gods, Mit Darm:2026-12-10",
-    "source": "19hz",
-    "title": "Tradworms, Spring Trio, Fugitive Gods, Mit Darm",
-    "start": "2026-12-10T19:59",
-    "venue": "Peacock Lounge",
-    "city": "San Francisco",
-    "genres": [
-     "experimental",
-     "noise"
-    ],
-    "price": "$5-15 notaflof",
-    "free": false,
-    "age": "All ages",
-    "link": "https://www.facebook.com/events/1563893432164837/",
-    "match": null
-   },
-   {
-    "id": "19hz:Atmospheres: Gahr, Lucas:2026-12-10",
-    "source": "19hz",
-    "title": "Atmospheres: Gahr, Lucas",
-    "start": "2026-12-10T21:00",
-    "venue": "Bar Shiru",
-    "city": "Oakland",
-    "genres": [
-     "ambient",
-     "experimental"
-    ],
-    "price": "",
-    "free": false,
-    "age": "21+",
-    "link": "https://www.barshiru.com/whats-on/2024/6/27/atmospheres",
-    "match": null
-   },
-   {
-    "id": "19hz:Inner Circle Ft. Erch3n + Esther + Zookey:2026-12-10",
-    "source": "19hz",
-    "title": "Inner Circle Ft. Erch3n + Esther + Zookey",
-    "start": "2026-12-10T21:00",
-    "venue": "White Rabbit",
-    "city": "San Francisco",
-    "genres": [
-     "house",
-     "EDM"
-    ],
-    "price": "free w/rsvp",
-    "free": true,
-    "age": "21+",
-    "link": "https://partiful.com/e/YemlOopq4Slr9lrUVx2R",
-    "match": null
-   },
-   {
-    "id": "19hz:Nocturnal Desire: Deathfetish, Arrtcrymz, Rals, Rampvnt:2026-12-10",
-    "source": "19hz",
-    "title": "Nocturnal Desire: Deathfetish, Arrtcrymz, Rals, Rampvnt",
-    "start": "2026-12-10T21:00",
-    "venue": "Reunion Underground",
-    "city": "Sacramento",
-    "genres": [
-     "industrial",
-     "aggrotech",
-     "techno",
-     "EBM"
-    ],
-    "price": "$7.50-25",
-    "free": false,
-    "age": "21+",
-    "link": "https://posh.vip/e/nocturnal-desire-1?t=obsidyn-bio&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadQ8ol-dDmowjaOdHTkFnJAviiRnKCkSjhff0xlEaUTGSkSklInc5EbBVys3Q_aem_gqZtVy0f6B0fGgC6pfT5pw",
-    "match": null
-   },
-   {
-    "id": "19hz:Milli Meng:2026-12-10",
-    "source": "19hz",
-    "title": "Milli Meng",
-    "start": "2026-12-10T21:00",
-    "venue": "Bar Part Time",
-    "city": "San Francisco",
-    "genres": [
-     "house",
-     "downtempo"
-    ],
-    "price": "",
-    "free": false,
-    "age": "21+",
-    "link": "https://ra.co/events/2603618",
-    "match": null
-   },
-   {
-    "id": "19hz:Bazaar Dance Party: Ari B, Mashallah:2026-12-10",
-    "source": "19hz",
-    "title": "Bazaar Dance Party: Ari B, Mashallah",
-    "start": "2026-12-10T21:00",
-    "venue": "468 25th Street",
-    "city": "Oakland",
-    "genres": [
-     "global club"
-    ],
-    "price": "$5-12",
-    "free": false,
-    "age": "21+",
-    "link": "https://shotgun.live/en/events/bazaar-dance-party",
-    "match": null
-   },
-   {
-    "id": "19hz:Bi-Coastal: Good Question + Orqufdea:2026-12-10",
-    "source": "19hz",
-    "title": "Bi-Coastal: Good Question + Orqufdea",
-    "start": "2026-12-10T21:00",
-    "venue": "Arcana",
-    "city": "San Francisco",
-    "genres": [
-     "house",
-     "techno",
-     "funk",
-     "electro"
-    ],
-    "price": "free",
-    "free": true,
-    "age": "21+",
-    "link": "https://ra.co/events/2597451",
-    "match": null
-   },
-   {
-    "id": "19hz:The Back 2 Back 2 Give Back:2026-12-10",
-    "source": "19hz",
-    "title": "The Back 2 Back 2 Give Back",
-    "start": "2026-12-10T21:00",
-    "venue": "The Flamingo House",
-    "city": "Sacramento",
-    "genres": [
-     "house",
-     "dubstep",
-     "uk garage",
-     "hard groove"
-    ],
-    "price": "$12+",
-    "free": false,
-    "age": "",
-    "link": "https://posh.vip/e/let-her-cook-the-b2b2giveback",
-    "match": null
-   },
-   {
-    "id": "19hz:Afro Thursdays Holiday Edition: Mode Leeloo, Goma, Navii, Ca:2026-12-10",
-    "source": "19hz",
-    "title": "Afro Thursdays Holiday Edition: Mode Leeloo, Goma, Navii, Camillionaire / Multipass Feat. Mostash, Cesco, Juanelo",
-    "start": "2026-12-10T21:00",
-    "venue": "F8 1192 Folsom",
-    "city": "San Francisco",
-    "genres": [
-     "afro house"
-    ],
-    "price": "free w/rsvp b4 11pm / $10",
-    "free": true,
-    "age": "21+",
-    "link": "https://ra.co/events/2601117",
-    "match": null
-   },
-   {
     "id": "19hz:Tahoe Live: Chris Lake, Walker & Royce, Noizu, Devault, Cole:2026-12-11",
     "source": "19hz",
     "title": "Tahoe Live: Chris Lake, Walker & Royce, Noizu, Devault, Cole Knight, Nala, Zaddyb, Griz, Teddy Pain, YDG, Mary Droppinz, Hershe, Khoda Leon, uni, Knock2, Madeon, Daniel Allan, Control Freak, Wink b2b Nikko, Buns",
@@ -2549,6 +2304,42 @@
     "match": null
    },
    {
+    "id": "19hz:Days Like This: DJ Malachi, Don Gordo:2026-12-11",
+    "source": "19hz",
+    "title": "Days Like This: DJ Malachi, Don Gordo",
+    "start": "2026-12-11T18:29",
+    "venue": "Lake Merritt",
+    "city": "Oakland",
+    "genres": [
+     "soulful house",
+     "house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "All Ages",
+    "link": "https://www.instagram.com/dayslikethis.oakland/p/DgqUxU_SaD8/",
+    "match": null
+   },
+   {
+    "id": "19hz:Jaelene, Satapana:2026-12-11",
+    "source": "19hz",
+    "title": "Jaelene, Satapana",
+    "start": "2026-12-11T19:00",
+    "venue": "Legend Has It",
+    "city": "Sacramento",
+    "genres": [
+     "soul",
+     "funk",
+     "disco",
+     "jazz"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.instagram.com/legendhasithifi/p/Dgvm0rUHxO0/",
+    "match": null
+   },
+   {
     "id": "19hz:Familiar Strangers:2026-12-11",
     "source": "19hz",
     "title": "Familiar Strangers",
@@ -2622,6 +2413,25 @@
     "match": null
    },
    {
+    "id": "19hz:cshay:2026-12-11",
+    "source": "19hz",
+    "title": "cshay",
+    "start": "2026-12-11T21:00",
+    "venue": "Swig Bar",
+    "city": "San Francisco",
+    "genres": [
+     "hip-hop",
+     "r&b",
+     "top 40",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/cshayofficial/p/DgkOM4RhevP/",
+    "match": null
+   },
+   {
     "id": "19hz:Public Release / Feeling Residency: Eug:2026-12-11",
     "source": "19hz",
     "title": "Public Release / Feeling Residency: Eug",
@@ -2670,6 +2480,22 @@
     "free": false,
     "age": "",
     "link": "https://ra.co/events/2604487",
+    "match": null
+   },
+   {
+    "id": "19hz:Buzzworks After Dark: Chunkie Beatz, Chuy Glasses, Frankie J:2026-12-11",
+    "source": "19hz",
+    "title": "Buzzworks After Dark: Chunkie Beatz, Chuy Glasses, Frankie Jr, Infusion",
+    "start": "2026-12-11T21:00",
+    "venue": "BuzzWorks",
+    "city": "San Francisco",
+    "genres": [
+     "house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://partiful.com/e/TDXf1TOkhUEWuUxumErY",
     "match": null
    },
    {
@@ -3146,6 +2972,60 @@
     "match": null
    },
    {
+    "id": "19hz:Coffee & House 5K: DJ Toonin:2026-12-12",
+    "source": "19hz",
+    "title": "Coffee & House 5K: DJ Toonin",
+    "start": "2026-12-12T08:30",
+    "venue": "Playback Coffee",
+    "city": "San Jose",
+    "genres": [
+     "house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/playback.coffee/p/Dggdq4Ax2Xh/",
+    "match": null
+   },
+   {
+    "id": "19hz:Brunch Club Pour-Over Edition: Alex Sobal, Roman A:2026-12-12",
+    "source": "19hz",
+    "title": "Brunch Club Pour-Over Edition: Alex Sobal, Roman A",
+    "start": "2026-12-12T09:00",
+    "venue": "Hedge Coffee",
+    "city": "San Francisco",
+    "genres": [
+     "deep house",
+     "techno",
+     "dub techno",
+     "breaks",
+     "2-step",
+     "uk garage"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/franko.and.friends/reel/DgturW8iyPF/",
+    "match": null
+   },
+   {
+    "id": "19hz:Coffee & Beats: Nooka Jones, David Siska, Chi.Cho:2026-12-12",
+    "source": "19hz",
+    "title": "Coffee & Beats: Nooka Jones, David Siska, Chi.Cho",
+    "start": "2026-12-12T10:59",
+    "venue": "Hedge Coffee",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "soulful house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/lose_yourself_music/p/DgqIVK7FWRm/",
+    "match": null
+   },
+   {
     "id": "19hz:Velour: On Location:2026-12-12",
     "source": "19hz",
     "title": "Velour: On Location",
@@ -3175,6 +3055,24 @@
     "free": false,
     "age": "21+",
     "link": "https://www.eventbrite.com/e/linen-series-presents-santacon-2026-tickets-2004920124062",
+    "match": null
+   },
+   {
+    "id": "19hz:Naughty List Only: Santacon:2026-12-12",
+    "source": "19hz",
+    "title": "Naughty List Only: Santacon",
+    "start": "2026-12-12T15:00",
+    "venue": "Bamboo Hut",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "hip-hop",
+     "latin"
+    ],
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "link": "https://posh.vip/e/santacon-naughty-list-only",
     "match": null
    },
    {
@@ -3901,6 +3799,23 @@
     "match": null
    },
    {
+    "id": "19hz:Spectrum Saturdays: Dez Castillo, Tim Sparks:2026-12-12",
+    "source": "19hz",
+    "title": "Spectrum Saturdays: Dez Castillo, Tim Sparks",
+    "start": "2026-12-12T22:00",
+    "venue": "Cardiff & Cocktails",
+    "city": "Campbell",
+    "genres": [
+     "house",
+     "nu-disco"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/__timsparks__/reel/Dgs8yapBOeT/",
+    "match": null
+   },
+   {
     "id": "19hz:Albion Street Music, The Solo Twins:2026-12-12",
     "source": "19hz",
     "title": "Albion Street Music, The Solo Twins",
@@ -4148,6 +4063,27 @@
     "match": null
    },
    {
+    "id": "19hz:Coffee & Beats: Alex Sobal, Sam Flo, Clancy Hickinbotham, Ph:2026-12-13",
+    "source": "19hz",
+    "title": "Coffee & Beats: Alex Sobal, Sam Flo, Clancy Hickinbotham, Phil Spank, Ray Reck",
+    "start": "2026-12-13T10:59",
+    "venue": "Hedge Coffee",
+    "city": "San Francisco",
+    "genres": [
+     "disco",
+     "soulful house",
+     "electro",
+     "deep house",
+     "afro house",
+     "breaks"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/lose_yourself_music/p/DgqIVK7FWRm/",
+    "match": null
+   },
+   {
     "id": "19hz:Marten Lou, G-Stav, Melevate:2026-12-13",
     "source": "19hz",
     "title": "Marten Lou, G-Stav, Melevate",
@@ -4178,6 +4114,23 @@
     "free": false,
     "age": "21+",
     "link": "https://ra.co/events/2600848",
+    "match": null
+   },
+   {
+    "id": "19hz:Yerba:2026-12-13",
+    "source": "19hz",
+    "title": "Yerba",
+    "start": "2026-12-13T18:00",
+    "venue": "HeartLab",
+    "city": "San Francisco",
+    "genres": [
+     "downtempo",
+     "bass music"
+    ],
+    "price": "$15-20",
+    "free": false,
+    "age": "",
+    "link": "https://www.instagram.com/foxydaze/p/DgsrcxMmNy2/",
     "match": null
    },
    {
@@ -4632,6 +4585,23 @@
     "free": false,
     "age": "21+",
     "link": "https://tickets.venuepilot.com/e/baby-snufkin-bela-ruino-lunar-mistake-2026-12-18-ivy-room-albany-bbe332",
+    "match": null
+   },
+   {
+    "id": "19hz:Hafid's B-Day Celebration: Logan Conners, santino, sasha v, :2026-12-18",
+    "source": "19hz",
+    "title": "Hafid's B-Day Celebration: Logan Conners, santino, sasha v, selecta-nay",
+    "start": "2026-12-18T19:00",
+    "venue": "Bella",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "tech house"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.instagram.com/itsajourneyevents/p/DgyIb8qyJeN/",
     "match": null
    },
    {
@@ -5120,6 +5090,46 @@
     "match": null
    },
    {
+    "id": "19hz:Wumbo: N/A, Preeti, dj instance:2026-12-18",
+    "source": "19hz",
+    "title": "Wumbo: N/A, Preeti, dj instance",
+    "start": "2026-12-18T22:00",
+    "venue": "Club Waziema",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "disco",
+     "funk",
+     "jazz"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.instagram.com/nick_adeyi/p/DgtWQmTh9Jb/",
+    "match": null
+   },
+   {
+    "id": "19hz:Devils vs Angels: ZeroWishes, notsovery, TrippinonLos, MaxVo:2026-12-18",
+    "source": "19hz",
+    "title": "Devils vs Angels: ZeroWishes, notsovery, TrippinonLos, MaxVolMadMax, DJCig, Perc30Poww",
+    "start": "2026-12-18T22:00",
+    "venue": "TBA",
+    "city": "San Francisco",
+    "genres": [
+     "hardcore",
+     "gabber",
+     "tekno",
+     "hardstyle",
+     "jumpstyle",
+     "acid house"
+    ],
+    "price": "$10",
+    "free": false,
+    "age": "",
+    "link": "https://www.instagram.com/trippinonlos/p/DgxYUnAGNHY/",
+    "match": null
+   },
+   {
     "id": "19hz:Locky, Taking Back Sundance, Midtwn:2026-12-18",
     "source": "19hz",
     "title": "Locky, Taking Back Sundance, Midtwn",
@@ -5189,6 +5199,24 @@
     "match": null
    },
    {
+    "id": "19hz:Coffee & Beats: Rohdeo, Lou, Mise En Place:2026-12-19",
+    "source": "19hz",
+    "title": "Coffee & Beats: Rohdeo, Lou, Mise En Place",
+    "start": "2026-12-19T10:59",
+    "venue": "Hedge Coffee",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "dub techno",
+     "minimal"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
+    "match": null
+   },
+   {
     "id": "19hz:The Last Groove:2026-12-19",
     "source": "19hz",
     "title": "The Last Groove",
@@ -5202,6 +5230,39 @@
     "free": true,
     "age": "",
     "link": "https://www.instagram.com/its_djmario/p/DfX1xY-m423/",
+    "match": null
+   },
+   {
+    "id": "19hz:Sunset at Golden Gate Park: Tigerhop, Javiien, Pouch, Marman:2026-12-19",
+    "source": "19hz",
+    "title": "Sunset at Golden Gate Park: Tigerhop, Javiien, Pouch, Marman, Devaneaux",
+    "start": "2026-12-19T15:00",
+    "venue": "Beach Chalet Fields, Golden Gate Park",
+    "city": "San Francisco",
+    "genres": [
+     "house"
+    ],
+    "price": "free w/ rsvp",
+    "free": true,
+    "age": "",
+    "link": "https://posh.vip/e/sunset-at-golden-gate-park",
+    "match": null
+   },
+   {
+    "id": "19hz:Bunker Boiler Room: Baum:2026-12-19",
+    "source": "19hz",
+    "title": "Bunker Boiler Room: Baum",
+    "start": "2026-12-19T16:59",
+    "venue": "TBA Marin Headlands",
+    "city": "Norcal",
+    "genres": [
+     "dubstep",
+     "bass music"
+    ],
+    "price": "free w/ rsvp",
+    "free": true,
+    "age": "",
+    "link": "https://posh.vip/e/bunker-boiler-room-1",
     "match": null
    },
    {
@@ -5343,6 +5404,26 @@
     "free": false,
     "age": "21+",
     "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+    "match": null
+   },
+   {
+    "id": "19hz:Home for the Holidays: Brick, Carmine, Fauna, Freeman 713, D:2026-12-19",
+    "source": "19hz",
+    "title": "Home for the Holidays: Brick, Carmine, Fauna, Freeman 713, Disfu, Lavendar Persuasion",
+    "start": "2026-12-19T21:00",
+    "venue": "Duffys",
+    "city": "Chico",
+    "genres": [
+     "hardgroove",
+     "house",
+     "techno",
+     "trance",
+     "electro house"
+    ],
+    "price": "$5",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/perfectdark909/p/DggMRrWvQh2/",
     "match": null
    },
    {
@@ -5709,6 +5790,24 @@
     "match": null
    },
    {
+    "id": "19hz:Coffee & Beats: Bobby Booffet, Soulfunky, Fusion:2026-12-20",
+    "source": "19hz",
+    "title": "Coffee & Beats: Bobby Booffet, Soulfunky, Fusion",
+    "start": "2026-12-20T10:59",
+    "venue": "Hedge Coffee",
+    "city": "San Francisco",
+    "genres": [
+     "deep house",
+     "soulful house",
+     "funk"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "",
+    "link": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
+    "match": null
+   },
+   {
     "id": "19hz:Holiday Party w/ Monkey Safari, Marcello Dellaccio, Dim the :2026-12-20",
     "source": "19hz",
     "title": "Holiday Party w/ Monkey Safari, Marcello Dellaccio, Dim the Sky",
@@ -5833,6 +5932,23 @@
     "match": null
    },
    {
+    "id": "19hz:WTF: 2C-Bunny, Alexxii, Mona, Ada Lovebass:2026-12-22",
+    "source": "19hz",
+    "title": "WTF: 2C-Bunny, Alexxii, Mona, Ada Lovebass",
+    "start": "2026-12-22T19:59",
+    "venue": "The Stud",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "techno"
+    ],
+    "price": "$10-15 notaflof",
+    "free": false,
+    "age": "",
+    "link": "https://www.instagram.com/theageofsin/p/Dgq-bL_BTVA/",
+    "match": null
+   },
+   {
     "id": "19hz:Interzone: Darkwave & Renfaire Night - Hex Embrace, Byter:2026-12-22",
     "source": "19hz",
     "title": "Interzone: Darkwave & Renfaire Night - Hex Embrace, Byter",
@@ -5896,7 +6012,7 @@
     "source": "DoTheBay",
     "title": "Holidays at Filoli",
     "lineup": [],
-    "start": "2026-12-10",
+    "start": "2026-12-11",
     "ongoing": true,
     "venue": "Filoli Historic House and Garden",
     "category": "Variety",
@@ -5904,7 +6020,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1518,
+    "popularity": 1541,
     "link": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35523029/7f7d88ab-060d-4b5d-a472-a16e68489b49.jpg",
     "match": null
@@ -5914,7 +6030,7 @@
     "source": "DoTheBay",
     "title": "Glow",
     "lineup": [],
-    "start": "2026-12-10",
+    "start": "2026-12-11",
     "ongoing": true,
     "venue": "Exploratorium",
     "category": "Arts & Family",
@@ -5922,7 +6038,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 883,
+    "popularity": 905,
     "link": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35224996/37ff2be6-3967-479d-b089-a02abe8afc58.jpg",
     "match": null
@@ -5932,7 +6048,7 @@
     "source": "DoTheBay",
     "title": "Magic Of Lights: Drive-Through Holiday Lights Experience",
     "lineup": [],
-    "start": "2026-12-10",
+    "start": "2026-12-11",
     "ongoing": true,
     "venue": "Toyota Pavilion at Concord",
     "category": "Arts & Family",
@@ -5940,888 +6056,9 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 638,
+    "popularity": 643,
     "link": "https://dothebay.com/events/2026/11/20/magic-of-lights-drive-through-holiday-lights-experience-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34880681/9d0721c9-da21-4e5c-b7f0-e1532a82f923.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17906706",
-    "source": "DoTheBay",
-    "title": "After Dark Thursday Nights",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Exploratorium",
-    "category": "Arts & Family",
-    "price": "18+",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 594,
-    "link": "https://dothebay.com/events/weekly/thu/after-dark-thursday-nights-the-exploratorium-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34727372/ee46e85c-6724-451c-ba1d-c0edb5a45c20.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18028808",
-    "source": "DoTheBay",
-    "title": "Late Night Editions: Holiday",
-    "lineup": [],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Legion of Honor",
-    "category": "Variety",
-    "price": "$45, 21+",
-    "price_min": 45.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 414,
-    "link": "https://dothebay.com/events/2026/12/10/late-night-editions-holiday-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35271567/b108fc97-a974-4245-8789-87a452e82b3b.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18143079",
-    "source": "DoTheBay",
-    "title": "AURA",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Grace Cathedral",
-    "category": "Variety",
-    "price": "All ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 154,
-    "link": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35764851/9b913ca3-4bce-412c-9abf-9bb7c90a001a.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18138092",
-    "source": "DoTheBay",
-    "title": "Cityline Winter Ice Rink",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Downtown Sunnyvale",
-    "category": "Outdoor & Recreation",
-    "price": "$25, All Ages",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 131,
-    "link": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35742335/6b14ca67-f649-4b8d-a015-2273731f7d5f.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18015329",
-    "source": "DoTheBay",
-    "title": "Let's Glow SF 2026",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "San Francisco",
-    "category": "Variety",
-    "price": "Free, All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 104,
-    "link": "https://dothebay.com/events/2026/12/4/lets-glow-sf-2026",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35219651/f1e3f671-ec25-42bd-b2fa-d4f616287c2a.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18071897",
-    "source": "DoTheBay",
-    "title": "Rango",
-    "lineup": [],
-    "start": "2026-12-10T18:30",
-    "ongoing": false,
-    "venue": "The Castro",
-    "category": "Film",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 104,
-    "link": "https://dothebay.com/events/2026/12/10/rango-15th-anniversary-in-35mm-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35459795/2abc860f-f209-49f4-84a7-93b3b845a053.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17406491",
-    "source": "DoTheBay",
-    "title": "Strawberry Guy",
-    "lineup": [
-     "Strawberry Guy"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "The Fillmore",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 99,
-    "link": "https://dothebay.com/events/2026/12/10/strawberry-guy-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32352234/16c98669-9254-4e93-adde-b01ead202073.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17705138",
-    "source": "DoTheBay",
-    "title": "The Fretliners",
-    "lineup": [
-     "The Fretliners"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "The Freight",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 96,
-    "link": "https://dothebay.com/events/2026/12/10/the-fretliners-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33772238/ecf95878-aac2-4fc8-843a-ba52ef492728.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17034372",
-    "source": "DoTheBay",
-    "title": "Secret Comedy Show",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Mr. Mahjong's",
-    "category": "Comedy",
-    "price": "$15, 21+",
-    "price_min": 15.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 95,
-    "link": "https://dothebay.com/events/weekly/thu/secret-comedy-show-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30595692/7b127781-235b-418b-8b3e-1d818446ec37.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17402662",
-    "source": "DoTheBay",
-    "title": "Feeble Little Horse",
-    "lineup": [
-     "feeble little horse",
-     "MOP"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "The Independent",
-    "category": "Music",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 82,
-    "link": "https://dothebay.com/events/2026/12/10/feeble-little-horse-with-mop-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32335013/b5e838ea-5cbd-4bd0-bec3-63a99560dd48.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18125402",
-    "source": "DoTheBay",
-    "title": "Phoebe Bridgers: Lost Weekend Planetarium Experience",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "California Academy of Sciences",
-    "category": "The Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 76,
-    "link": "https://dothebay.com/events/2026/12/7/phoebe-bridgers-lost-weekend-planetarium-experience-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35689180/8196cf33-c57b-472a-9929-20c945c0c399.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17752424",
-    "source": "DoTheBay",
-    "title": "Dana Gould",
-    "lineup": [
-     "Dana Gould"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "Punch Line San Francisco",
-    "category": "Comedy",
-    "price": "18+",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 73,
-    "link": "https://dothebay.com/events/2026/12/10/dana-gould-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34000129/3beaaec1-1e03-4ae9-aff7-0d3ee3103d97.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18074273",
-    "source": "DoTheBay",
-    "title": "Winter Walk 2026",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Maiden Lane",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 65,
-    "link": "https://dothebay.com/events/2026/12/9/winter-walk-2026-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35465683/4991a44a-c27b-4b60-96ff-02a385a8397d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18159293",
-    "source": "DoTheBay",
-    "title": "A Very Downtown San José Holiday Giveaway",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Downtown San Jose",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 62,
-    "link": "https://dothebay.com/events/2026/12/4/a-very-downtown-san-jose-holiday-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35835226/a2608ef4-bfbc-4239-b517-e852e27d2125.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17797861",
-    "source": "DoTheBay",
-    "title": "After Dark: Unplug and Play",
-    "lineup": [],
-    "start": "2026-12-10T18:00",
-    "ongoing": false,
-    "venue": "Exploratorium",
-    "category": "Lecture/Education ",
-    "price": "18+",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 62,
-    "link": "https://dothebay.com/events/2026/12/10/after-dark-unplug-and-play-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35337241/5d669136-83f2-4099-8007-c1690272aaca.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18091308",
-    "source": "DoTheBay",
-    "title": "Mom Jeans, Happy Diving",
-    "lineup": [
-     "Mom Jeans",
-     "Happy Diving"
-    ],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Bottom Of The Hill",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "popularity": 61,
-    "link": "https://dothebay.com/events/2026/12/10/mom-jeans-happy-diving-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35538797/e7115317-5718-492a-b396-65c5abae86b5.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17972209",
-    "source": "DoTheBay",
-    "title": "RM x SFMOMA: Between You and Me",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "SFMOMA",
-    "category": "The Arts",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 60,
-    "link": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35033107/f929d318-4395-4340-a49d-4461bd3867ac.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18069900",
-    "source": "DoTheBay",
-    "title": "Holiday Shopping at The PIER",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "PIER 39",
-    "category": "Shopping",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 55,
-    "link": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35447676/0684fb0e-0766-45df-973b-b289d4c88234.png",
-    "match": null
-   },
-   {
-    "id": "dtb:10986676",
-    "source": "DoTheBay",
-    "title": "Coit Comedy",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Columbus Cafe",
-    "category": "Comedy",
-    "price": "$12 online - $15 at the door, 21+",
-    "price_min": 12.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 54,
-    "link": "https://dothebay.com/events/weekly/thu/coit-comedy",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/9504872/cd01df2d-a29e-462f-ab3b-0ac69ceea3c7.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17110421",
-    "source": "DoTheBay",
-    "title": "Jeffrey Keller",
-    "lineup": [
-     "Jeffrey Keller"
-    ],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Cobb's Comedy Club",
-    "category": "Comedy",
-    "price": "18+",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 52,
-    "link": "https://dothebay.com/events/2026/12/10/jeffrey-keller-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30961059/76400fc7-f533-4f54-b828-49262cda7cd7.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18101261",
-    "source": "DoTheBay",
-    "title": "Blitzmas",
-    "lineup": [],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Public Works",
-    "category": "Music",
-    "price": "$22-$30, 21+",
-    "price_min": 22.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 52,
-    "link": "https://dothebay.com/events/2026/12/10/the-ruckus-revival-presents-blitzmas-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35583252/7a45044b-2907-4434-bd5a-0acd09dbd216.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17813396",
-    "source": "DoTheBay",
-    "title": "A Chanticleer Christmas",
-    "lineup": [],
-    "start": "2026-12-10T19:30",
-    "ongoing": false,
-    "venue": "Stanford Memorial Church ",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "popularity": 51,
-    "link": "https://dothebay.com/events/2026/12/10/a-chanticleer-christmas-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34287060/98ec4fd9-7dac-4ded-b7d7-b218d727f729.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17771193",
-    "source": "DoTheBay",
-    "title": "The Banksy Art Exhibit",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Henry J. Kaiser Center for the Arts",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 46,
-    "link": "https://dothebay.com/events/2026/11/13/the-banksy-art-exhibit-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34088064/b86e2f36-a34b-419e-aef0-0e59f088344e.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18138586",
-    "source": "DoTheBay",
-    "title": "Banksy Limitless",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "150 Powell Street",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 45,
-    "link": "https://dothebay.com/events/2026/12/4/the-banksy-art-exhibit",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35744698/f10f91a3-6898-44d9-828b-d794e056d30e.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18138408",
-    "source": "DoTheBay",
-    "title": "Chanukah in Union Square + Menorah Lighting",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Union Square",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 45,
-    "link": "https://dothebay.com/events/2026/12/4/chanukah-in-union-square-bill-graham-menorah-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35743951/8cb40097-faf2-459d-83b4-0885b74bdc7a.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18106488",
-    "source": "DoTheBay",
-    "title": "The Union Square Holiday Tree",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Union Square",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 41,
-    "link": "https://dothebay.com/events/2026/11/27/union-square-holiday-tree-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607032/36129d40-6066-4964-b3e1-c941dd80d23e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18106370",
-    "source": "DoTheBay",
-    "title": "Lightscape",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "San Francisco Botanical Garden",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 40,
-    "link": "https://dothebay.com/events/2026/11/20/lightscape-sf-botanical-garden-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35606503/f4f3b095-c962-423a-9a57-9e90b822e445.gif",
-    "match": null
-   },
-   {
-    "id": "dtb:17957713",
-    "source": "DoTheBay",
-    "title": "Making Movies 'Una Vida' Tour 2026",
-    "lineup": [],
-    "start": "2026-12-10T21:00",
-    "ongoing": false,
-    "venue": "The Great Northern",
-    "category": "Music",
-    "price": "$31.69-$37.33",
-    "price_min": 31.69,
-    "free": false,
-    "sold_out": false,
-    "popularity": 38,
-    "link": "https://dothebay.com/events/2026/12/10/making-movies-una-vida-tour-2026-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34967585/0c661e68-4efb-4dbf-9e13-06bd49b9c3c8.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18039098",
-    "source": "DoTheBay",
-    "title": "ZooLights",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "San Francisco Zoo",
-    "category": "Variety",
-    "price": "$21-$30, All Ages",
-    "price_min": 21.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 36,
-    "link": "https://dothebay.com/events/2026/11/6/san-francisco-zoolights-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35317256/9163768f-9447-4d02-a29c-e2a5b53a0a4d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18138165",
-    "source": "DoTheBay",
-    "title": "Golden State Warriors In Season Tournament Game",
-    "lineup": [],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Chase Center",
-    "category": "Sports",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 32,
-    "link": "https://dothebay.com/events/2026/12/10/golden-state-warriors-in-season-tournament-game-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35742725/433e23ba-caa7-469d-b669-217a844df954.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18088865",
-    "source": "DoTheBay",
-    "title": "Yuletide Oddities Market",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Winchester Mystery House",
-    "category": "Variety",
-    "price": "Free-$5, All Ages",
-    "price_min": 5.0,
-    "free": true,
-    "sold_out": false,
-    "popularity": 30,
-    "link": "https://dothebay.com/events/2026/11/28/yuletide-oddities-market-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527057/3abde72a-b98c-45a9-8243-e4a44cd5dfce.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18148261",
-    "source": "DoTheBay",
-    "title": "Midnight Organic Holiday Store",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "1415 Haight St.",
-    "category": "Variety",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 30,
-    "link": "https://dothebay.com/events/2026/12/2/midnight-organic-holiday-store-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35786832/54c5c296-32ce-489e-aa0e-0a51146fc63e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17939165",
-    "source": "DoTheBay",
-    "title": "Lapses, Fake Your Own Death, Minds Without a Face",
-    "lineup": [
-     "Lapses",
-     "Fake Your Own Death",
-     "Minds Without A Face"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "Thee Stork Club",
-    "category": "Music",
-    "price": "$10-$12, 21+",
-    "price_min": 10.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 30,
-    "link": "https://dothebay.com/events/2026/12/10/lapses-fake-your-own-death-minds-without-a-face-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34878920/3e27b0e2-93ce-44ed-9272-69f59076dcca.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17643245",
-    "source": "DoTheBay",
-    "title": "Suicide Silence: REMINDERS OF HELL TOUR",
-    "lineup": [
-     "Suicide Silence",
-     "EMMURE",
-     "ANGELMAKER",
-     "Synestia"
-    ],
-    "start": "2026-12-10T18:00",
-    "ongoing": false,
-    "venue": "Ace of Spades",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 29,
-    "link": "https://dothebay.com/events/2026/12/10/suicide-silence-reminders-of-hell-tour-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33484314/11080c38-f537-4004-b246-0d69677cbee5.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17982406",
-    "source": "DoTheBay",
-    "title": "El Vez",
-    "lineup": [
-     "El Vez"
-    ],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "The Ritz",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 28,
-    "link": "https://dothebay.com/events/2026/12/10/el-vez-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35079692/1b7cf678-790d-4bdf-9543-01986341761a.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17966407",
-    "source": "DoTheBay",
-    "title": "Anuhea: All Is Bright",
-    "lineup": [
-     "Anuhea"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "Golden State Theatre",
-    "category": "Variety",
-    "price": "$37.25",
-    "price_min": 37.25,
-    "free": false,
-    "sold_out": false,
-    "popularity": 28,
-    "link": "https://dothebay.com/events/2026/12/10/anuhea-all-is-bright-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35007497/32b5bcb6-7bbf-4027-b8f9-945603403b1d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16225883",
-    "source": "DoTheBay",
-    "title": "Ferry Building & Ferry Plaza Market Food Tour",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Ferry Building",
-    "category": "Food & Drink",
-    "price": "$95",
-    "price_min": 95.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 24,
-    "link": "https://dothebay.com/events/weekly/thu/ferry-building-ferry-plaza-market-food-tour-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26613264/c15f9594-4763-4a32-9dc8-9c1247d4b979.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18088927",
-    "source": "DoTheBay",
-    "title": "43RD ANNUAL TELEGRAPH AVE HOLIDAY STREET FAIR",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Telegraph Ave",
-    "category": "Variety",
-    "price": "Free, All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 23,
-    "link": "https://dothebay.com/events/2026/12/5/43rd-annual-telegraph-ave-holiday-street-fair-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527393/0d1d9104-0240-4f07-b7ff-40ddec8dc8ae.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18102893",
-    "source": "DoTheBay",
-    "title": "The Westin St. Francis Sugar Castle",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "The Westin St. Francis on Union Square",
-    "category": "Holiday Event",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 21,
-    "link": "https://dothebay.com/events/2026/11/25/incredible-sugar-castle-at-the-westin-st-francis-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35591491/5313e2dd-8de1-477c-8fff-8ad0a0ce6aba.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17469442",
-    "source": "DoTheBay",
-    "title": "Oliver Hazard",
-    "lineup": [
-     "Oliver Hazard"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "Rickshaw Stop",
-    "category": "Music",
-    "price": "$25-$30, All Ages",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 21,
-    "link": "https://dothebay.com/events/2026/12/10/oliver-hazard-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32657466/c079a566-469c-44e9-a285-ab55d9b4a431.png",
-    "match": "playlist"
-   },
-   {
-    "id": "dtb:4650696",
-    "source": "DoTheBay",
-    "title": "Cheaper Than Therapy: Stand-Up Comedy",
-    "lineup": [],
-    "start": "2026-12-10T19:45",
-    "ongoing": false,
-    "venue": "Shelton Theater",
-    "category": "Comedy",
-    "price": "$25, 18+",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 20,
-    "link": "https://dothebay.com/events/weekly/thu/stand-up-comedy-cheaper-than-therapy",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801214/c729086d-8606-4a1e-b358-a927271feacd.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17618510",
-    "source": "DoTheBay",
-    "title": "Sam Quealy",
-    "lineup": [
-     "Sam Quealy"
-    ],
-    "start": "2026-12-10T20:00",
-    "ongoing": false,
-    "venue": "Brick & Mortar Music Hall",
-    "category": "Music",
-    "price": "$27.58",
-    "price_min": 27.58,
-    "free": false,
-    "sold_out": false,
-    "popularity": 19,
-    "link": "https://dothebay.com/events/2026/12/10/sam-quealy-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33365566/0af63404-5da3-4135-ba7f-f9eac4abaf00.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16226863",
-    "source": "DoTheBay",
-    "title": "Ferry Building Tasting Tour + Alcatraz Excursion",
-    "lineup": [],
-    "start": "2026-12-10",
-    "ongoing": true,
-    "venue": "Ferry Building",
-    "category": "Food & Drink",
-    "price": "$181",
-    "price_min": 181.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 17,
-    "link": "https://dothebay.com/events/weekly/thu/ferry-building-tasting-tour-alcatraz-excursion-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26618054/c1fc968e-fe20-4cef-91d5-365f228bb668.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18168781",
-    "source": "DoTheBay",
-    "title": "Clothing Swap Fundraiser for Critical Resistance",
-    "lineup": [],
-    "start": "2026-12-10T16:00",
-    "ongoing": false,
-    "venue": "Sin Miedo Gallery",
-    "category": "Shopping",
-    "price": "20$ sliding scale",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 17,
-    "link": "https://dothebay.com/events/2026/12/10/clothing-swap-fundraiser-for-critical-resistance-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35879228/3a9ff4dc-64d2-4823-9a74-b1325aedf07c.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17982757",
-    "source": "DoTheBay",
-    "title": "Silent Skate Party",
-    "lineup": [],
-    "start": "2026-12-10T19:05",
-    "ongoing": false,
-    "venue": "The Safeway Holiday Ice Rink in Union Square",
-    "category": "Holiday Event",
-    "price": "$35",
-    "price_min": 35.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 16,
-    "link": "https://dothebay.com/events/2026/12/10/silent-skate-party-at-the-safeway-holiday-ice-rink-in-union-square-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35081501/6064b635-5d47-4338-b2c7-aec62c52cdb4.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18139548",
-    "source": "DoTheBay",
-    "title": "It's a Date!",
-    "lineup": [],
-    "start": "2026-12-10T21:00",
-    "ongoing": false,
-    "venue": "El Rio",
-    "category": "Drag",
-    "price": "15",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 16,
-    "link": "https://dothebay.com/events/2026/12/10/it-s-a-date-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35748962/100f606c-b810-43c5-8d9d-0c4dfb4440cf.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17923849",
-    "source": "DoTheBay",
-    "title": "Mother Soki",
-    "lineup": [
-     "Mother Soki"
-    ],
-    "start": "2026-12-10T19:00",
-    "ongoing": false,
-    "venue": "Kilowatt",
-    "category": "Music",
-    "price": "$24.72, 21+",
-    "price_min": 24.72,
-    "free": false,
-    "sold_out": false,
-    "popularity": 15,
-    "link": "https://dothebay.com/events/2026/12/10/mother-soki-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34803521/a6c7b278-fe79-4328-9315-74d59b5a6d35.jpg",
     "match": null
    },
    {
@@ -6843,6 +6080,24 @@
     "match": null
    },
    {
+    "id": "dtb:18143079",
+    "source": "DoTheBay",
+    "title": "AURA",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Grace Cathedral",
+    "category": "Variety",
+    "price": "All ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 161,
+    "link": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35764851/9b913ca3-4bce-412c-9abf-9bb7c90a001a.png",
+    "match": null
+   },
+   {
     "id": "dtb:17877407",
     "source": "DoTheBay",
     "title": "Trippie Redd",
@@ -6860,6 +6115,42 @@
     "popularity": 160,
     "link": "https://dothebay.com/events/2026/12/11/trippie-redd-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34589468/e5446525-2953-4c22-96a8-ca413b8ab2e5.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18138092",
+    "source": "DoTheBay",
+    "title": "Cityline Winter Ice Rink",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Downtown Sunnyvale",
+    "category": "Outdoor & Recreation",
+    "price": "$25, All Ages",
+    "price_min": 25.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 133,
+    "link": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35742335/6b14ca67-f649-4b8d-a015-2273731f7d5f.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18015329",
+    "source": "DoTheBay",
+    "title": "Let's Glow SF 2026",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "San Francisco",
+    "category": "Variety",
+    "price": "Free, All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 104,
+    "link": "https://dothebay.com/events/2026/12/4/lets-glow-sf-2026",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35219651/f1e3f671-ec25-42bd-b2fa-d4f616287c2a.jpg",
     "match": null
    },
    {
@@ -7005,6 +6296,24 @@
     "match": null
    },
    {
+    "id": "dtb:18125402",
+    "source": "DoTheBay",
+    "title": "Phoebe Bridgers: Lost Weekend Planetarium Experience",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "California Academy of Sciences",
+    "category": "The Arts",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 77,
+    "link": "https://dothebay.com/events/2026/12/7/phoebe-bridgers-lost-weekend-planetarium-experience-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35689180/8196cf33-c57b-472a-9929-20c945c0c399.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:18024848",
     "source": "DoTheBay",
     "title": "Certified Freak: Jiggle All The Way Ft. Kevin Aviance",
@@ -7147,6 +6456,44 @@
     "match": null
    },
    {
+    "id": "dtb:17505060",
+    "source": "DoTheBay",
+    "title": "Andre Nickatina",
+    "lineup": [
+     "Andre Nickatina"
+    ],
+    "start": "2026-12-11T20:00",
+    "ongoing": false,
+    "venue": "Bottom Of The Hill",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 66,
+    "link": "https://dothebay.com/events/2026/12/11/andre-nickatina-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32827887/4bfc596a-6b9e-49ca-9ae1-ffc87d6da169.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18074273",
+    "source": "DoTheBay",
+    "title": "Winter Walk 2026",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Maiden Lane",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 65,
+    "link": "https://dothebay.com/events/2026/12/9/winter-walk-2026-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35465683/4991a44a-c27b-4b60-96ff-02a385a8397d.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:17672094",
     "source": "DoTheBay",
     "title": "Mike E. Winfield",
@@ -7164,26 +6511,6 @@
     "popularity": 65,
     "link": "https://dothebay.com/events/2026/12/11/maz-jobrani-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35931964/7e18ce54-8097-4239-ac0c-1447788c4873.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17505060",
-    "source": "DoTheBay",
-    "title": "Andre Nickatina",
-    "lineup": [
-     "Andre Nickatina"
-    ],
-    "start": "2026-12-11T20:00",
-    "ongoing": false,
-    "venue": "Bottom Of The Hill",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 65,
-    "link": "https://dothebay.com/events/2026/12/11/andre-nickatina-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32827887/4bfc596a-6b9e-49ca-9ae1-ffc87d6da169.jpg",
     "match": null
    },
    {
@@ -7225,6 +6552,60 @@
     "match": null
    },
    {
+    "id": "dtb:18159293",
+    "source": "DoTheBay",
+    "title": "A Very Downtown San José Holiday Giveaway",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Downtown San Jose",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 62,
+    "link": "https://dothebay.com/events/2026/12/4/a-very-downtown-san-jose-holiday-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35835226/a2608ef4-bfbc-4239-b517-e852e27d2125.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17972209",
+    "source": "DoTheBay",
+    "title": "RM x SFMOMA: Between You and Me",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "SFMOMA",
+    "category": "The Arts",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 61,
+    "link": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35033107/f929d318-4395-4340-a49d-4461bd3867ac.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18069900",
+    "source": "DoTheBay",
+    "title": "Holiday Shopping at The PIER",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "PIER 39",
+    "category": "Shopping",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 55,
+    "link": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35447676/0684fb0e-0766-45df-973b-b289d4c88234.png",
+    "match": null
+   },
+   {
     "id": "dtb:18172775",
     "source": "DoTheBay",
     "title": "Fillmore After Dark Holiday Night Market",
@@ -7246,6 +6627,60 @@
     "match": null
    },
    {
+    "id": "dtb:17771193",
+    "source": "DoTheBay",
+    "title": "The Banksy Art Exhibit",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Henry J. Kaiser Center for the Arts",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 47,
+    "link": "https://dothebay.com/events/2026/11/13/the-banksy-art-exhibit-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34088064/b86e2f36-a34b-419e-aef0-0e59f088344e.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18138586",
+    "source": "DoTheBay",
+    "title": "Banksy Limitless",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "150 Powell Street",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 46,
+    "link": "https://dothebay.com/events/2026/12/4/the-banksy-art-exhibit",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35744698/f10f91a3-6898-44d9-828b-d794e056d30e.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18138408",
+    "source": "DoTheBay",
+    "title": "Chanukah in Union Square + Menorah Lighting",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Union Square",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 45,
+    "link": "https://dothebay.com/events/2026/12/4/chanukah-in-union-square-bill-graham-menorah-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35743951/8cb40097-faf2-459d-83b4-0885b74bdc7a.png",
+    "match": null
+   },
+   {
     "id": "dtb:17849089",
     "source": "DoTheBay",
     "title": "Demetri Martin: Standup Comedy for Christmas",
@@ -7264,6 +6699,42 @@
     "popularity": 42,
     "link": "https://dothebay.com/events/2026/12/11/demetri-martin-standup-comedy-for-christmas-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34452309/9707d2fc-6ccf-4147-8625-5cd16a8f3fa9.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18106488",
+    "source": "DoTheBay",
+    "title": "The Union Square Holiday Tree",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Union Square",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 41,
+    "link": "https://dothebay.com/events/2026/11/27/union-square-holiday-tree-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607032/36129d40-6066-4964-b3e1-c941dd80d23e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18106370",
+    "source": "DoTheBay",
+    "title": "Lightscape",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "San Francisco Botanical Garden",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 40,
+    "link": "https://dothebay.com/events/2026/11/20/lightscape-sf-botanical-garden-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35606503/f4f3b095-c962-423a-9a57-9e90b822e445.gif",
     "match": null
    },
    {
@@ -7322,6 +6793,24 @@
     "popularity": 38,
     "link": "https://dothebay.com/events/2026/12/11/a-club-called-rhonda-w-drama-dj-set-w-more-tba-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35343529/d41e0e3d-1f03-423d-8825-86bbb57bec3f.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18039098",
+    "source": "DoTheBay",
+    "title": "ZooLights",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "San Francisco Zoo",
+    "category": "Variety",
+    "price": "$21-$30, All Ages",
+    "price_min": 21.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 36,
+    "link": "https://dothebay.com/events/2026/11/6/san-francisco-zoolights-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35317256/9163768f-9447-4d02-a29c-e2a5b53a0a4d.jpg",
     "match": null
    },
    {
@@ -7403,6 +6892,42 @@
     "match": null
    },
    {
+    "id": "dtb:18088865",
+    "source": "DoTheBay",
+    "title": "Yuletide Oddities Market",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "Winchester Mystery House",
+    "category": "Variety",
+    "price": "Free-$5, All Ages",
+    "price_min": 5.0,
+    "free": true,
+    "sold_out": false,
+    "popularity": 30,
+    "link": "https://dothebay.com/events/2026/11/28/yuletide-oddities-market-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527057/3abde72a-b98c-45a9-8243-e4a44cd5dfce.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18148261",
+    "source": "DoTheBay",
+    "title": "Midnight Organic Holiday Store",
+    "lineup": [],
+    "start": "2026-12-11",
+    "ongoing": true,
+    "venue": "1415 Haight St.",
+    "category": "Variety",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 30,
+    "link": "https://dothebay.com/events/2026/12/2/midnight-organic-holiday-store-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35786832/54c5c296-32ce-489e-aa0e-0a51146fc63e.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:17778684",
     "source": "DoTheBay",
     "title": "The Slackers",
@@ -7455,7 +6980,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1331,
+    "popularity": 1335,
     "link": "https://dothebay.com/events/2026/12/12/dr-seuss-s-how-the-grinch-stole-christmas-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33611553/9913c2a9-8d0b-4486-af6d-d2e37d0ace88.jpg",
     "match": null
@@ -7473,7 +6998,7 @@
     "price_min": null,
     "free": true,
     "sold_out": false,
-    "popularity": 214,
+    "popularity": 218,
     "link": "https://dothebay.com/events/2026/12/12/pop-ups-on-the-plaza-black-holiday-market-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35443504/6528d323-6e1d-420b-8019-a97135df39cf.jpg",
     "match": null
@@ -7531,7 +7056,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 135,
+    "popularity": 138,
     "link": "https://dothebay.com/events/2026/12/12/metalheadz-goldie-photek-presented-by-stamina-public-works-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34516675/f32f772f-704e-4e3e-a82b-ec9f8d0c207d.jpg",
     "match": null
@@ -7809,6 +7334,24 @@
     "match": null
    },
    {
+    "id": "dtb:18181997",
+    "source": "DoTheBay",
+    "title": "Christmas Concerts at Grace Cathedral 2026",
+    "lineup": [],
+    "start": "2026-12-12T19:30",
+    "ongoing": false,
+    "venue": "Grace Cathedral",
+    "category": "Music",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 58,
+    "link": "https://dothebay.com/events/2026/12/12/christmas-concerts-at-grace-cathedral-2026-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35938109/90071e5c-ae6a-4671-81c0-0a94da424525.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:18101247",
     "source": "DoTheBay",
     "title": "PURA Saturdays",
@@ -8042,24 +7585,6 @@
     "match": null
    },
    {
-    "id": "dtb:3333740",
-    "source": "DoTheBay",
-    "title": "Cheaper Than Therapy: Stand-Up Comedy",
-    "lineup": [],
-    "start": "2026-12-12",
-    "ongoing": true,
-    "venue": "Shelton Theater",
-    "category": "Comedy",
-    "price": "$25, 18+",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 33,
-    "link": "https://dothebay.com/events/weekly/sat/stand-up-comedy-cheaper-than-therapy",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801219/03411dd9-8627-4d19-b24c-7d654a832666.jpg",
-    "match": null
-   },
-   {
     "id": "dtb:18147798",
     "source": "DoTheBay",
     "title": "2026 Oakland Coffee Market",
@@ -8072,7 +7597,7 @@
     "price_min": 10.0,
     "free": false,
     "sold_out": false,
-    "popularity": 268,
+    "popularity": 270,
     "link": "https://dothebay.com/events/2026/12/13/2026-oakland-coffee-market-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35784221/e7700d28-293c-4ad4-8adc-674a6a10fb16.jpg",
     "match": null
@@ -8171,7 +7696,7 @@
     "price_min": 25.0,
     "free": false,
     "sold_out": false,
-    "popularity": 79,
+    "popularity": 80,
     "link": "https://dothebay.com/events/2026/12/13/matt-hansen-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32400390/165e77ae-c25e-46a2-8064-0b01900fa945.png",
     "match": null
@@ -8342,6 +7867,42 @@
     "popularity": 24,
     "link": "https://dothebay.com/events/weekly/sun/stand-up-comedy-cheaper-than-therapy",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801224/b0a0e6e0-da5a-4bff-bb88-0f3c52625195.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18088927",
+    "source": "DoTheBay",
+    "title": "43RD ANNUAL TELEGRAPH AVE HOLIDAY STREET FAIR",
+    "lineup": [],
+    "start": "2026-12-13",
+    "ongoing": true,
+    "venue": "Telegraph Ave",
+    "category": "Variety",
+    "price": "Free, All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 23,
+    "link": "https://dothebay.com/events/2026/12/5/43rd-annual-telegraph-ave-holiday-street-fair-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527393/0d1d9104-0240-4f07-b7ff-40ddec8dc8ae.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18102893",
+    "source": "DoTheBay",
+    "title": "The Westin St. Francis Sugar Castle",
+    "lineup": [],
+    "start": "2026-12-13",
+    "ongoing": true,
+    "venue": "The Westin St. Francis on Union Square",
+    "category": "Holiday Event",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 21,
+    "link": "https://dothebay.com/events/2026/11/25/incredible-sugar-castle-at-the-westin-st-francis-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35591491/5313e2dd-8de1-477c-8fff-8ad0a0ce6aba.jpg",
     "match": null
    },
    {
@@ -8572,26 +8133,6 @@
     "popularity": 8,
     "link": "https://dothebay.com/events/2026/12/13/psycotic-pineapple-bobby-joe-ebola-and-the-children-macnuggits-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34643560/668d985c-e22a-45bd-b722-10fe4475c59b.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17879588",
-    "source": "DoTheBay",
-    "title": "Hunxho",
-    "lineup": [
-     "Hunxho"
-    ],
-    "start": "2026-12-13T19:00",
-    "ongoing": false,
-    "venue": "Ace of Spades",
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 8,
-    "link": "https://dothebay.com/events/2026/12/13/hunxho-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34600849/ba0155df-f0c8-4728-aecc-68c0c5387cb5.png",
     "match": null
    },
    {
@@ -9132,7 +8673,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 219,
+    "popularity": 221,
     "link": "https://dothebay.com/events/2026/12/15/syd-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34441969/4400c89f-8257-4d5b-bb08-ba36e84ea989.jpg",
     "match": null
@@ -9703,24 +9244,6 @@
     "match": null
    },
    {
-    "id": "dtb:17686343",
-    "source": "DoTheBay",
-    "title": "JAZZ at the MAKE OUT ROOM!",
-    "lineup": [],
-    "start": "2026-12-15T18:30",
-    "ongoing": false,
-    "venue": "Make-Out Room",
-    "category": "Music",
-    "price": "NO COVER",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 6,
-    "link": "https://dothebay.com/events/2026/12/15/jazz-at-the-make-out-room-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33706386/0ac12834-e87a-4cdb-b113-4e88f5bd7bd4.jpg",
-    "match": null
-   },
-   {
     "id": "dtb:17766985",
     "source": "DoTheBay",
     "title": "Yung Gravy",
@@ -9736,7 +9259,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 156,
+    "popularity": 160,
     "link": "https://dothebay.com/events/2026/12/16/yung-gravy-the-joyrider-tour-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34068997/abf4410f-3ac8-46b5-abc8-08c6475a8841.png",
     "match": null
@@ -9756,7 +9279,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 130,
+    "popularity": 131,
     "link": "https://dothebay.com/events/2026/12/16/pokey-lafarge-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32094607/c37d16d5-80ac-44cf-b671-1a5326dff697.png",
     "match": null
@@ -10302,23 +9825,21 @@
     "match": null
    },
    {
-    "id": "dtb:17299000",
+    "id": "dtb:17906706",
     "source": "DoTheBay",
-    "title": "Mr. Ato Walker",
-    "lineup": [
-     "Mr. Ato Walker"
-    ],
-    "start": "2026-12-16T20:00",
-    "ongoing": false,
-    "venue": "San Jose Improv",
-    "category": "Comedy",
-    "price": "$31.14 - $101.65, 21+",
-    "price_min": 31.14,
+    "title": "After Dark Thursday Nights",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Exploratorium",
+    "category": "Arts & Family",
+    "price": "18+",
+    "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 4,
-    "link": "https://dothebay.com/events/2026/12/16/mr-ato-walker-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/31845608/1d3756eb-57a3-466f-b80f-f12e73640928.jpg",
+    "popularity": 594,
+    "link": "https://dothebay.com/events/weekly/thu/after-dark-thursday-nights-the-exploratorium-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34727372/ee46e85c-6724-451c-ba1d-c0edb5a45c20.jpg",
     "match": null
    },
    {
@@ -10334,7 +9855,7 @@
     "price_min": null,
     "free": true,
     "sold_out": false,
-    "popularity": 219,
+    "popularity": 220,
     "link": "https://dothebay.com/events/2026/12/17/jolly-jack-london-holiday-bar-crawl-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35412692/ed77954c-bb0c-4234-b770-417b67396c03.jpg",
     "match": null
@@ -10354,7 +9875,7 @@
     "price_min": 44.83,
     "free": false,
     "sold_out": false,
-    "popularity": 168,
+    "popularity": 169,
     "link": "https://dothebay.com/events/2026/12/17/the-polish-ambassador-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34878419/01197745-57ba-4d92-84a8-e7c37084db0e.jpg",
     "match": null
@@ -10376,7 +9897,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 148,
+    "popularity": 151,
     "link": "https://dothebay.com/events/2026/12/17/ben-harper-and-the-innocent-criminals-a-benefit-for-the-plastics-solutions-fund-and-planet-reimagined-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35334225/815995fa-3917-4409-8cb5-8c9a54a4c43b.jpg",
     "match": null
@@ -10424,6 +9945,24 @@
     "match": null
    },
    {
+    "id": "dtb:17034372",
+    "source": "DoTheBay",
+    "title": "Secret Comedy Show",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Mr. Mahjong's",
+    "category": "Comedy",
+    "price": "$15, 21+",
+    "price_min": 15.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 95,
+    "link": "https://dothebay.com/events/weekly/thu/secret-comedy-show-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30595692/7b127781-235b-418b-8b3e-1d818446ec37.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:18106668",
     "source": "DoTheBay",
     "title": "Tech at Nite: Snowed In!",
@@ -10436,7 +9975,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 90,
+    "popularity": 93,
     "link": "https://dothebay.com/events/2026/12/17/tech-at-nite-snowed-in-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607878/c081103e-ae6d-45ca-9848-27da9bcbab39.jpg",
     "match": null
@@ -10535,6 +10074,24 @@
     "popularity": 55,
     "link": "https://dothebay.com/events/2026/12/17/for-the-love-of-dolly-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34766102/344c30ba-3013-42e3-8eb6-a7be8442696e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:10986676",
+    "source": "DoTheBay",
+    "title": "Coit Comedy",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Columbus Cafe",
+    "category": "Comedy",
+    "price": "$12 online - $15 at the door, 21+",
+    "price_min": 12.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 54,
+    "link": "https://dothebay.com/events/weekly/thu/coit-comedy",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/9504872/cd01df2d-a29e-462f-ab3b-0ac69ceea3c7.jpg",
     "match": null
    },
    {
@@ -10656,6 +10213,24 @@
     "match": null
    },
    {
+    "id": "dtb:16225883",
+    "source": "DoTheBay",
+    "title": "Ferry Building & Ferry Plaza Market Food Tour",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Ferry Building",
+    "category": "Food & Drink",
+    "price": "$95",
+    "price_min": 95.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 24,
+    "link": "https://dothebay.com/events/weekly/thu/ferry-building-ferry-plaza-market-food-tour-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26613264/c15f9594-4763-4a32-9dc8-9c1247d4b979.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:17892863",
     "source": "DoTheBay",
     "title": "T-Slur Thursday",
@@ -10676,6 +10251,24 @@
     "match": null
    },
    {
+    "id": "dtb:4650696",
+    "source": "DoTheBay",
+    "title": "Cheaper Than Therapy: Stand-Up Comedy",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Shelton Theater",
+    "category": "Comedy",
+    "price": "$25, 18+",
+    "price_min": 25.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 20,
+    "link": "https://dothebay.com/events/weekly/thu/stand-up-comedy-cheaper-than-therapy",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801214/c729086d-8606-4a1e-b358-a927271feacd.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:17934613",
     "source": "DoTheBay",
     "title": "82 Major",
@@ -10693,6 +10286,24 @@
     "popularity": 18,
     "link": "https://dothebay.com/events/2026/12/17/82-major-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34873523/b1072b55-9b03-4230-86dd-131908f87483.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:16226863",
+    "source": "DoTheBay",
+    "title": "Ferry Building Tasting Tour + Alcatraz Excursion",
+    "lineup": [],
+    "start": "2026-12-17",
+    "ongoing": true,
+    "venue": "Ferry Building",
+    "category": "Food & Drink",
+    "price": "$181",
+    "price_min": 181.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 17,
+    "link": "https://dothebay.com/events/weekly/thu/ferry-building-tasting-tour-alcatraz-excursion-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26618054/c1fc968e-fe20-4cef-91d5-365f228bb668.jpg",
     "match": null
    },
    {
@@ -10788,295 +10399,536 @@
     "match": null
    },
    {
-    "id": "dtb:18090677",
+    "id": "dtb:17568478",
     "source": "DoTheBay",
-    "title": "Deck the Halls: Crafternoon Club @ Madrone",
+    "title": "Elf in Concert",
     "lineup": [],
-    "start": "2026-12-17T18:00",
+    "start": "2026-12-18T19:30",
     "ongoing": false,
-    "venue": "Madrone Art Bar",
-    "category": "Holiday Event",
-    "price": "$20",
+    "venue": "Davies Symphony Hall",
+    "category": "Film",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 1216,
+    "link": "https://dothebay.com/events/2026/12/18/elf-in-concert-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33128608/f8c9a141-c58e-4a99-8089-c5767375af22.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17714156",
+    "source": "DoTheBay",
+    "title": "Venna",
+    "lineup": [],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "The Castro",
+    "category": "Music",
+    "price": "all ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 125,
+    "link": "https://dothebay.com/events/2026/12/18/venna-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33811455/47b838e7-8c7d-4fe1-a7f4-c4ce5ad5d770.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17845362",
+    "source": "DoTheBay",
+    "title": "A John Prine Christmas with Jenner Fox Band",
+    "lineup": [
+     "Jenner Fox Band"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "The Freight",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": true,
+    "popularity": 125,
+    "link": "https://dothebay.com/events/2026/12/18/a-john-prine-christmas-with-jenner-fox-band-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35934242/e96e6e2d-edcf-4fdd-a959-de5b0e845e5e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17796488",
+    "source": "DoTheBay",
+    "title": "Death Angel",
+    "lineup": [
+     "DEATH ANGEL"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "The Fillmore",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 91,
+    "link": "https://dothebay.com/events/2026/12/18/death-angel-another-11th-annual-death-angel-xmas-show-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34206205/91395b61-5afc-4153-868f-8c21e66b3f5d.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17006307",
+    "source": "DoTheBay",
+    "title": "Ali Wong Live",
+    "lineup": [
+     "Ali Wong"
+    ],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "The Masonic",
+    "category": "Comedy",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": true,
+    "popularity": 85,
+    "link": "https://dothebay.com/events/2026/12/18/ali-wong-live-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30458964/a9f1293c-b8f8-4a40-9563-db9571567907.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17883671",
+    "source": "DoTheBay",
+    "title": "Robert Glasper",
+    "lineup": [
+     "Robert Glasper"
+    ],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "Yoshi's Oakland",
+    "category": "Music",
+    "price": "$74 - $119",
+    "price_min": 74.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 77,
+    "link": "https://dothebay.com/events/2026/12/18/robert-glasper-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34618652/1347eacf-9e11-4121-8568-0dbe829a601f.jpg",
+    "match": "playlist"
+   },
+   {
+    "id": "dtb:17883672",
+    "source": "DoTheBay",
+    "title": "Robert Glasper",
+    "lineup": [
+     "Robert Glasper"
+    ],
+    "start": "2026-12-18T21:15",
+    "ongoing": false,
+    "venue": "Yoshi's Oakland",
+    "category": "Music",
+    "price": "$74",
+    "price_min": 74.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 77,
+    "link": "https://dothebay.com/events/2026/12/18/robert-glasper-tickets-kel5me3",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34618659/950773d4-4fc1-42e7-b5e8-47e498c017af.jpg",
+    "match": "playlist"
+   },
+   {
+    "id": "dtb:17865941",
+    "source": "DoTheBay",
+    "title": "Petey Usa",
+    "lineup": [
+     "Petey USA"
+    ],
+    "start": "2026-12-18T21:00",
+    "ongoing": false,
+    "venue": "The Independent",
+    "category": "Music",
+    "price": "$42.77, 21+",
+    "price_min": 42.77,
+    "free": false,
+    "sold_out": false,
+    "popularity": 71,
+    "link": "https://dothebay.com/events/2026/12/18/petey-usa-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34536322/363e597c-4231-4357-ad14-a43fb5a4b67a.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18181402",
+    "source": "DoTheBay",
+    "title": "GENESI",
+    "lineup": [
+     "Genesi"
+    ],
+    "start": "2026-12-18T22:00",
+    "ongoing": false,
+    "venue": "1015 Folsom",
+    "category": "Music",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 68,
+    "link": "https://dothebay.com/events/2026/12/18/genesi-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35935206/22321156-0217-46fd-8f23-95db48568628.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17778488",
+    "source": "DoTheBay",
+    "title": "Rachel Feinstein",
+    "lineup": [
+     "Rachel Feinstein"
+    ],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "Cobb's Comedy Club",
+    "category": "Comedy",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 62,
+    "link": "https://dothebay.com/events/2026/12/18/rachel-feinstein-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34120858/a0af553b-7e66-40df-843a-0440f621c4d6.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18124692",
+    "source": "DoTheBay",
+    "title": "Roast Battle Bay Area",
+    "lineup": [],
+    "start": "2026-12-18T21:30",
+    "ongoing": false,
+    "venue": "Cobb's Comedy Club",
+    "category": "Comedy",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 60,
+    "link": "https://dothebay.com/events/2026/12/18/roast-battle-bay-area-1795627887",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35685117/5ff466ff-4691-4363-ab38-5a103f44366b.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17581252",
+    "source": "DoTheBay",
+    "title": "Emily Catalano",
+    "lineup": [
+     "Emily Catalano"
+    ],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "Punch Line San Francisco",
+    "category": "Comedy",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 52,
+    "link": "https://dothebay.com/events/2026/12/18/emily-catalano-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33196140/581c8200-2d9c-4ca4-9aca-a9dbf78f9b19.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17581253",
+    "source": "DoTheBay",
+    "title": "Emily Catalano",
+    "lineup": [
+     "Emily Catalano"
+    ],
+    "start": "2026-12-18T21:15",
+    "ongoing": false,
+    "venue": "Punch Line San Francisco",
+    "category": "Comedy",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 52,
+    "link": "https://dothebay.com/events/2026/12/18/emily-catalano-tickets-vmozjp1",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33196154/ca5cec78-b7c3-4089-ad2f-055894e05ac6.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18071930",
+    "source": "DoTheBay",
+    "title": "SABO x 20 Yrs of Sol Selectas",
+    "lineup": [
+     "SABO x 20 Yrs of Sol Selectas"
+    ],
+    "start": "2026-12-18T21:00",
+    "ongoing": false,
+    "venue": "Public Works",
+    "category": "Music",
+    "price": "$30-$50, 21+",
+    "price_min": 30.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 51,
+    "link": "https://dothebay.com/events/2026/12/18/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35455993/26a303bb-5e25-413f-9b76-068400bfc69f.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18071931",
+    "source": "DoTheBay",
+    "title": "CASA TULUM - A Tulum Inspired House Music Party",
+    "lineup": [
+     "CASA TULUM"
+    ],
+    "start": "2026-12-18T21:30",
+    "ongoing": false,
+    "venue": "Public Works",
+    "category": "Music",
+    "price": "$15-$30, 21+",
+    "price_min": 15.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 51,
+    "link": "https://dothebay.com/events/2026/12/18/casa-tulum-a-tulum-inspired-house-music-party-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35456000/65c5aa81-af75-403d-9028-e27b27f3ca72.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18146970",
+    "source": "DoTheBay",
+    "title": "Second Skin",
+    "lineup": [
+     "Second Skin"
+    ],
+    "start": "2026-12-18T21:00",
+    "ongoing": false,
+    "venue": "Monarch",
+    "category": "Music",
+    "price": "$6.20-$11.28",
+    "price_min": 6.2,
+    "free": false,
+    "sold_out": false,
+    "popularity": 43,
+    "link": "https://dothebay.com/events/2026/12/18/second-skin-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35779437/4f278c1f-01fb-4b7d-a503-77ffefb185bf.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17966169",
+    "source": "DoTheBay",
+    "title": "Two Gallants",
+    "lineup": [
+     "Two Gallants"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "Bottom Of The Hill",
+    "category": "Music",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": true,
+    "popularity": 41,
+    "link": "https://dothebay.com/events/2026/12/18/two-gallants-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35006893/c34717d9-7b26-4831-83f4-b45b17819448.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18101978",
+    "source": "DoTheBay",
+    "title": "45th Annual Encuentro Del Canto Popular ft. Mireya Ramos",
+    "lineup": [
+     "MIREYA RAMOS",
+     "Gina Madrid",
+     "Audiopharmacy",
+     "La Misa Negra",
+     "DJ La Femme Papi"
+    ],
+    "start": "2026-12-18T19:00",
+    "ongoing": false,
+    "venue": "The Chapel",
+    "category": "Music",
+    "price": "$40-$45, All Ages",
+    "price_min": 40.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 38,
+    "link": "https://dothebay.com/events/2026/12/18/45th-annual-encuentro-del-canto-popular-ft-mireya-ramos-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35586920/0f3c5994-be95-4858-966f-2cb4fc70608f.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17859305",
+    "source": "DoTheBay",
+    "title": "Elvin Bishop",
+    "lineup": [
+     "Elvin Bishop"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "Uptown Theatre - Napa",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 30,
+    "link": "https://dothebay.com/events/2026/12/18/elvin-bishop-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34502387/e2d0a5fb-9194-4896-9fc2-e0e155148bbd.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18008619",
+    "source": "DoTheBay",
+    "title": "Starcrawler",
+    "lineup": [
+     "Starcrawler"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "The Catalyst",
+    "category": "Music",
+    "price": "16+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 28,
+    "link": "https://dothebay.com/events/2026/12/18/starcrawler-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35192195/ad15a8bb-0bb7-4e2e-963f-740df98b9ed1.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18042285",
+    "source": "DoTheBay",
+    "title": "Starcrawler with Sluttony",
+    "lineup": [
+     "Starcrawler",
+     "Sluttony"
+    ],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "The Catalyst",
+    "category": "Music",
+    "price": "$28.72, 16+",
+    "price_min": 28.72,
+    "free": false,
+    "sold_out": false,
+    "popularity": 28,
+    "link": "https://dothebay.com/events/2026/12/18/starcrawler-with-sluttony-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35330036/de583959-febc-429c-af53-e09faf532455.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18103684",
+    "source": "DoTheBay",
+    "title": "Sofar Sounds - Sunnyvale",
+    "lineup": [],
+    "start": "2026-12-18T18:30",
+    "ongoing": false,
+    "venue": "Sofar Sounds - Secret Location",
+    "category": "Music",
+    "price": "$36",
+    "price_min": 36.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 27,
+    "link": "https://dothebay.com/events/2026/12/18/sofar-sounds-sunnyvale-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35595154/c82da2e9-acaf-46c5-92c0-944b6fd4d4a8.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:3588448",
+    "source": "DoTheBay",
+    "title": "Cheaper Than Therapy: Stand-Up Comedy",
+    "lineup": [],
+    "start": "2026-12-18",
+    "ongoing": true,
+    "venue": "Shelton Theater",
+    "category": "Comedy",
+    "price": "$25, 18+",
+    "price_min": 25.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 26,
+    "link": "https://dothebay.com/events/weekly/fri/stand-up-comedy-cheaper-than-therapy",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801145/7024d565-86a2-4b45-aa4d-ea4a49bf9a4c.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18055834",
+    "source": "DoTheBay",
+    "title": "Sofar Sounds",
+    "lineup": [],
+    "start": "2026-12-18T19:30",
+    "ongoing": false,
+    "venue": "Sofar Sounds - Secret Location",
+    "category": "Music",
+    "price": "$27",
+    "price_min": 27.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 26,
+    "link": "https://dothebay.com/events/2026/12/18/sofar-sounds-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35385661/c469c0ec-d72a-4fc1-9bf6-cb17ad7336bf.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18002467",
+    "source": "DoTheBay",
+    "title": "Emo Nite",
+    "lineup": [],
+    "start": "2026-12-18T20:00",
+    "ongoing": false,
+    "venue": "Ace of Spades",
+    "category": "Music",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 26,
+    "link": "https://dothebay.com/events/2026/12/18/emo-nite-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35165588/51a09eb9-c915-4924-a581-e720bc181068.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18125248",
+    "source": "DoTheBay",
+    "title": "Winter Holiday Rooftop Faire",
+    "lineup": [],
+    "start": "2026-12-18T12:00",
+    "ongoing": false,
+    "venue": "The Fairmont San Francisco",
+    "category": "Variety",
+    "price": "Free, All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 24,
+    "link": "https://dothebay.com/events/2026/12/18/winter-holiday-rooftop-faire",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35688417/b9e53a81-7b97-4058-9939-b0565c7c9e44.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17798067",
+    "source": "DoTheBay",
+    "title": "Milk & Bone",
+    "lineup": [
+     "Milk & Bone"
+    ],
+    "start": "2026-12-18T21:00",
+    "ongoing": false,
+    "venue": "Rickshaw Stop",
+    "category": "Music",
+    "price": "$20, All Ages",
     "price_min": 20.0,
     "free": false,
     "sold_out": false,
-    "popularity": 8,
-    "link": "https://dothebay.com/events/2026/12/17/deck-the-halls-crafternoon-club-madrone-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35535505/470561c0-1e7d-4fa9-b685-30794430f709.jpg",
+    "popularity": 23,
+    "link": "https://dothebay.com/events/2026/12/18/milk-bone-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34213305/78dd61c4-b40e-4c65-bc59-3a42d4e3d8f3.png",
     "match": null
    }
   ],
   "city": [
-   {
-    "id": "fc:https://sf.funcheap.com/cole-valley-nights-holiday-nights-street-fair/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Cole Valley Nights: Holiday Nights Street Fair",
-    "start": "2026-12-10T16:00",
-    "venue": "Cole & Parnassus",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 1,
-    "top_pick": true,
-    "tags": [
-     "community",
-     "holiday shopping",
-     "live music event",
-     "shopping fashion"
-    ],
-    "link": "https://sf.funcheap.com/cole-valley-nights-holiday-nights-street-fair/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-haight-holiday-block-party-30-local-businesses-2026/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Free Haight Holiday Block Party w/ 30+ Local Businesses (2026)",
-    "start": "2026-12-10T17:00",
-    "venue": "Haight Ashbury",
-    "city": "San Francisco",
-    "price": null,
-    "free": false,
-    "top_rank": 2,
-    "top_pick": true,
-    "tags": [
-     "block party",
-     "eating drinking",
-     "fairs festivals",
-     "holiday shopping"
-    ],
-    "link": "https://sf.funcheap.com/free-haight-holiday-block-party-30-local-businesses-2026/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/sf-champagne-cabaret-holiday-party-a-wild-naughty-circus-christmas-show-sf/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Champagne Cabaret Holiday Party: A Wild, Naughty Circus Christmas Show (SF)",
-    "start": "2026-12-10T20:00",
-    "venue": "Great Star Theater",
-    "city": null,
-    "price": "$20*",
-    "free": false,
-    "top_rank": 3,
-    "top_pick": true,
-    "tags": [
-     "theater performance"
-    ],
-    "link": "https://sf.funcheap.com/sf-champagne-cabaret-holiday-party-a-wild-naughty-circus-christmas-show-sf/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/union-squares-2026-chanukah-festival-25-foot-tall-menorah-7th-night/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Union Square’s 2026 Chanukah Festival: 25-Foot-Tall Menorah (7th Night)",
-    "start": "2026-12-10T16:30",
-    "venue": "Union Square Park",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": 4,
-    "top_pick": true,
-    "tags": [
-     "fairs festivals",
-     "hanukkah",
-     "san francisco",
-     "tree lightings and holiday festivities"
-    ],
-    "link": "https://sf.funcheap.com/union-squares-2026-chanukah-festival-25-foot-tall-menorah-7th-night/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-montclair-village-holiday-stroll-caroling-crafts-40-local-shops-oakland/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Free Montclair Village Holiday Stroll w/ Caroling Crafts + 40+ Local Shops (Oakland)",
-    "start": "2026-12-10T16:30",
-    "venue": "Montclair Village",
-    "city": "East Bay",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "fairs festivals",
-     "holiday shopping",
-     "kids families"
-    ],
-    "link": "https://sf.funcheap.com/free-montclair-village-holiday-stroll-caroling-crafts-40-local-shops-oakland/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-11/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Let’s Glow SF 2026: SF’s Huge Holiday Projection Arts Festival (Dec. 4-13)",
-    "start": "2026-12-10T17:30",
-    "venue": "Downtown San Francisco",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "fairs festivals",
-     "holiday festivities",
-     "kids families"
-    ],
-    "link": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-11/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-6/:2026-12-10",
-    "source": "Funcheap",
-    "title": "“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Festival (Dec. 4-13)",
-    "start": "2026-12-10T17:30",
-    "venue": "San Francisco's Financial District",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "downtown san francisco",
-     "fairs festivals",
-     "tree lightings and holiday festivities"
-    ],
-    "link": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-6/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/performance-kim-shucks-poem-celebrates-november-dance-shirt/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Performance: Kim Shuck’s Poem Celebrates November Dance Shirt",
-    "start": "2026-12-10T18:00",
-    "venue": "San Francisco Public Library, Main Library, Latino Room (lower level)",
-    "city": "San Francisco",
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "downtown san francisco",
-     "lectures workshops",
-     "literature",
-     "theater performance"
-    ],
-    "link": "https://sf.funcheap.com/performance-kim-shucks-poem-celebrates-november-dance-shirt/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-68/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Flight Club: Adult Flight Night for Ages 18+ at “House of Air” Trampoline Park (SF)",
-    "start": "2026-12-10T19:00",
-    "venue": "House of Air",
-    "city": null,
-    "price": "$20*",
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "adults only",
-     "eating drinking",
-     "fun games",
-     "rainy day fun"
-    ],
-    "link": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-68/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/oaklands-free-poc-comedy-night-temescal-44/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Oakland’s Free POC Comedy Night (Temescal)",
-    "start": "2026-12-10T19:00",
-    "venue": "Mesa Maguey",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event"
-    ],
-    "link": "https://sf.funcheap.com/oaklands-free-poc-comedy-night-temescal-44/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/sfcm-trombone-quartet-christmas-concert/:2026-12-10",
-    "source": "Funcheap",
-    "title": "SFCM Trombone Quartet Christmas Concert",
-    "start": "2026-12-10T19:00",
-    "venue": "First Baptist Church of San Francisco",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "community"
-    ],
-    "link": "https://sf.funcheap.com/sfcm-trombone-quartet-christmas-concert/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/union-square-silent-disco-on-ice/:2026-12-10",
-    "source": "Funcheap",
-    "title": "“Silent Skate” 2026: Silent Disco on Ice at Union Square Holiday Rink",
-    "start": "2026-12-10T19:00",
-    "venue": "Union Square Park",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "fun games",
-     "kids families",
-     "sports fitness"
-    ],
-    "link": "https://sf.funcheap.com/union-square-silent-disco-on-ice/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-25/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Free HellaFunny Thursday Comedy Night (Downtown SF)",
-    "start": "2026-12-10T19:30",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "downtown san francisco",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-25/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-10/:2026-12-10",
-    "source": "Funcheap",
-    "title": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots (SF)",
-    "start": "2026-12-10T21:00",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "club dj",
-     "downtown san francisco",
-     "eating drinking",
-     "fun games"
-    ],
-    "link": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-10/",
-    "match": null
-   },
    {
     "id": "fc:https://sf.funcheap.com/holidays-on-taraval-sf/:2026-12-11",
     "source": "Funcheap",
@@ -11313,44 +11165,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-91/:2026-12-11",
-    "source": "Funcheap",
-    "title": "“HellaSecret” Speakeasy Comedy Show & Cocktail Night (Oakland)",
-    "start": "2026-12-11T19:00",
-    "venue": "Secret Location (Oakland)",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "eating drinking",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-91/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-36/:2026-12-11",
-    "source": "Funcheap",
-    "title": "“Golden Gate Comedy Night” SF’s Most Intimate Comedy Club",
-    "start": "2026-12-11T19:00",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "downtown san francisco",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-36/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-showcase-7p-9p-85/:2026-12-11",
     "source": "Funcheap",
     "title": "SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Showcase (7p + 9p)",
@@ -11389,21 +11203,41 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-203/:2026-12-11",
+    "id": "fc:https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-91/:2026-12-11",
     "source": "Funcheap",
-    "title": "$5 Off: “The Confessional” SF’s Wild “Sins & Secrets” Improv Comedy Show",
-    "start": "2026-12-11T20:00",
-    "venue": "Endgames Improv Theater & Bar (SF)",
+    "title": "“HellaSecret” Speakeasy Comedy Show & Cocktail Night (Oakland)",
+    "start": "2026-12-11T19:00",
+    "venue": "Secret Location (Oakland)",
     "city": null,
-    "price": "$11.94*",
-    "free": false,
+    "price": "FREE*",
+    "free": true,
     "top_rank": null,
     "top_pick": true,
     "tags": [
      "comedy event types event",
-     "theater performance"
+     "eating drinking",
+     "funcheap presents"
     ],
-    "link": "https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-203/",
+    "link": "https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-91/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-36/:2026-12-11",
+    "source": "Funcheap",
+    "title": "“Golden Gate Comedy Night” SF’s Most Intimate Comedy Club",
+    "start": "2026-12-11T19:00",
+    "venue": "The Function",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-36/",
     "match": null
    },
    {
@@ -11440,6 +11274,24 @@
      "funcheap presents"
     ],
     "link": "https://sf.funcheap.com/the-stoner-comedy-jam-friday-nights-sf-194/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-203/:2026-12-11",
+    "source": "Funcheap",
+    "title": "$5 Off: “The Confessional” SF’s Wild “Sins & Secrets” Improv Comedy Show",
+    "start": "2026-12-11T20:00",
+    "venue": "Endgames Improv Theater & Bar (SF)",
+    "city": null,
+    "price": "$11.94*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "theater performance"
+    ],
+    "link": "https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-203/",
     "match": null
    },
    {
@@ -11531,19 +11383,14 @@
     "id": "fc:https://sf.funcheap.com/sfs-dogpatch-holiday-market-2026-shopping-live-music/:2026-12-12",
     "source": "Funcheap",
     "title": "SF’s Dogpatch Holiday Market 2026: Art, Gifts, Food & Holiday Activities",
-    "start": "2026-12-12T11:00",
-    "venue": "Dogpatch",
+    "start": "2026-12-12",
+    "venue": null,
     "city": null,
     "price": null,
     "free": false,
     "top_rank": 2,
     "top_pick": true,
-    "tags": [
-     "community",
-     "eating drinking",
-     "holiday shopping",
-     "live music event"
-    ],
+    "tags": [],
     "link": "https://sf.funcheap.com/sfs-dogpatch-holiday-market-2026-shopping-live-music/",
     "match": null
    },
@@ -11578,9 +11425,9 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-sunset-dunes/:2026-12-12",
+    "id": "fc:https://sf.funcheap.com/jensen-huang-alike-contest-sf/:2026-12-12",
     "source": "Funcheap",
-    "title": "SF’s “Jingle On the Way” 2026: Caroling & Free Train Rides at Sunset Dunes",
+    "title": "Jensen Huang Look Alike Contest (SF)",
     "start": "2026-12-12",
     "venue": null,
     "city": null,
@@ -11589,7 +11436,7 @@
     "top_rank": 5,
     "top_pick": true,
     "tags": [],
-    "link": "https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-sunset-dunes/",
+    "link": "https://sf.funcheap.com/jensen-huang-alike-contest-sf/",
     "match": null
    },
    {
@@ -11631,24 +11478,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-residents-every-saturday-346/:2026-12-12",
-    "source": "Funcheap",
-    "title": "Free “Legion of Honor” Museum Day for Bay Area Residents (Every Saturday)",
-    "start": "2026-12-12T09:30",
-    "venue": "Legion of Honor",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "free museum day art museums event types event"
-    ],
-    "link": "https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-residents-every-saturday-346/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-residents-every-saturday-348/:2026-12-12",
     "source": "Funcheap",
     "title": "Free de Young Museum Day for Bay Area Residents (Every Saturday)",
@@ -11664,6 +11493,24 @@
      "free museum day art museums event types event"
     ],
     "link": "https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-residents-every-saturday-348/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-residents-every-saturday-346/:2026-12-12",
+    "source": "Funcheap",
+    "title": "Free “Legion of Honor” Museum Day for Bay Area Residents (Every Saturday)",
+    "start": "2026-12-12T09:30",
+    "venue": "Legion of Honor",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "free museum day art museums event types event"
+    ],
+    "link": "https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-residents-every-saturday-346/",
     "match": null
    },
    {
@@ -11687,23 +11534,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/japanese-vintage-holiday-mini-popup-market-sf/:2026-12-12",
+    "id": "fc:https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-7/:2026-12-12",
     "source": "Funcheap",
-    "title": "Japanese Vintage Holiday Mini Pop-up Market (SF)",
+    "title": "SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)",
     "start": "2026-12-12T10:00",
-    "venue": "San Francisco Japantown",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
+    "venue": "Cow Palace",
+    "city": null,
+    "price": "$35*",
+    "free": false,
     "top_rank": null,
     "top_pick": true,
     "tags": [
      "christmas",
-     "community",
-     "holiday shopping",
+     "holiday festivities",
+     "holidays",
      "kids families"
     ],
-    "link": "https://sf.funcheap.com/japanese-vintage-holiday-mini-popup-market-sf/",
+    "link": "https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-7/",
     "match": null
    },
    {
@@ -11727,23 +11574,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-7/:2026-12-12",
+    "id": "fc:https://sf.funcheap.com/japanese-vintage-holiday-mini-popup-market-sf/:2026-12-12",
     "source": "Funcheap",
-    "title": "SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)",
+    "title": "Japanese Vintage Holiday Mini Pop-up Market (SF)",
     "start": "2026-12-12T10:00",
-    "venue": "Cow Palace",
-    "city": null,
-    "price": "$35*",
-    "free": false,
+    "venue": "San Francisco Japantown",
+    "city": "San Francisco",
+    "price": "FREE*",
+    "free": true,
     "top_rank": null,
     "top_pick": true,
     "tags": [
      "christmas",
-     "holiday festivities",
-     "holidays",
+     "community",
+     "holiday shopping",
      "kids families"
     ],
-    "link": "https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-7/",
+    "link": "https://sf.funcheap.com/japanese-vintage-holiday-mini-popup-market-sf/",
     "match": null
    },
    {
@@ -11787,6 +11634,24 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/laurel-burch-studios-holiday-sale-in-oakland-dec-12-13/:2026-12-12",
+    "source": "Funcheap",
+    "title": "Laurel Burch Studios Holiday Sale in Oakland (Dec. 12-13)",
+    "start": "2026-12-12T11:00",
+    "venue": "Laurel Burch Studios (Oakland)",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "holiday shopping",
+     "shopping fashion"
+    ],
+    "link": "https://sf.funcheap.com/laurel-burch-studios-holiday-sale-in-oakland-dec-12-13/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/patchwork-show-makers-market-community-festival-jack-london-square/:2026-12-12",
     "source": "Funcheap",
     "title": "Patchwork Show Makers Market & Community Festival (Jack London Square)",
@@ -11804,44 +11669,6 @@
      "kids families"
     ],
     "link": "https://sf.funcheap.com/patchwork-show-makers-market-community-festival-jack-london-square/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-dec-56-1213-2/:2026-12-12",
-    "source": "Funcheap",
-    "title": "Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)",
-    "start": "2026-12-12T11:00",
-    "venue": "All Over East Bay",
-    "city": "East Bay",
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "community",
-     "holiday shopping",
-     "other"
-    ],
-    "link": "https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-dec-56-1213-2/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/district-3-chinatown-family-summit/:2026-12-12",
-    "source": "Funcheap",
-    "title": "District 3 Chinatown Family Summit",
-    "start": "2026-12-12T11:00",
-    "venue": "Betty Ann Ong Recreation Center",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "community",
-     "kids families"
-    ],
-    "link": "https://sf.funcheap.com/district-3-chinatown-family-summit/",
     "match": null
    },
    {
@@ -11865,12 +11692,12 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-mission-craft-holiday-market-30-local-artists-sf/:2026-12-12",
+    "id": "fc:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-sunset-dunes/:2026-12-12",
     "source": "Funcheap",
-    "title": "Free Mission Craft Holiday Market w/ 30+ Local Artists (SF)",
+    "title": "SF’s “Jingle On the Way” 2026: Caroling & Free Train Rides at Sunset Dunes",
     "start": "2026-12-12T11:00",
-    "venue": "Ground Floor San Francisco",
-    "city": "San Francisco",
+    "venue": "Sunset Dunes and Judah",
+    "city": null,
     "price": "FREE*",
     "free": true,
     "top_rank": null,
@@ -11878,10 +11705,50 @@
     "tags": [
      "christmas",
      "community",
-     "downtown san francisco",
-     "fairs festivals"
+     "fun games",
+     "holiday festivities"
     ],
-    "link": "https://sf.funcheap.com/free-mission-craft-holiday-market-30-local-artists-sf/",
+    "link": "https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-sunset-dunes/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-dec-56-1213-2/:2026-12-12",
+    "source": "Funcheap",
+    "title": "Free 2026 East Bay Open Studios: 200+ Artists (Dec 5-6 + 12-13)",
+    "start": "2026-12-12T11:00",
+    "venue": "All Over East Bay",
+    "city": "East Bay",
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "community",
+     "holiday shopping",
+     "other"
+    ],
+    "link": "https://sf.funcheap.com/free-2026-east-bay-open-studios-200-artists-dec-56-1213-2/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/sfs-santacon-style-pub-crawl-mission/:2026-12-12",
+    "source": "Funcheap",
+    "title": "SF’s SantaCon-Style 2026 Pub Crawl: 10-Hours, 14 Bars (The Mission)",
+    "start": "2026-12-12T12:00",
+    "venue": "Soundtrack",
+    "city": null,
+    "price": "$17.85*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "downtown san francisco",
+     "eating drinking",
+     "holiday festivities"
+    ],
+    "link": "https://sf.funcheap.com/sfs-santacon-style-pub-crawl-mission/",
     "match": null
    },
    {
@@ -11905,26 +11772,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-2026-holiday-artist-fair-original-art-gifts-sf/:2026-12-12",
-    "source": "Funcheap",
-    "title": "Free 2026 Holiday Artist Fair: Original Art + Gifts (SF)",
-    "start": "2026-12-12T12:00",
-    "venue": "Root Division",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "club dj",
-     "fairs festivals",
-     "holiday shopping"
-    ],
-    "link": "https://sf.funcheap.com/free-2026-holiday-artist-fair-original-art-gifts-sf/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/2026-free-laurel-santa-stroll-carolers-crafts-oakland/:2026-12-12",
     "source": "Funcheap",
     "title": "2026 Free Laurel Santa Stroll w/ Carolers + Crafts (Oakland)",
@@ -11945,6 +11792,26 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/free-2026-holiday-artist-fair-original-art-gifts-sf/:2026-12-12",
+    "source": "Funcheap",
+    "title": "Free 2026 Holiday Artist Fair: Original Art + Gifts (SF)",
+    "start": "2026-12-12T12:00",
+    "venue": "Root Division",
+    "city": "San Francisco",
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "club dj",
+     "fairs festivals",
+     "holiday shopping"
+    ],
+    "link": "https://sf.funcheap.com/free-2026-holiday-artist-fair-original-art-gifts-sf/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2026-dec-11-12/:2026-12-12",
     "source": "Funcheap",
     "title": "SF Neo-Futurists: Best of The Infinite Wrench 2026 (Dec. 11-12)",
@@ -11959,25 +11826,6 @@
      "theater performance"
     ],
     "link": "https://sf.funcheap.com/sf-neo-futurists-best-of-the-infinite-wrench-2026-dec-11-12/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-73/:2026-12-12",
-    "source": "Funcheap",
-    "title": "“Golden Gate Comedy Night” SF’s Most Intimate Comedy Club",
-    "start": "2026-12-12T19:00",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "downtown san francisco",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-73/",
     "match": null
    },
    {
@@ -12020,6 +11868,25 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-73/:2026-12-12",
+    "source": "Funcheap",
+    "title": "“Golden Gate Comedy Night” SF’s Most Intimate Comedy Club",
+    "start": "2026-12-12T19:00",
+    "venue": "The Function",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-73/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-204/:2026-12-12",
     "source": "Funcheap",
     "title": "$5 Off: “The Confessional” SF’s Wild “Sins & Secrets” Improv Comedy Show",
@@ -12057,24 +11924,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-203/:2026-12-12",
-    "source": "Funcheap",
-    "title": "$5 Off: “Your Fucked Up Relationship” Live in SF (Every Friday & Saturday)",
-    "start": "2026-12-12T21:00",
-    "venue": "Endgames Improv Theater & Bar (SF)",
-    "city": null,
-    "price": "$16.37*",
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "theater performance"
-    ],
-    "link": "https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-203/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-97/:2026-12-12",
     "source": "Funcheap",
     "title": "Free Tix: HellaSecret “Desi Comedy Night” Live in SF (7p + 9p)",
@@ -12090,6 +11939,24 @@
      "downtown san francisco"
     ],
     "link": "https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-97/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-203/:2026-12-12",
+    "source": "Funcheap",
+    "title": "$5 Off: “Your Fucked Up Relationship” Live in SF (Every Friday & Saturday)",
+    "start": "2026-12-12T21:00",
+    "venue": "Endgames Improv Theater & Bar (SF)",
+    "city": null,
+    "price": "$16.37*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "theater performance"
+    ],
+    "link": "https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-203/",
     "match": null
    },
    {
@@ -12153,26 +12020,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-final-night/:2026-12-13",
-    "source": "Funcheap",
-    "title": "“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Festival (Final Night)",
-    "start": "2026-12-13T17:30",
-    "venue": "San Francisco's Financial District",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": 4,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "downtown san francisco",
-     "fairs festivals",
-     "tree lightings and holiday festivities"
-    ],
-    "link": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-final-night/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/oakland-coffee-market/:2026-12-13",
     "source": "Funcheap",
     "title": "Oakland Coffee Market w/ Coffee & Gifts from World-Class Brands (2026)",
@@ -12181,13 +12028,33 @@
     "city": "East Bay",
     "price": "$8.64*",
     "free": false,
-    "top_rank": 5,
+    "top_rank": 4,
     "top_pick": true,
     "tags": [
      "community",
      "holiday shopping"
     ],
     "link": "https://sf.funcheap.com/oakland-coffee-market/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-final-night/:2026-12-13",
+    "source": "Funcheap",
+    "title": "“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Festival (Final Night)",
+    "start": "2026-12-13T17:30",
+    "venue": "San Francisco's Financial District",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": 5,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "downtown san francisco",
+     "fairs festivals",
+     "tree lightings and holiday festivities"
+    ],
+    "link": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-final-night/",
     "match": null
    },
    {
@@ -12477,24 +12344,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/oaklands-free-town-biz-comedy-night-w-hellafunny-mon-tue-97/:2026-12-14",
-    "source": "Funcheap",
-    "title": "Oakland’s Free “Town Biz” Comedy Night w/ HellaFunny (Mon + Tue)",
-    "start": "2026-12-14T19:00",
-    "venue": "Mesa Maguey",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/oaklands-free-town-biz-comedy-night-w-hellafunny-mon-tue-97/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-463/:2026-12-14",
     "source": "Funcheap",
     "title": "Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)",
@@ -12503,7 +12352,7 @@
     "city": null,
     "price": "FREE*",
     "free": true,
-    "top_rank": null,
+    "top_rank": 5,
     "top_pick": true,
     "tags": [
      "art museums",
@@ -12533,6 +12382,24 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/oaklands-free-town-biz-comedy-night-w-hellafunny-mon-tue-97/:2026-12-14",
+    "source": "Funcheap",
+    "title": "Oakland’s Free “Town Biz” Comedy Night w/ HellaFunny (Mon + Tue)",
+    "start": "2026-12-14T19:00",
+    "venue": "Mesa Maguey",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/oaklands-free-town-biz-comedy-night-w-hellafunny-mon-tue-97/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/35-for-locally-run-independent-internet-service-sf-bay-area-4/:2026-12-15",
     "source": "Funcheap",
     "title": "$35 for Locally-Run Independent Internet Service (SF + Bay Area)",
@@ -12552,24 +12419,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/oaklands-mezcal-mole-comedy-night-mondays-tuesdays-94/:2026-12-15",
-    "source": "Funcheap",
-    "title": "Oakland’s “Mezcal & Mole” Comedy Night (Mondays & Tuesdays)",
-    "start": "2026-12-15T19:00",
-    "venue": "Mesa Maguey",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 2,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/oaklands-mezcal-mole-comedy-night-mondays-tuesdays-94/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/6-drive-in-movie-night-in-concord-san-jose-218/:2026-12-15",
     "source": "Funcheap",
     "title": "$6 Drive-In Movie Night in Concord & San Jose",
@@ -12578,12 +12427,30 @@
     "city": null,
     "price": "$6*",
     "free": false,
-    "top_rank": 3,
+    "top_rank": 2,
     "top_pick": true,
     "tags": [
      "movies"
     ],
     "link": "https://sf.funcheap.com/6-drive-in-movie-night-in-concord-san-jose-218/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/oaklands-mezcal-mole-comedy-night-mondays-tuesdays-94/:2026-12-15",
+    "source": "Funcheap",
+    "title": "Oakland’s “Mezcal & Mole” Comedy Night (Mondays & Tuesdays)",
+    "start": "2026-12-15T19:00",
+    "venue": "Mesa Maguey",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": 3,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/oaklands-mezcal-mole-comedy-night-mondays-tuesdays-94/",
     "match": null
    },
    {
@@ -12778,23 +12645,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-ha-ha-holiday-allstars/:2026-12-17",
-    "source": "Funcheap",
-    "title": "Secret Guest List: Cobb’s Free Comedy Nights (Ha Ha Holiday Allstars)",
-    "start": "2026-12-17T19:30",
-    "venue": "Cobb's Comedy Club",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event"
-    ],
-    "link": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-ha-ha-holiday-allstars/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/jolly-jack-london-holiday-bar-crawl-oakland/:2026-12-17",
     "source": "Funcheap",
     "title": "Jolly Jack London Holiday Bar Crawl (Oakland)",
@@ -12871,6 +12721,23 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-ha-ha-holiday-allstars/:2026-12-17",
+    "source": "Funcheap",
+    "title": "Secret Guest List: Cobb’s Free Comedy Nights (Ha Ha Holiday Allstars)",
+    "start": "2026-12-17T19:30",
+    "venue": "Cobb's Comedy Club",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event"
+    ],
+    "link": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-ha-ha-holiday-allstars/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-11/:2026-12-17",
     "source": "Funcheap",
     "title": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots (SF)",
@@ -12931,40 +12798,42 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-204/:2026-12-18",
+    "id": "fc:https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/:2026-12-18",
     "source": "Funcheap",
-    "title": "$5 Off: “Your Fucked Up Relationship” Live in SF (Every Friday & Saturday)",
-    "start": "2026-12-18T21:00",
-    "venue": "Endgames Improv Theater & Bar (SF)",
+    "title": "“Elf” Live in Concert with SF Symphony (Dec. 18-20)",
+    "start": "2026-12-18T19:30",
+    "venue": "Davies Symphony Hall",
     "city": null,
-    "price": "$16.37*",
+    "price": "$49.5*",
     "free": false,
     "top_rank": 4,
     "top_pick": true,
     "tags": [
-     "comedy event types event",
-     "theater performance"
+     "christmas",
+     "kids families",
+     "live music event"
     ],
-    "link": "https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-204/",
+    "link": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/",
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-92/:2026-12-18",
+    "id": "fc:https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/:2026-12-18",
     "source": "Funcheap",
-    "title": "“HellaSecret” Speakeasy Comedy Show & Cocktail Night (Oakland)",
-    "start": "2026-12-18T19:00",
-    "venue": "Secret Location (Oakland)",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
+    "title": "Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
+    "start": "2026-12-18T11:00",
+    "venue": "Winter Walk",
+    "city": "San Francisco",
+    "price": null,
+    "free": false,
     "top_rank": 5,
     "top_pick": true,
     "tags": [
-     "comedy event types event",
-     "eating drinking",
-     "funcheap presents"
+     "art museums",
+     "charity volunteering",
+     "community",
+     "downtown san francisco"
     ],
-    "link": "https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-92/",
+    "link": "https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/",
     "match": null
    },
    {
@@ -13004,26 +12873,6 @@
      "eating drinking"
     ],
     "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-5/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/:2026-12-18",
-    "source": "Funcheap",
-    "title": "Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
-    "start": "2026-12-18T11:00",
-    "venue": "Winter Walk",
-    "city": "San Francisco",
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "charity volunteering",
-     "community",
-     "downtown san francisco"
-    ],
-    "link": "https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/",
     "match": null
    },
    {
@@ -13080,6 +12929,25 @@
      "lgbtq"
     ],
     "link": "https://sf.funcheap.com/belles-beaus-sf-lgbt-center-holigay-party/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-92/:2026-12-18",
+    "source": "Funcheap",
+    "title": "“HellaSecret” Speakeasy Comedy Show & Cocktail Night (Oakland)",
+    "start": "2026-12-18T19:00",
+    "venue": "Secret Location (Oakland)",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "eating drinking",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-92/",
     "match": null
    },
    {
@@ -13140,25 +13008,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/:2026-12-18",
-    "source": "Funcheap",
-    "title": "“Elf” Live in Concert with SF Symphony (Dec. 18-20)",
-    "start": "2026-12-18T19:30",
-    "venue": "Davies Symphony Hall",
-    "city": null,
-    "price": "$49.5*",
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "kids families",
-     "live music event"
-    ],
-    "link": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-205/:2026-12-18",
     "source": "Funcheap",
     "title": "$5 Off: “The Confessional” SF’s Wild “Sins & Secrets” Improv Comedy Show",
@@ -13213,6 +13062,24 @@
      "sports fitness"
     ],
     "link": "https://sf.funcheap.com/san-jose-bike-party-166/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-204/:2026-12-18",
+    "source": "Funcheap",
+    "title": "$5 Off: “Your Fucked Up Relationship” Live in SF (Every Friday & Saturday)",
+    "start": "2026-12-18T21:00",
+    "venue": "Endgames Improv Theater & Bar (SF)",
+    "city": null,
+    "price": "$16.37*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "theater performance"
+    ],
+    "link": "https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-204/",
     "match": null
    },
    {
@@ -13319,7 +13186,7 @@
     "city": "East Bay",
     "price": null,
     "free": false,
-    "top_rank": 5,
+    "top_rank": 4,
     "top_pick": true,
     "tags": [
      "christmas",
@@ -13328,6 +13195,25 @@
      "eating drinking"
     ],
     "link": "https://sf.funcheap.com/winter-outpost-holiday-market-pacific-pipe-climbing-gym-oakland/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/:2026-12-19",
+    "source": "Funcheap",
+    "title": "“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ Vendors (Berkeley)",
+    "start": "2026-12-19T11:00",
+    "venue": "Tulipland",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": 5,
+    "top_pick": true,
+    "tags": [
+     "fairs festivals",
+     "holiday shopping",
+     "shopping fashion"
+    ],
+    "link": "https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/",
     "match": null
    },
    {
@@ -13443,25 +13329,6 @@
      "tree lightings and holiday festivities"
     ],
     "link": "https://sf.funcheap.com/downtown-pleasant-hill-free-santa-morning/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/:2026-12-19",
-    "source": "Funcheap",
-    "title": "“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ Vendors (Berkeley)",
-    "start": "2026-12-19T11:00",
-    "venue": "Tulipland",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "fairs festivals",
-     "holiday shopping",
-     "shopping fashion"
-    ],
-    "link": "https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/",
     "match": null
    },
    {
@@ -13706,9 +13573,273 @@
     ],
     "link": "https://sf.funcheap.com/san-francisco-midnight-mystery-ride-every-third-saturday-14/",
     "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/35th-annual-candlelight-christmas-concert-mission-dolores-basilica/:2026-12-20",
+    "source": "Funcheap",
+    "title": "35th Annual Candlelight Christmas Concert (Mission Dolores Basilica)",
+    "start": "2026-12-20T17:00",
+    "venue": "Mission Dolores Basilica",
+    "city": "San Francisco",
+    "price": "$23*",
+    "free": false,
+    "top_rank": 1,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "community",
+     "live music event"
+    ],
+    "link": "https://sf.funcheap.com/35th-annual-candlelight-christmas-concert-mission-dolores-basilica/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-31/:2026-12-20",
+    "source": "Funcheap",
+    "title": "“Free Oakland Up” Market: Shop for Free Treasures (Every Friday-Sunday)",
+    "start": "2026-12-20T12:00",
+    "venue": "Free Oakland Up",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": 2,
+    "top_pick": true,
+    "tags": [
+     "community",
+     "shopping fashion"
+    ],
+    "link": "https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-31/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-10/:2026-12-20",
+    "source": "Funcheap",
+    "title": "SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)",
+    "start": "2026-12-20T10:00",
+    "venue": "Cow Palace",
+    "city": null,
+    "price": "$35*",
+    "free": false,
+    "top_rank": 3,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "holiday festivities",
+     "holidays",
+     "kids families"
+    ],
+    "link": "https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-10/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20-3/:2026-12-20",
+    "source": "Funcheap",
+    "title": "“Elf” Live in Concert with SF Symphony (Dec. 18-20)",
+    "start": "2026-12-20T14:00",
+    "venue": "Davies Symphony Hall",
+    "city": null,
+    "price": "$54.5*",
+    "free": false,
+    "top_rank": 4,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "kids families",
+     "live music event"
+    ],
+    "link": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20-3/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-309/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Golden Gate Park Sunday Roller Disco Party (SF)",
+    "start": "2026-12-20T13:00",
+    "venue": "Skatin' Place",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": 5,
+    "top_pick": true,
+    "tags": [
+     "outdoors",
+     "san francisco",
+     "sports fitness"
+    ],
+    "link": "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-309/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-12/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Lower Nob Hill Weekly Cleanup w/ Free Lunch for Volunteers (SF)",
+    "start": "2026-12-20T09:45",
+    "venue": "Lower Nob Hill Neighborhood/Another Cafe",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "charity volunteering",
+     "comedy event types event",
+     "community",
+     "downtown san francisco"
+    ],
+    "link": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-12/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-41/:2026-12-20",
+    "source": "Funcheap",
+    "title": "SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)",
+    "start": "2026-12-20T10:00",
+    "venue": "The Great Highway",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "kids families",
+     "outdoors",
+     "sports fitness"
+    ],
+    "link": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-41/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-284/:2026-12-20",
+    "source": "Funcheap",
+    "title": "“Lindy in the Park” Swing Dance Party (Golden Gate Park)",
+    "start": "2026-12-20T11:00",
+    "venue": "JFK Drive Lindy Hop Spot",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "club dj",
+     "san francisco",
+     "theater performance"
+    ],
+    "link": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-284/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-7/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
+    "start": "2026-12-20T11:00",
+    "venue": "Maiden Lane, Union Square",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "community",
+     "downtown san francisco",
+     "eating drinking"
+    ],
+    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-7/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/cybersentics-book-club-love-testers-muse-mcanique-tour-sf/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour (SF)",
+    "start": "2026-12-20T12:00",
+    "venue": "Musée Mécanique",
+    "city": "San Francisco",
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "community",
+     "walks tours event types event"
+    ],
+    "link": "https://sf.funcheap.com/cybersentics-book-club-love-testers-muse-mcanique-tour-sf/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/unsilent-night-healdsburg/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Healdsburg’s 1st “Unsilent Night” Boombox Xmas Parade (2026)",
+    "start": "2026-12-20T17:00",
+    "venue": "Healdsburg Plaza Gazebo",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "block party",
+     "christmas",
+     "holiday festivities",
+     "outdoors"
+    ],
+    "link": "https://sf.funcheap.com/unsilent-night-healdsburg/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-48/:2026-12-20",
+    "source": "Funcheap",
+    "title": "“HellaSecret” Speakeasy Comedy Show & Cocktail Night (Oakland)",
+    "start": "2026-12-20T18:00",
+    "venue": "Mesa Maguey",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event"
+    ],
+    "link": "https://sf.funcheap.com/hellasecret-speakeasy-comedy-show-cocktail-night-oakland-48/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-sunday-comedy-night-in-downtown-sf-29/:2026-12-20",
+    "source": "Funcheap",
+    "title": "Free Sunday Comedy Night in Downtown SF",
+    "start": "2026-12-20T19:00",
+    "venue": "The Function",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/free-sunday-comedy-night-in-downtown-sf-29/",
+    "match": null
    }
   ],
   "guides": [
+   {
+    "id": "guide:https://secretsanfrancisco.com/count-basie-orchestra-live-christmas-jazz/",
+    "source": "Secret San Francisco",
+    "title": "In 1935, during the heyday of swing, Count Basie founded a legendary big band—90 years later, the very same band is playing two soulful SF Christmas shows",
+    "posted": "2026-12-11T14:19:39+00:00",
+    "link": "https://secretsanfrancisco.com/count-basie-orchestra-live-christmas-jazz/",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4cd.png"
+   },
+   {
+    "id": "guide:https://secretsanfrancisco.com/noise-pop-music-festival-lineup-phase-2-2027/",
+    "source": "Secret San Francisco",
+    "title": "Noise Pop Festival 2027 just added over 30 artists, including Rexx Life Raj, Destroyer, and Jason Lytle, with individual tickets going on sale Friday",
+    "posted": "2026-12-11T01:49:57+00:00",
+    "link": "https://secretsanfrancisco.com/noise-pop-music-festival-lineup-phase-2-2027/",
+    "image": "https://offloadmedia.feverup.com/secretsanfrancisco.com/wp-content/uploads/2023/02/20184708/20240222-Noise-Pop-Festival-California-Academy-of-Sciences-007-Bodysync-Michelle-Castillo-2-1024x630.jpg"
+   },
    {
     "id": "guide:https://secretsanfrancisco.com/love-actually-live-one-hour-from-sf/",
     "source": "Secret San Francisco",
@@ -13732,22 +13863,6 @@
     "posted": "2026-12-10T04:56:57+00:00",
     "link": "https://secretsanfrancisco.com/fillmore-free-night-market-holiday-december/",
     "image": null
-   },
-   {
-    "id": "guide:https://secretsanfrancisco.com/bart-offering-free-weddings-aboard-decorated-train-valentines/",
-    "source": "Secret San Francisco",
-    "title": "Bay Area couples can get married for free on Valentine’s Day with professional photos and a commemorative certificate included",
-    "posted": "2026-12-10T02:25:24+00:00",
-    "link": "https://secretsanfrancisco.com/bart-offering-free-weddings-aboard-decorated-train-valentines/",
-    "image": null
-   },
-   {
-    "id": "guide:https://secretsanfrancisco.com/sf-lighted-boat-parade-waterfront-free/",
-    "source": "Secret San Francisco",
-    "title": "A parade of boats decorated with twinkling lights for the holidays will set sail on the San Francisco waterfront this weekend",
-    "posted": "2026-12-09T22:22:40+00:00",
-    "link": "https://secretsanfrancisco.com/sf-lighted-boat-parade-waterfront-free/",
-    "image": "https://offloadmedia.feverup.com/secretsanfrancisco.com/wp-content/uploads/2022/12/04195202/475-1024x683.jpg"
    },
    {
     "id": "guide:https://brokeassstuart.com/p/clown-cabaret-art-parties-a-sound-bath",
@@ -13839,103 +13954,6 @@
    }
   ],
   "venues": [
-   {
-    "id": "dtb:18091308",
-    "source": "DoTheBay",
-    "title": "Mom Jeans, Happy Diving",
-    "lineup": [
-     "Mom Jeans",
-     "Happy Diving"
-    ],
-    "start": "2026-12-10T19:00",
-    "venue": "Bottom Of The Hill",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "link": "https://dothebay.com/events/2026/12/10/mom-jeans-happy-diving-tickets",
-    "match": null
-   },
-   {
-    "id": "dtb:17923849",
-    "source": "DoTheBay",
-    "title": "Mother Soki",
-    "lineup": [
-     "Mother Soki"
-    ],
-    "start": "2026-12-10T19:00",
-    "venue": "Kilowatt",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": "$24.72, 21+",
-    "price_min": 24.72,
-    "free": false,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/10/mother-soki-tickets",
-    "match": null
-   },
-   {
-    "id": "dtb:17469442",
-    "source": "DoTheBay",
-    "title": "Oliver Hazard",
-    "lineup": [
-     "Oliver Hazard"
-    ],
-    "start": "2026-12-10T20:00",
-    "venue": "Rickshaw Stop",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": "$25-$30, All Ages",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/10/oliver-hazard-tickets",
-    "match": "playlist"
-   },
-   {
-    "id": "dtb:17402662",
-    "source": "DoTheBay",
-    "title": "Feeble Little Horse",
-    "lineup": [
-     "feeble little horse",
-     "MOP"
-    ],
-    "start": "2026-12-10T20:00",
-    "venue": "The Independent",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/10/feeble-little-horse-with-mop-tickets",
-    "match": null
-   },
-   {
-    "id": "dtb:17406491",
-    "source": "DoTheBay",
-    "title": "Strawberry Guy",
-    "lineup": [
-     "Strawberry Guy"
-    ],
-    "start": "2026-12-10T20:00",
-    "venue": "The Fillmore",
-    "city": "San Francisco",
-    "small": false,
-    "category": "Music",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/10/strawberry-guy-tickets",
-    "match": null
-   },
    {
     "id": "dtb:17637847",
     "source": "DoTheBay",
@@ -17218,7 +17236,9 @@
     "id": "cdn:/shows/2027-01-23-atsuko-okatsuka-sah",
     "source": "Venue website",
     "title": "Atsuko Okatsuka",
-    "lineup": [],
+    "lineup": [
+     "Alia Atkins"
+    ],
     "start": "2027-01-23T19:00",
     "venue": "Swedish American Hall",
     "city": "San Francisco",
@@ -19061,12 +19081,14 @@
     "id": "cdn:/shows/2027-02-13-aubory-bugg",
     "source": "Venue website",
     "title": "Aubory Bugg",
-    "lineup": [],
+    "lineup": [
+     "August James"
+    ],
     "start": "2027-02-13T21:00",
     "venue": "Cafe du Nord",
     "city": "San Francisco",
     "small": true,
-    "link": "https://www.ticketweb.com/event/aubory-bugg-cafe-du-nord-tickets/14325124?pl=cafedunord&REFID=clientsitewp",
+    "link": "https://www.ticketweb.com/event/aubory-bugg-with-august-james-cafe-du-nord-tickets/14325124?pl=cafedunord&REFID=clientsitewp",
     "match": null
    },
    {
@@ -20080,6 +20102,27 @@
     "free": false,
     "sold_out": false,
     "link": "https://dothebay.com/events/2027/2/26/cloud-nothings-tickets",
+    "match": null
+   },
+   {
+    "id": "dtb:17912584",
+    "source": "DoTheBay",
+    "title": "Jack Kays and His Band",
+    "lineup": [
+     "Jack Kays",
+     "Willowake",
+     "Dear Cincinnati"
+    ],
+    "start": "2027-02-26T21:00",
+    "venue": "The Independent",
+    "city": "San Francisco",
+    "small": true,
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/2/26/jack-kays-and-his-band-tickets",
     "match": null
    },
    {
@@ -22438,6 +22481,23 @@
     "match": null
    },
    {
+    "id": "dtb:17914766",
+    "source": "DoTheBay",
+    "title": "Mei Semones",
+    "lineup": [],
+    "start": "2027-04-24T19:00",
+    "venue": "The Castro",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": "all ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/4/24/mei-semones-tickets",
+    "match": null
+   },
+   {
     "id": "dtb:17974468",
     "source": "DoTheBay",
     "title": "Angèle",
@@ -23053,6 +23113,25 @@
     "free": false,
     "sold_out": false,
     "link": "https://dothebay.com/events/2027/5/13/an-evening-with-wilco-wilcoworld-tour-2027-tickets",
+    "match": "playlist"
+   },
+   {
+    "id": "dtb:18129804",
+    "source": "DoTheBay",
+    "title": "An Evening with Wilco - Wilcoworld Tour 2027",
+    "lineup": [
+     "Wilco"
+    ],
+    "start": "2027-05-14T20:00",
+    "venue": "The Fillmore",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/5/14/an-evening-with-wilco-wilcoworld-tour-2027-tickets",
     "match": "playlist"
    },
    {
@@ -24868,20 +24947,6 @@
    "score": 4
   },
   {
-   "title": "Painting in Puglia: Caroline Lizarraga's Curiosare masters the art of the Italian retreat.",
-   "link": "https://www.7x7.com/curiosare-painting-retreat-italy-2676916055.html",
-   "published": "2026-05-19T22:53:20+00:00",
-   "summary": "Ever dreamed of living la dolce vita? In this fantasy, you finally do it: You decamp from the rat race, the expense, the politics of the United States and you stake your flag in Italy’s fabled soil. Perhaps you buy a bea",
-   "image": "https://www.7x7.com/media-library/image.jpg?id=66764979&width=980",
-   "source": "7x7",
-   "norcal": true,
-   "tags": [
-    "retreat",
-    "san francisco"
-   ],
-   "score": 6
-  },
-  {
    "title": "Field Notes: A Snowy Overnight in the Tahoe Backcountry at Peter Grubb Hut",
    "link": "https://www.hipcamp.com/journal/camping/field-notes-sierra-club-peter-grubb-hut/",
    "published": "2026-04-14T19:20:11+00:00",
@@ -25246,10 +25311,9 @@
    "image": "https://cdn.recreation.gov/public/2018/09/19/23/23/234405_d07f1b6f-632a-424a-92d8-ea9b71d10ced_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/234405",
    "kind": "Cabin",
-   "open_nights": 40,
+   "open_nights": 37,
    "open_weekend_nights": [
     "2027-04-17",
-    "2027-04-23",
     "2027-04-24",
     "2027-04-30",
     "2027-05-01",
@@ -25261,14 +25325,13 @@
     "2027-05-22"
    ],
    "full_weekends": [
-    "2027-04-23",
     "2027-04-30",
     "2027-05-07",
     "2027-05-14",
     "2027-05-21"
    ],
    "new_open": [],
-   "booked_pct": 11,
+   "booked_pct": 18,
    "not_released": 0,
    "season_closed": false,
    "stale": false,
@@ -25515,11 +25578,11 @@
    "image": "https://cdn.recreation.gov/public/2023/07/31/22/23/234654_fdeb36da-1662-448e-89d8-e7e4e91b9187_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/234654",
    "kind": "Cabin",
-   "open_nights": 1,
+   "open_nights": 0,
    "open_weekend_nights": [],
    "full_weekends": [],
    "new_open": [],
-   "booked_pct": 93,
+   "booked_pct": 100,
    "not_released": 148,
    "season_closed": false,
    "stale": false,
@@ -25595,14 +25658,14 @@
    "image": "https://cdn.recreation.gov/public/2019/09/25/21/58/232349_fe41e4aa-ebb4-46dc-b927-c4a89c2c324a_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/232349",
    "kind": "Cabin",
-   "open_nights": 58,
+   "open_nights": 55,
    "open_weekend_nights": [],
    "full_weekends": [],
    "new_open": [],
-   "booked_pct": 65,
+   "booked_pct": 67,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      36,
@@ -26002,7 +26065,7 @@
    "booked_pct": 100,
    "not_released": 0,
    "season_closed": false,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      33,
@@ -26642,7 +26705,7 @@
    "booked_pct": null,
    "not_released": 0,
    "season_closed": true,
-   "stale": true,
+   "stale": false,
    "weather": {
     "hi": [
      39,
@@ -52527,7 +52590,7 @@
   "greeting": "Hi Sophie and Aidan",
   "headline": "Go to Big Sur this weekend.",
   "text": [
-   "Big Sur has the best weather of the 7 places: 62° on Saturday and 64° on Sunday, with a 0% chance of rain. San Francisco is 57° on Saturday.",
+   "Big Sur has the best weather of the 7 places: 60° on Saturday and 67° on Sunday, with a 1% chance of rain. San Francisco is 57° on Saturday.",
    "A stay that writers name near Big Sur: Fernwood Resort in Big Sur. Canvas tent cabins in the middle of Big Sur are next to a restaurant and an espresso bar, so guests can camp without cooking. The radar has no price for this weekend for this stay.",
    "In the city: an artist from your playlists plays at The Great Northern on Friday: A Club Called Rhonda - Drama (DJ Set).",
    "Big in the city: Free “Holidays on Taraval” Block Party on Friday; San Francisco SantaCon on Saturday; Santa Skivvies 2026 on Sunday."
@@ -52679,6 +52742,6 @@
    "at": "2026-12-10T01:44:32+00:00"
   }
  ],
- "generated_at": "2026-12-10T21:44:26.020261+00:00",
+ "generated_at": "2026-12-11T15:49:41.371805+00:00",
  "home": "San Francisco"
 }
