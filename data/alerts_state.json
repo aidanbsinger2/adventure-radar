@@ -25,9 +25,18 @@
   "ev:dtb:17979388": "2026-12-10",
   "ev:dtb:18173027": "2026-12-10",
   "ev:dtb:18149252": "2026-12-10",
-  "lm:1680791101429917343:2026-12-18": "2026-12-10"
+  "lm:1680791101429917343:2026-12-18": "2026-12-10",
+  "ev:ape:84910": "2026-12-14"
  },
  "recent": [
+  {
+   "key": "ev:ape:84910",
+   "kind": "event",
+   "title": "Just announced: Earth, Wind & Fire at Greek Theatre",
+   "detail": "Sun Sep 5 · on sale Wed Dec 16 · PRESALE 12/16",
+   "link": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
+   "at": "2026-12-14T16:03:47+00:00"
+  },
   {
    "key": "lm:1680791101429917343:2026-12-18",
    "kind": "stay",
