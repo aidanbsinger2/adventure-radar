@@ -26,9 +26,49 @@
   "ev:dtb:18173027": "2026-12-10",
   "ev:dtb:18149252": "2026-12-10",
   "lm:1680791101429917343:2026-12-18": "2026-12-10",
-  "ev:ape:84910": "2026-12-14"
+  "ev:ape:84910": "2026-12-14",
+  "fare:Toronto:weekend:28": "2026-12-15",
+  "fare:Toronto:week:28": "2026-12-15",
+  "fare:Nantucket:weekend:55": "2026-12-15",
+  "any:Santa Ana, United States:week:2027-01-16": "2026-12-15"
  },
  "recent": [
+  {
+   "key": "any:Santa Ana, United States:week:2027-01-16",
+   "kind": "anywhere",
+   "title": "63% off: SFO to Santa Ana, United States $62",
+   "detail": "Sat Jan 16 to Mon Jan 25 · one week · usually $169",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAxLTE2agcIARIDU0ZPcgwIAhIIL20vMGpicnIaIxIKMjAyNy0wMS0yNWoMCAISCC9tLzBqYnJycgcIARIDU0ZPQAFIAVIDVVNEenxDalJJWWs5SmFFNDNPRUZOVG10QlIwWlBRbEZDUnkwdExTMHRMUzB0ZDJKaVluWXhOa0ZCUVVGQlIzTm9XV1UwU1U5RFdXTkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVEVhQ2dpME1CQUNHZ05WVTBRNE9IQzBNQT09&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 62,
+   "at": "2026-12-15T15:52:36+00:00"
+  },
+  {
+   "key": "fare:Nantucket:weekend:55",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $554",
+   "detail": "Fri Jun 4 to Mon Jun 7 · weekend · 46% below the usual $1025",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-06-04%20through%202027-06-07",
+   "price": 554,
+   "at": "2026-12-15T15:52:36+00:00"
+  },
+  {
+   "key": "fare:Toronto:week:28",
+   "kind": "fare",
+   "title": "New low: SFO to Toronto $281",
+   "detail": "Fri Jan 22 to Sun Jan 31 · one week · 34% below the usual $426",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Toronto%20on%202027-01-22%20through%202027-01-31",
+   "price": 281,
+   "at": "2026-12-15T15:52:36+00:00"
+  },
+  {
+   "key": "fare:Toronto:weekend:28",
+   "kind": "fare",
+   "title": "New low: SFO to Toronto $281",
+   "detail": "Fri Jan 22 to Mon Jan 25 · weekend · 35% below the usual $434",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Toronto%20on%202027-01-22%20through%202027-01-25",
+   "price": 281,
+   "at": "2026-12-15T15:52:36+00:00"
+  },
   {
    "key": "ev:ape:84910",
    "kind": "event",
