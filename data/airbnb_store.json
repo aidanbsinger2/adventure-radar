@@ -4,28 +4,30 @@
    "id": "51049716",
    "name": "Hidden Valley Redwood Creek & Hot Tub Retreat",
    "title": "Cabin in Guerneville",
-   "description": "Redwood creek retreat with a new hot tub",
+   "description": "Redwood retreat with a new hot tub",
    "link": "https://www.airbnb.com/rooms/51049716",
    "rating": 4.92,
-   "reviews": 374,
+   "reviews": 375,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51049716/original/860e7d5b-7191-4c5d-8926-4b3cf45fefc7.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51049716/original/63688cf7-f8e4-446d-9bcc-4ed3031cd962.jpeg",
    "drive_hours": 1.4,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 372,
-      "value_score": 12,
-      "price_vs_area_pct": 17,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 318,
+      "value_score": 25,
+      "price_vs_area_pct": 10,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.49591,
+   "lon": -123.02345
   },
   "942178558404168155": {
    "id": "942178558404168155",
@@ -92,18 +94,18 @@
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/2957ad51-3ea7-410a-8f6b-ee21a43aa05d.jpg",
+   "image": "https://a0.muscache.com/im/pictures/7dd26e56-5587-4ba3-9f7e-f3e1fb1119ca.jpg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 168,
       "value_score": 100,
-      "price_vs_area_pct": -40,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": -42,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 184,
@@ -115,61 +117,67 @@
       "deal": false
      }
     }
-   }
+   },
+   "lat": 38.5047,
+   "lon": -122.9958
   },
   "29962466": {
    "id": "29962466",
    "name": "The Henhouse",
    "title": "Guesthouse in Monte Rio",
-   "description": "Secluded redwood retreat with a hot tub, a koi pond, and a 300 sq ft deck",
+   "description": "Redwood cabin with a private hot tub",
    "link": "https://www.airbnb.com/rooms/29962466",
    "rating": 4.97,
-   "reviews": 714,
+   "reviews": 716,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/55fe1822-5677-49d0-be99-8366e3729418.jpg",
    "drive_hours": 1.4,
-   "area": "Sonoma Coast",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 248,
-      "value_score": 73,
-      "price_vs_area_pct": -12,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 78,
+      "price_vs_area_pct": -14,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.4693,
+   "lon": -123.02606
   },
   "867700067607558759": {
    "id": "867700067607558759",
    "name": "Cozy Cabin in Redwoods W/ Hot Tub",
    "title": "Cabin in Guerneville",
-   "description": "Cozy cabin with a hot tub, deck, and wood-burning stove",
+   "description": "Redwood cabin with a hot tub and deck",
    "link": "https://www.airbnb.com/rooms/867700067607558759",
    "rating": 4.87,
-   "reviews": 209,
+   "reviews": 211,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-867700067607558759/original/1798c684-7ab1-4c6b-8b52-da7a64bc8ca1.png",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 342,
-      "value_score": 0,
-      "price_vs_area_pct": 22,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 289,
+      "value_score": 4,
+      "price_vs_area_pct": 0,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.4885,
+   "lon": -123.01776
   },
   "1026940406957911142": {
    "id": "1026940406957911142",
@@ -203,26 +211,26 @@
   "1780181745520515558": {
    "id": "1780181745520515558",
    "name": "Cozy Creekside Cottage Nestled in the Redwoods",
-   "title": "Cozy Creekside Cottage Nestled in the Redwoods",
-   "description": "Creekside retreat in the redwoods, with a treehouse-like deck and forest views",
+   "title": "Home in Occidental",
+   "description": "Creekside redwood cottage with a big deck",
    "link": "https://www.airbnb.com/rooms/1780181745520515558",
    "rating": 5.0,
-   "reviews": 0,
+   "reviews": 6,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1780181745520515558/original/8f511983-42fe-4b55-9b31-2fff439ce0b6.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1780181745520515558/original/85df578f-e5ea-4e23-b044-faab14d7841d.jpeg",
    "drive_hours": 1.3,
-   "area": "Jenner and Bodega Bay",
-   "seen": "2026-12-10",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 225,
-      "value_score": 76,
-      "price_vs_area_pct": -27,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 80,
+      "price_vs_area_pct": -22,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
    },
@@ -260,7 +268,7 @@
    "id": "1385591070454011044",
    "name": "Melody Vineyard Cottage",
    "title": "Cottage in Guerneville",
-   "description": "Vineyard views from a private balcony, set on a vineyard in wine country",
+   "description": "Vineyard views from a private balcony",
    "link": "https://www.airbnb.com/rooms/1385591070454011044",
    "rating": 4.95,
    "reviews": 63,
@@ -269,43 +277,54 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1385591070454011044/original/f4dc9f7e-3b43-4b1a-9ee7-10ec2afe842b.png",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 258,
-      "value_score": 64,
-      "price_vs_area_pct": -8,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 62,
+      "price_vs_area_pct": -10,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 248,
+      "value_score": 74,
+      "price_vs_area_pct": -26,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 4,
+      "deal": false
      }
     }
-   }
+   },
+   "lat": 38.51279,
+   "lon": -122.98148
   },
   "1034216756087694060": {
    "id": "1034216756087694060",
    "name": "Tiny house among the redwoods + hot tub",
    "title": "Guesthouse in Cazadero",
-   "description": "Scandinavian tiny house with a hot tub",
+   "description": "Redwood tiny house with a private hot tub",
    "link": "https://www.airbnb.com/rooms/1034216756087694060",
    "rating": 4.95,
-   "reviews": 94,
+   "reviews": 96,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1034216756087694060/original/1cfdafef-a1b0-4166-89c8-7909f7a75be5.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1034216756087694060/original/311d63c5-f565-462e-bc20-df3aa701d0e0.jpeg",
    "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 272,
-      "value_score": 51,
-      "price_vs_area_pct": -10,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 257,
+      "value_score": 62,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 242,
@@ -317,7 +336,9 @@
       "deal": false
      }
     }
-   }
+   },
+   "lat": 38.47802,
+   "lon": -123.05696
   },
   "33916149": {
    "id": "33916149",
@@ -350,7 +371,7 @@
    "id": "805913143627372882",
    "name": "Peaceful Redwood Hideaway: Hot Tub, Walk to River",
    "title": "Cabin in Guerneville",
-   "description": "Hot tub, redwood views, and private patio",
+   "description": "Hot tub among the redwoods",
    "link": "https://www.airbnb.com/rooms/805913143627372882",
    "rating": 4.95,
    "reviews": 109,
@@ -359,8 +380,8 @@
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-805913143627372882/original/80504bfb-7123-453d-82f5-57566fbf456f.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -371,16 +392,16 @@
       "checked": "2026-12-09"
      },
      "last_minute": {
-      "nightly": 332,
-      "value_score": 41,
-      "price_vs_area_pct": 25,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09",
-      "discount_pct": 6,
-      "deal": false
+      "nightly": 322,
+      "value_score": 52,
+      "price_vs_area_pct": -4,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.51554,
+   "lon": -122.98303
   },
   "51422877": {
    "id": "51422877",
@@ -449,34 +470,36 @@
    "id": "4047971",
    "name": "Giant Redwood Guesthouse",
    "title": "Apartment in Guerneville",
-   "description": "Redwood hideaway with a brand new hot tub and private deck",
+   "description": "Redwood hideaway with a new hot tub",
    "link": "https://www.airbnb.com/rooms/4047971",
    "rating": 4.93,
-   "reviews": 345,
+   "reviews": 346,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDA0Nzk3MQ==/original/7cfa5fac-5878-4412-a721-c754e0ae9c4f.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 208,
-      "value_score": 69,
-      "price_vs_area_pct": -26,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 67,
+      "price_vs_area_pct": -28,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.492,
+   "lon": -123.01476
   },
   "18252075": {
    "id": "18252075",
    "name": "Pumpkin House",
    "title": "Cottage in Guerneville",
-   "description": "Across from the Russian River, with a hot tub & private yard",
+   "description": "Hot tub among redwoods near the river",
    "link": "https://www.airbnb.com/rooms/18252075",
    "rating": 4.89,
    "reviews": 443,
@@ -485,8 +508,8 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/9d71aba9-250f-4645-96ce-e22676a7394c.jpg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -495,15 +518,24 @@
       "price_vs_area_pct": 35,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 290,
+      "value_score": 30,
+      "price_vs_area_pct": -14,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.4969,
+   "lon": -123.0042
   },
   "658054402794687723": {
    "id": "658054402794687723",
    "name": "Zen retreat in the trees.",
    "title": "Cabin in Guerneville",
-   "description": "Waterfront cabin with direct river access, EV charger, kayak",
+   "description": "Direct river access and a chef’s kitchen",
    "link": "https://www.airbnb.com/rooms/658054402794687723",
    "rating": 4.92,
    "reviews": 75,
@@ -512,8 +544,8 @@
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-658054402794687723/original/b7dd213b-ff46-4025-a027-9dd953ceb430.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -522,9 +554,18 @@
       "price_vs_area_pct": 32,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 337,
+      "value_score": 36,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.51817,
+   "lon": -122.97378
   },
   "48360567": {
    "id": "48360567",
@@ -1133,28 +1174,30 @@
    "id": "37681653",
    "name": "Riverfront | Hot Tub | Stunning Views",
    "title": "Cottage in Monte Rio",
-   "description": "Riverfront hot tub and wrap-around deck",
+   "description": "Riverfront hot tub with Russian River views",
    "link": "https://www.airbnb.com/rooms/37681653",
    "rating": 4.99,
    "reviews": 287,
    "guest_favorite": true,
    "bedrooms": 3,
    "beds": 4,
-   "image": "https://a0.muscache.com/im/pictures/6cdaa2d2-e897-4d55-8255-7c12a0b86179.jpg",
+   "image": "https://a0.muscache.com/im/pictures/51e6a5ff-2dfe-4ccd-84d0-32d5c22f3950.jpg",
    "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 395,
-      "value_score": 47,
-      "price_vs_area_pct": 13,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "value_score": 56,
+      "price_vs_area_pct": 18,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.47141,
+   "lon": -123.00434
   },
   "33642092": {
    "id": "33642092",
@@ -1187,17 +1230,17 @@
    "id": "692084894102735219",
    "name": "Immersive Stylish Cabin with Sauna",
    "title": "Cabin in Monte Rio",
-   "description": "Forest cabin with sauna and original beams",
+   "description": "Private sauna, deck, and forest seclusion",
    "link": "https://www.airbnb.com/rooms/692084894102735219",
    "rating": 4.97,
    "reviews": 154,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/e494189a-e97b-4935-8957-ccb4d62d455b.jpg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-692084894102735219/original/873db873-5f33-4d7f-b220-56d37e50eaec.jpeg",
    "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
@@ -1206,9 +1249,18 @@
       "price_vs_area_pct": 3,
       "check_in": "2026-12-11",
       "checked": "2026-12-09"
+     },
+     "planned": {
+      "nightly": 350,
+      "value_score": 48,
+      "price_vs_area_pct": 22,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.46509,
+   "lon": -123.01767
   },
   "1574354582070662593": {
    "id": "1574354582070662593",
@@ -1268,28 +1320,30 @@
    "id": "1212224",
    "name": "RiverLady | Private Dock + River Access",
    "title": "Home in Guerneville",
-   "description": "Riverfront with a private dock and kayaks",
+   "description": "Mid-century riverfront with dock and kayaks",
    "link": "https://www.airbnb.com/rooms/1212224",
-   "rating": 4.92,
-   "reviews": 106,
+   "rating": 4.91,
+   "reviews": 105,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1212224/original/4f5a4dc9-7b09-44f0-ab1e-f8690180e19c.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 324,
-      "value_score": 46,
-      "price_vs_area_pct": 5,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "value_score": 34,
+      "price_vs_area_pct": -3,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.5069,
+   "lon": -122.9891
   },
   "803889979365205102": {
    "id": "803889979365205102",
@@ -1571,28 +1625,30 @@
    "id": "13141446",
    "name": "CASA DE CAZA Creek | Fireplace | Hot Tub",
    "title": "Cabin in Cazadero",
-   "description": "Waterfront on Austin Creek, with a hot tub, a fireplace, and an expansive deck",
+   "description": "Creekside cabin with a hot tub and fireplace",
    "link": "https://www.airbnb.com/rooms/13141446",
    "rating": 4.97,
-   "reviews": 515,
+   "reviews": 516,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/a15f5a44-cbcf-4a96-83ea-26a450cd0f37.jpg",
    "drive_hours": 1.5,
-   "area": "Sonoma Coast",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 355,
-      "value_score": 49,
-      "price_vs_area_pct": 26,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 48,
+      "price_vs_area_pct": 23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.51014,
+   "lon": -123.07033
   },
   "681987861720038778": {
    "id": "681987861720038778",
@@ -2133,34 +2189,36 @@
    "id": "1311045863263876744",
    "name": "Compass Rose: Outdoor Shower+Private Hiking Trail ",
    "title": "Home in Sebastopol",
-   "description": "7-acre redwood retreat with a private trail & outdoor shower",
+   "description": "Private trail on a 7-acre redwood reserve",
    "link": "https://www.airbnb.com/rooms/1311045863263876744",
    "rating": 4.97,
-   "reviews": 100,
+   "reviews": 101,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMxMTA0NTg2MzI2Mzg3Njc0NA==/original/066a5011-ad30-4811-bac4-7da1db1bee53.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMxMTA0NTg2MzI2Mzg3Njc0NA==/original/6f366100-33e1-4ee0-b37b-eddc00aa14fa.jpeg",
    "drive_hours": 1.2,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 340,
-      "value_score": 49,
-      "price_vs_area_pct": 1,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 366,
+      "value_score": 51,
+      "price_vs_area_pct": 9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.39025,
+   "lon": -122.8942
   },
   "1065307862011725205": {
    "id": "1065307862011725205",
    "name": "Hot Tub | Modern Forestville Luxury Escape",
    "title": "Home in Forestville",
-   "description": "Modern forest retreat with a private hot tub and EV charger",
+   "description": "Hot tub under bamboo near wineries",
    "link": "https://www.airbnb.com/rooms/1065307862011725205",
    "rating": 4.96,
    "reviews": 122,
@@ -2169,19 +2227,21 @@
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1065307862011725205/original/d7aa424f-15c0-4fc8-919c-ec7b9da82e79.jpeg",
    "drive_hours": 1.4,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 397,
-      "value_score": 32,
-      "price_vs_area_pct": 18,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 400,
+      "value_score": 39,
+      "price_vs_area_pct": 19,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.49539,
+   "lon": -122.90024
   },
   "918002230297352234": {
    "id": "918002230297352234",
@@ -2277,16 +2337,16 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-908900262266887471/original/52fd17a0-591e-4683-ae97-05d6b20043c6.jpeg",
    "drive_hours": 1.4,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 394,
-      "value_score": 49,
-      "price_vs_area_pct": 24,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 48,
+      "price_vs_area_pct": 25,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 366,
@@ -2298,7 +2358,9 @@
       "deal": false
      }
     }
-   }
+   },
+   "lat": 38.54715,
+   "lon": -122.87344
   },
   "44665671": {
    "id": "44665671",
@@ -2333,7 +2395,7 @@
    "id": "567415146033494431",
    "name": "Forest Gem retreat with hot tub",
    "title": "Guest suite in Forestville",
-   "description": "Hot tub under the trees in Napa",
+   "description": "Private hot tub under the trees",
    "link": "https://www.airbnb.com/rooms/567415146033494431",
    "rating": 4.98,
    "reviews": 313,
@@ -2342,19 +2404,21 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-567415146033494431/original/7c458521-30c8-4749-9517-003d35430bbb.jpeg",
    "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 224,
-      "value_score": 84,
-      "price_vs_area_pct": -36,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 234,
+      "value_score": 95,
+      "price_vs_area_pct": -30,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.5036,
+   "lon": -122.9147
   },
   "1558382356041463046": {
    "id": "1558382356041463046",
@@ -2403,21 +2467,23 @@
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 3,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-943058581880700616/original/36c5adb2-8b76-447e-9b25-00f8511ab727.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-943058581880700616/original/72969f37-1163-45f5-be28-ffcb3e361b64.jpeg",
    "drive_hours": 1.2,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 284,
-      "value_score": 73,
-      "price_vs_area_pct": -19,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 308,
+      "value_score": 67,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.40524,
+   "lon": -122.92703
   },
   "718289043028922361": {
    "id": "718289043028922361",
@@ -2489,18 +2555,18 @@
   "53632095": {
    "id": "53632095",
    "name": "The Bridge Cabin",
-   "title": "The Bridge Cabin",
-   "description": "Hand-built with high ceilings near Mendocino",
+   "title": "Cabin in Albion",
+   "description": "Hand-built cabin in the trees",
    "link": "https://www.airbnb.com/rooms/53632095",
    "rating": 4.99,
-   "reviews": 0,
+   "reviews": 199,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-53632095/original/54fff67e-681d-48b3-9741-053b1ce07808.jpeg",
    "drive_hours": 2.9,
-   "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -2512,12 +2578,10 @@
      },
      "last_minute": {
       "nightly": 398,
-      "value_score": 27,
-      "price_vs_area_pct": 43,
+      "value_score": 46,
+      "price_vs_area_pct": 40,
       "check_in": "2026-12-18",
-      "checked": "2026-12-10",
-      "discount_pct": 0,
-      "deal": false
+      "checked": "2026-12-16"
      }
     }
    },
@@ -2526,57 +2590,61 @@
   },
   "737077853265399620": {
    "id": "737077853265399620",
-   "name": "Cozy Sea View Cabin - Ocean Views - Hot Tub",
+   "name": "Cozy Sea View Cabin with Ocean Views",
    "title": "Home in Manchester",
-   "description": "Waterfront hot tub and ocean views",
+   "description": "Cozy Sea View Cabin with Ocean Views",
    "link": "https://www.airbnb.com/rooms/737077853265399620",
    "rating": 4.9,
-   "reviews": 164,
+   "reviews": 166,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-737077853265399620/original/541d24c4-0b8e-4cab-b3b8-77c3c25b4113.jpeg",
-   "drive_hours": 2.6,
-   "area": "Mendocino Coast",
-   "seen": "2026-12-09",
+   "drive_hours": 2.7,
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 336,
-      "value_score": 24,
-      "price_vs_area_pct": 11,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 348,
+      "value_score": 9,
+      "price_vs_area_pct": 27,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 39.02579,
+   "lon": -123.68834
   },
   "1614923787088546449": {
    "id": "1614923787088546449",
    "name": "A Round in the Redwoods - Redwood Retreat House",
    "title": "Home in Philo",
-   "description": "10 private acres with a fireplace and fire pit",
+   "description": "A Round in the Redwoods - Redwood Retreat House",
    "link": "https://www.airbnb.com/rooms/1614923787088546449",
    "rating": 5.0,
-   "reviews": 30,
+   "reviews": 34,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1614923787088546449/original/c6b74d2c-37d9-4835-908c-3c7caf3838e4.jpeg",
-   "drive_hours": 2.9,
-   "area": "Mendocino Coast",
-   "seen": "2026-12-09",
+   "drive_hours": 2.8,
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 275,
-      "value_score": 75,
-      "price_vs_area_pct": -9,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 264,
+      "value_score": 69,
+      "price_vs_area_pct": -4,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 39.1901,
+   "lon": -123.5839
   },
   "891153114082224834": {
    "id": "891153114082224834",
@@ -2774,7 +2842,7 @@
    "id": "1233173",
    "name": "Stunning Retreat Overlooking Pacific",
    "title": "Home in Manchester",
-   "description": "Bluff-top retreat with dramatic Pacific views, a private beach, and cathedral ceilings",
+   "description": "Stunning Retreat Overlooking Pacific",
    "link": "https://www.airbnb.com/rooms/1233173",
    "rating": 4.96,
    "reviews": 451,
@@ -2782,9 +2850,9 @@
    "bedrooms": 3,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/4b94767f-8193-4f31-9b06-5d3fb7adaaf6.jpg",
-   "drive_hours": 2.6,
-   "area": "Mendocino Coast",
-   "seen": "2026-12-09",
+   "drive_hours": 2.7,
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
    "by_group": {
     "group": {
      "planned": {
@@ -2794,8 +2862,19 @@
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
      }
+    },
+    "two": {
+     "planned": {
+      "nightly": 298,
+      "value_score": 50,
+      "price_vs_area_pct": 9,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
     }
-   }
+   },
+   "lat": 39.0253,
+   "lon": -123.68945
   },
   "17925768": {
    "id": "17925768",
@@ -4043,28 +4122,30 @@
    "id": "44005873",
    "name": "Sunset View - Sonoma Mountain Terrace",
    "title": "Guest suite in Penngrove",
-   "description": "50-acre farm with sunset views and EV",
+   "description": "Sunset views on a 50-acre Sonoma farm",
    "link": "https://www.airbnb.com/rooms/44005873",
    "rating": 4.97,
-   "reviews": 370,
+   "reviews": 372,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/0e0fd454-af03-4d87-abc5-beba8bb40a05.jpg",
+   "image": "https://a0.muscache.com/im/pictures/608bd515-d19d-4b4b-b262-0ce96ec0b367.jpg",
    "drive_hours": 1.0,
-   "area": "Point Reyes",
-   "seen": "2026-12-09",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 190,
-      "value_score": 95,
-      "price_vs_area_pct": -31,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 184,
+      "value_score": 79,
+      "price_vs_area_pct": -36,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.33043,
+   "lon": -122.63094
   },
   "45868459": {
    "id": "45868459",
@@ -4926,7 +5007,7 @@
    "id": "14518389",
    "name": "Jimtown Luxury Suite",
    "title": "Guest suite in Healdsburg",
-   "description": "Vineyard views, fireplace, and private patio",
+   "description": "Vineyard views from a restored Victorian",
    "link": "https://www.airbnb.com/rooms/14518389",
    "rating": 5.0,
    "reviews": 107,
@@ -4935,19 +5016,30 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/8b28974a-85e9-4c0c-9752-b147fa92d1d5.jpg",
    "drive_hours": 1.6,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 382,
+      "nightly": 372,
       "value_score": 55,
-      "price_vs_area_pct": 21,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": 23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 372,
+      "value_score": 56,
+      "price_vs_area_pct": 9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
      }
     }
-   }
+   },
+   "lat": 38.666,
+   "lon": -122.8182
   },
   "7379857": {
    "id": "7379857",
@@ -4980,61 +5072,74 @@
    "id": "869083",
    "name": "Romantic Cottage | Walk to Healdsburg Plaza",
    "title": "Guesthouse in Healdsburg",
-   "description": "Garden cottage with a fire pit and grill",
+   "description": "Garden cottage 5 blocks from the Plaza, with a fire pit, a patio, and free parking",
    "link": "https://www.airbnb.com/rooms/869083",
    "rating": 4.94,
    "reviews": 398,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-869083/original/99baf552-b209-483f-897d-a3c3d9965bee.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-869083/original/833df598-c185-4615-8306-217eceef0377.jpeg",
    "drive_hours": 1.5,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 284,
-      "value_score": 41,
-      "price_vs_area_pct": -6,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 280,
+      "value_score": 49,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.6163,
+   "lon": -122.86652
   },
   "1063861549672829468": {
    "id": "1063861549672829468",
    "name": "Bridle Path BNB - Private suite w/ hot tub & views",
    "title": "Guest suite in Healdsburg",
-   "description": "Private hot tub, views, and breakfast",
+   "description": "Hot tub with views in wine country",
    "link": "https://www.airbnb.com/rooms/1063861549672829468",
    "rating": 4.97,
-   "reviews": 76,
+   "reviews": 77,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2Mzg2MTU0OTY3MjgyOTQ2OA%3D%3D/original/dca0c9c1-49f9-45e7-a6a2-a786fa96102f.jpeg",
-   "drive_hours": 1.5,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2Mzg2MTU0OTY3MjgyOTQ2OA%3D%3D/original/2a2101f7-fc3e-41ee-8f44-2c1609aef478.jpeg",
+   "drive_hours": 1.6,
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 261,
-      "value_score": 65,
-      "price_vs_area_pct": -13,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 73,
+      "price_vs_area_pct": -17,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 286,
+      "value_score": 63,
+      "price_vs_area_pct": -7,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": -10,
+      "deal": false
      }
     }
-   }
+   },
+   "lat": 38.6413,
+   "lon": -122.8621
   },
   "4403668": {
    "id": "4403668",
    "name": "Pony Ranch Vineyard Estate with Pool",
    "title": "Guest suite in Healdsburg",
-   "description": "Vineyard views, pool, and private entrance",
+   "description": "Vineyard estate with Mt. St. Helena views",
    "link": "https://www.airbnb.com/rooms/4403668",
    "rating": 4.93,
    "reviews": 489,
@@ -5043,73 +5148,97 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/56554001/80416bcd_original.jpg",
    "drive_hours": 1.6,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 238,
-      "value_score": 47,
-      "price_vs_area_pct": -21,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 57,
+      "price_vs_area_pct": -25,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 203,
+      "value_score": 75,
+      "price_vs_area_pct": -34,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 15,
+      "deal": true
      }
     }
-   }
+   },
+   "lat": 38.65627,
+   "lon": -122.90495
   },
   "52941476": {
    "id": "52941476",
    "name": "Healdsburg 2br Cottage with Private Yard!",
    "title": "Home in Healdsburg",
-   "description": "Wine country cottage with a private yard",
+   "description": "Vineyard-adjacent cottage with a private yard",
    "link": "https://www.airbnb.com/rooms/52941476",
    "rating": 4.91,
    "reviews": 163,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52941476/original/b772e40b-b853-44d9-81a0-fd92bb5f7361.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52941476/original/db6d40f5-0484-4099-b2c5-c40aa6a02ba6.jpeg",
    "drive_hours": 1.5,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 358,
-      "value_score": 8,
-      "price_vs_area_pct": 19,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 10,
+      "price_vs_area_pct": 13,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 358,
+      "value_score": 16,
+      "price_vs_area_pct": 16,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
      }
     }
-   }
+   },
+   "lat": 38.60535,
+   "lon": -122.84933
   },
   "31315051": {
    "id": "31315051",
    "name": "Bunkhouse at Side Road Farm",
    "title": "Guesthouse in Healdsburg",
-   "description": "1949 farm bunkhouse, walking to wineries",
+   "description": "1949 farm bunkhouse with a private balcony & 3 wineries nearby",
    "link": "https://www.airbnb.com/rooms/31315051",
    "rating": 4.99,
    "reviews": 268,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-31315051/original/4193a02a-4677-4061-b29f-9cb69c582d47.jpeg",
-   "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/8019335c-6451-4fc1-81a4-31d57ba66c04.jpg",
+   "drive_hours": 1.5,
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 302,
-      "value_score": 68,
-      "price_vs_area_pct": 0,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 314,
+      "value_score": 70,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.57676,
+   "lon": -122.87713
   },
   "707304221160322252": {
    "id": "707304221160322252",
@@ -5151,7 +5280,7 @@
    "id": "897937482392009966",
    "name": "Eco Modern Casita in the Vineyards",
    "title": "Farm stay in Healdsburg",
-   "description": "Eco casita in the Napa vineyards",
+   "description": "Vineyard casita in Dry Creek Valley",
    "link": "https://www.airbnb.com/rooms/897937482392009966",
    "rating": 4.9,
    "reviews": 107,
@@ -5160,8 +5289,8 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6ODk3OTM3NDgyMzkyMDA5OTY2/original/cdd27b8a-59ab-4b6d-8a18-52d7b383fe8a.jpeg",
    "drive_hours": 1.6,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -5170,9 +5299,18 @@
       "price_vs_area_pct": 0,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 300,
+      "value_score": 29,
+      "price_vs_area_pct": -3,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.65571,
+   "lon": -122.93726
   },
   "1498127719881757722": {
    "id": "1498127719881757722",
@@ -5590,48 +5728,52 @@
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1027029243720689935/original/e6c2b7f0-57e0-44ec-9c7e-8fb251ecb058.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTAyNzAyOTI0MzcyMDY4OTkzNQ%3D%3D/original/7c122ed6-81bd-4654-b3d2-a9f78a3b0882.jpeg",
    "drive_hours": 1.5,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 275,
-      "value_score": 77,
-      "price_vs_area_pct": -21,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 300,
+      "value_score": 71,
+      "price_vs_area_pct": -3,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.6125,
+   "lon": -122.86848
   },
   "840573286178853121": {
    "id": "840573286178853121",
    "name": "Dog-Friendly Healdsburg Vineyard Cottage, Fire Pit",
    "title": "Cottage in Healdsburg",
-   "description": "Vineyard cottage with a gas fire pit under a cedar pergola",
+   "description": "Vineyard cottage with a fire pit",
    "link": "https://www.airbnb.com/rooms/840573286178853121",
    "rating": 4.86,
    "reviews": 101,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-840573286178853121/original/0f2a1077-7b6b-4c8a-b416-1ed9f684b368.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-840573286178853121/original/5c17b9f6-2e5d-4038-8c16-217511995c9e.jpeg",
    "drive_hours": 1.4,
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 252,
+      "nightly": 273,
       "value_score": 20,
-      "price_vs_area_pct": -25,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": -12,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.55997,
+   "lon": -122.77488
   },
   "1949896": {
    "id": "1949896",
@@ -5644,21 +5786,32 @@
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 3,
-   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1949896/original/36f7360b-c8d6-4b2c-8f63-cf88a58ffaf3.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1949896/original/dc92abee-6062-4f51-b666-0024fd049453.jpeg",
    "drive_hours": 1.6,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 391,
-      "value_score": 24,
-      "price_vs_area_pct": 12,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "value_score": 27,
+      "price_vs_area_pct": 27,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     },
+     "planned": {
+      "nightly": 391,
+      "value_score": 26,
+      "price_vs_area_pct": 24,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.64899,
+   "lon": -122.9501
   },
   "859516058312182023": {
    "id": "859516058312182023",
@@ -5671,57 +5824,61 @@
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-859516058312182023/original/15216202-4061-4fba-973f-2c0a8cd345ff.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-859516058312182023/original/70532931-695d-4de3-a168-0a2c973168c5.jpeg",
    "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 174,
+      "nightly": 183,
       "value_score": 100,
-      "price_vs_area_pct": -50,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": -45,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.50445,
+   "lon": -122.91588
   },
   "36666235": {
    "drive_hours": 1.4,
    "id": "36666235",
    "name": "Luxury Cottage in Downtown Calistoga - Accessible",
    "title": "Cottage in Calistoga",
-   "description": "Cozy Calistoga retreat with a private jacuzzi, a fireplace, and breakfast",
+   "description": "Fireplace and soaking tub in Calistoga",
    "link": "https://www.airbnb.com/rooms/36666235",
    "rating": 4.95,
    "reviews": 173,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-36666235/original/0ca51670-579c-4ee8-a0d1-1233e1a5e8c5.jpeg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-36666235/original/120c889b-21b7-4cb7-b917-61c72743e5ad.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 394,
-      "value_score": 27,
-      "price_vs_area_pct": 24,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 24,
+      "price_vs_area_pct": 30,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 360,
-      "value_score": 34,
-      "price_vs_area_pct": 7,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09",
+      "value_score": 24,
+      "price_vs_area_pct": 6,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
       "discount_pct": 9,
       "deal": false
      }
     }
-   }
+   },
+   "lat": 38.5835,
+   "lon": -122.57784
   },
   "894117353551383038": {
    "drive_hours": 1.0,
@@ -5791,36 +5948,38 @@
    "id": "21078473",
    "name": "Redwood Retreat Calistoga Private Quiet on a Creek",
    "title": "Guesthouse in Santa Rosa",
-   "description": "Creekside retreat with a private deck, fireplace, and BBQ",
+   "description": "Creekside retreat among the redwoods",
    "link": "https://www.airbnb.com/rooms/21078473",
    "rating": 4.93,
    "reviews": 393,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-21078473/original/b7573032-4d7d-4dad-811d-ca8485e13237.jpeg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-21078473/original/41304af7-75c0-4de1-b729-9752419b6727.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 253,
-      "value_score": 38,
-      "price_vs_area_pct": -20,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 44,
+      "price_vs_area_pct": -16,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 253,
-      "value_score": 51,
-      "price_vs_area_pct": -25,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09",
+      "value_score": 38,
+      "price_vs_area_pct": -26,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
       "discount_pct": 0,
       "deal": false
      }
     }
-   }
+   },
+   "lat": 38.53825,
+   "lon": -122.64238
   },
   "16883569": {
    "drive_hours": 0.9,
@@ -5953,7 +6112,7 @@
    "id": "19247584",
    "name": "Sonoma Garden Retreat with hot tub, fire pit",
    "title": "Guest suite in Sonoma",
-   "description": "Sonoma garden retreat with a hot tub",
+   "description": "Hot tub and fire pit in wine country",
    "link": "https://www.airbnb.com/rooms/19247584",
    "rating": 4.99,
    "reviews": 484,
@@ -5961,35 +6120,46 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/d5b8aaa6-7c95-4255-9f77-79165aa83ae7.jpg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 322,
-      "value_score": 61,
-      "price_vs_area_pct": 2,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 256,
+      "value_score": 71,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 256,
+      "value_score": 69,
+      "price_vs_area_pct": -2,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
      }
     }
-   }
+   },
+   "lat": 38.31978,
+   "lon": -122.4827
   },
   "49462959": {
    "drive_hours": 0.9,
    "id": "49462959",
    "name": "A Private Guesthouse Studio - The Owl",
    "title": "Apartment in Napa",
-   "description": "Peaceful Napa studio with breakfast",
+   "description": "Peaceful standalone studio near downtown Napa",
    "link": "https://www.airbnb.com/rooms/49462959",
    "rating": 4.98,
-   "reviews": 568,
+   "reviews": 569,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-49462959/original/6319aeb5-49b4-476c-a719-7cfddba782cb.jpeg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/b5c0bca6-258a-468a-a0ff-8c862477ae9a.jpg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -5998,9 +6168,18 @@
       "price_vs_area_pct": -5,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 275,
+      "value_score": 69,
+      "price_vs_area_pct": -19,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.30564,
+   "lon": -122.29661
   },
   "15860687": {
    "drive_hours": 1.2,
@@ -6088,16 +6267,16 @@
    "id": "8842811",
    "name": "Vineyard Farmhouse w/ Pool & Mt. Helena Views",
    "title": "Home in Calistoga",
-   "description": "New pool, fire pit, and Mt. Helena views",
+   "description": "Vineyard farmhouse with pool and Mt. Helena views",
    "link": "https://www.airbnb.com/rooms/8842811",
    "rating": 4.97,
-   "reviews": 404,
+   "reviews": 406,
    "guest_favorite": true,
    "bedrooms": 3,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-8842811/original/cf442a85-bd4b-45d1-b51e-73fa4377f806.jpeg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "group": {
      "planned": {
@@ -6107,8 +6286,19 @@
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
      }
+    },
+    "two": {
+     "last_minute": {
+      "nightly": 360,
+      "value_score": 38,
+      "price_vs_area_pct": 6,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
     }
-   }
+   },
+   "lat": 38.5853,
+   "lon": -122.6814
   },
   "1563303305432114945": {
    "drive_hours": 1.1,
@@ -6385,7 +6575,7 @@
    "id": "1757315363534466775",
    "name": "Park Avenue Suite | The Sonoma Collection",
    "title": "Guest suite in Sonoma",
-   "description": "Private suite with a canopy bed, office, and free parking",
+   "description": "Canopy bed in a wine-country suite",
    "link": "https://www.airbnb.com/rooms/1757315363534466775",
    "rating": 5.0,
    "reviews": 13,
@@ -6393,19 +6583,21 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1757315363534466775/original/0e64ec51-3e86-49db-91d1-564926c3a917.png",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 196,
-      "value_score": 97,
-      "price_vs_area_pct": -42,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 198,
+      "value_score": 78,
+      "price_vs_area_pct": -24,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.3237,
+   "lon": -122.48277
   },
   "1747356879535729817": {
    "drive_hours": 0.9,
@@ -6439,54 +6631,58 @@
    "id": "624013379986002782",
    "name": "Wood Burning Fireplace, Patio, 10 Min to Downtown",
    "title": "Condo in Napa",
-   "description": "Cozy Silverado cottage with a wood-burning fireplace & porch",
+   "description": "Wood-burning fireplace near downtown Napa",
    "link": "https://www.airbnb.com/rooms/624013379986002782",
    "rating": 4.99,
-   "reviews": 180,
+   "reviews": 181,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-624013379986002782/original/05299ce9-4ceb-460b-b7bc-5a76a5aabaa2.jpeg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-624013379986002782/original/194371d5-2292-4b44-beb6-f74e219ba6b8.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 304,
-      "value_score": 69,
-      "price_vs_area_pct": -10,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 285,
+      "value_score": 73,
+      "price_vs_area_pct": -16,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.34764,
+   "lon": -122.26594
   },
   "19329039": {
    "drive_hours": 1.2,
    "id": "19329039",
    "name": "One Bedroom Wine Country Getaway",
    "title": "Guest suite in St. Helena",
-   "description": "Light-filled 1930s suite with a private balcony & free parking",
+   "description": "Walk to downtown St. Helena wineries",
    "link": "https://www.airbnb.com/rooms/19329039",
    "rating": 4.91,
    "reviews": 381,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/0fe9079a-d570-45f3-bcc2-987dae64a20d.jpg",
-   "area": "Napa Valley",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/dc867c6f-51ff-4289-85f8-82f2b7974300.jpg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 316,
-      "value_score": 22,
-      "price_vs_area_pct": -6,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "value_score": 3,
+      "price_vs_area_pct": -7,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 38.49836,
+   "lon": -122.47184
   },
   "1050787419155215838": {
    "drive_hours": 1.8,
@@ -6520,7 +6716,7 @@
    "id": "546293295763969767",
    "name": "Redwood Cottage & Hot Tub",
    "title": "Guest suite in Felton",
-   "description": "Redwood cottage with a private hot tub",
+   "description": "Redwood retreat with a private hot tub",
    "link": "https://www.airbnb.com/rooms/546293295763969767",
    "rating": 4.96,
    "reviews": 351,
@@ -6528,16 +6724,16 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-546293295763969767/original/d04952fd-244b-492f-b7b4-a1722c17cc45.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 259,
-      "value_score": 49,
-      "price_vs_area_pct": -4,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 64,
+      "price_vs_area_pct": -23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 241,
@@ -6549,7 +6745,9 @@
       "deal": false
      }
     }
-   }
+   },
+   "lat": 37.10805,
+   "lon": -122.05162
   },
   "644284847130427202": {
    "drive_hours": 1.0,
@@ -6583,27 +6781,29 @@
    "id": "1412726544757913872",
    "name": "Eclectic Escape",
    "title": "Cabin in Bonny Doon",
-   "description": "Forest views, with a private deck, piano, hammock, & EV charger",
+   "description": "Redwood cabin with lofts and a kayak",
    "link": "https://www.airbnb.com/rooms/1412726544757913872",
    "rating": 4.98,
-   "reviews": 170,
+   "reviews": 172,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 5,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1412726544757913872/original/3231c746-cf04-4c99-9eb8-49e92ce3d3f5.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 340,
-      "value_score": 42,
-      "price_vs_area_pct": 26,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 352,
+      "value_score": 50,
+      "price_vs_area_pct": 5,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.0781,
+   "lon": -122.1352
   },
   "16005532": {
    "drive_hours": 1.2,
@@ -6691,27 +6891,29 @@
    "id": "43303234",
    "name": "Sanctuary in Sierra Azul Open Space Preserve",
    "title": "Guesthouse in Los Gatos",
-   "description": "Secluded retreat with a private hot tub & Bay Area views",
+   "description": "Mountain retreat with a private hot tub",
    "link": "https://www.airbnb.com/rooms/43303234",
    "rating": 4.99,
-   "reviews": 631,
+   "reviews": 632,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-43303234/original/0c4290a5-f477-4b50-8f4a-2a948ce0d66e.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 372,
-      "value_score": 43,
-      "price_vs_area_pct": 38,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 368,
+      "value_score": 51,
+      "price_vs_area_pct": 10,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.18774,
+   "lon": -121.8906
   },
   "926041884142029555": {
    "drive_hours": 1.3,
@@ -6754,27 +6956,29 @@
    "id": "1103668302884009248",
    "name": "Coastal Redwood Cabin | Hot tub | Private Creek",
    "title": "Cabin in Soquel",
-   "description": "Cozy redwood cabin with a private creek and hot tub",
+   "description": "Redwood cabin with a hot tub and creek",
    "link": "https://www.airbnb.com/rooms/1103668302884009248",
    "rating": 4.99,
-   "reviews": 267,
+   "reviews": 268,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1103668302884009248/original/07a3e2ef-e189-4d8d-802c-545ab2aebd2a.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 358,
-      "value_score": 45,
-      "price_vs_area_pct": 32,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 342,
+      "value_score": 55,
+      "price_vs_area_pct": 2,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.056,
+   "lon": -121.94083
   },
   "706073645994549492": {
    "drive_hours": 0.8,
@@ -6835,7 +7039,7 @@
    "id": "1244269031330860269",
    "name": "Lovely Home in the Redwoods",
    "title": "Home in Felton",
-   "description": "Acre of redwoods with a large deck",
+   "description": "A secluded acre of redwoods, with a large deck, a private balcony, and free parking",
    "link": "https://www.airbnb.com/rooms/1244269031330860269",
    "rating": 4.95,
    "reviews": 114,
@@ -6843,8 +7047,8 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1244269031330860269/original/8695c187-6dd7-4e34-8eca-8d1114c5eb21.jpeg",
-   "area": "Santa Cruz Mountains",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
@@ -6853,36 +7057,47 @@
       "price_vs_area_pct": 1,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 280,
+      "value_score": 61,
+      "price_vs_area_pct": -3,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.11121,
+   "lon": -122.04613
   },
   "4803817": {
    "drive_hours": 1.3,
    "id": "4803817",
    "name": "Redwood Retreat",
    "title": "Guest suite in Felton",
-   "description": "Redwood retreat with a private outdoor Jacuzzi and sauna",
+   "description": "Redwood retreat with a private Jacuzzi",
    "link": "https://www.airbnb.com/rooms/4803817",
    "rating": 4.93,
-   "reviews": 895,
+   "reviews": 896,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/61558549/11c74a03_original.jpg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 275,
-      "value_score": 24,
-      "price_vs_area_pct": 2,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 52,
+      "price_vs_area_pct": -18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.04027,
+   "lon": -122.0778
   },
   "19678340": {
    "drive_hours": 0.8,
@@ -7924,27 +8139,29 @@
    "id": "47584829",
    "name": "Newly Built Studio, 2000 FT Elevation with Jacuzzi",
    "title": "Guesthouse in Saratoga",
-   "description": "Newly built at 2000 ft, with a jacuzzi and private backyard",
+   "description": "Newly built at 2000 ft elevation, with a jacuzzi, a private backyard, and views",
    "link": "https://www.airbnb.com/rooms/47584829",
    "rating": 4.91,
-   "reviews": 205,
+   "reviews": 206,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/a854829d-0aed-496f-8163-d429913a3f23.jpg",
-   "area": "Santa Cruz Mountains",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 292,
-      "value_score": 41,
-      "price_vs_area_pct": 5,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "value_score": 46,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 37.23981,
+   "lon": -122.04094
   },
   "1268431087893417917": {
    "drive_hours": 2.1,
@@ -8023,54 +8240,58 @@
    "id": "828144119140890498",
    "name": "Vintage Cottage - on vineyard + feat. on Netflix",
    "title": "Cottage in Paso Robles",
-   "description": "66-acre vineyard stay featured on Netflix, with a clawfoot tub and a gas fire pit",
+   "description": "Vineyard cottage featured on Netflix",
    "link": "https://www.airbnb.com/rooms/828144119140890498",
    "rating": 4.98,
-   "reviews": 359,
+   "reviews": 360,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-828144119140890498/original/238e548d-06c7-4079-a901-a338fba44da9.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 266,
-      "value_score": 61,
-      "price_vs_area_pct": -2,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 290,
+      "value_score": 63,
+      "price_vs_area_pct": -13,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 35.6641,
+   "lon": -120.7318
   },
   "41933863": {
    "drive_hours": 4.1,
    "id": "41933863",
    "name": "The Owl Box",
    "title": "Apartment in Cambria",
-   "description": "Newly remodeled with forest views, a private balcony, a fireplace, and beach access",
+   "description": "Forest views with a private entrance",
    "link": "https://www.airbnb.com/rooms/41933863",
    "rating": 5.0,
    "reviews": 406,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/589f7175-304a-4fa1-9e99-78c650d26f24.jpg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/62c297b9-0dc0-41e1-9032-5bf67c768733.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 275,
       "value_score": 72,
-      "price_vs_area_pct": 2,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": -18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 35.5531,
+   "lon": -121.0882
   },
   "994193232050361602": {
    "drive_hours": 4.5,
@@ -8130,64 +8351,68 @@
    "drive_hours": 1.7,
    "id": "6213348",
    "name": "Sunset Cottage\nVacation rental permit #111394",
-   "title": "Home in La Selva Beach",
-   "description": "Oceanfront with views to Monterey",
+   "title": "Home in Watsonville",
+   "description": "Oceanfront with sweeping views, a private balcony, beach access, and a BBQ area",
    "link": "https://www.airbnb.com/rooms/6213348",
    "rating": 4.96,
-   "reviews": 778,
+   "reviews": 779,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/77449220/241090ff_original.jpg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 359,
-      "value_score": 24,
-      "price_vs_area_pct": 33,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 44,
+      "price_vs_area_pct": 7,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      },
      "last_minute": {
       "nightly": 359,
-      "value_score": 37,
-      "price_vs_area_pct": 25,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09",
+      "value_score": 46,
+      "price_vs_area_pct": 24,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
       "discount_pct": 0,
       "deal": false
      }
     }
-   }
+   },
+   "lat": 36.89381,
+   "lon": -121.83635
   },
   "913808997191574752": {
    "drive_hours": 2.1,
    "id": "913808997191574752",
    "name": "Monterey Bay Hideaway",
    "title": "Guest suite in Seaside",
-   "description": "Cozy hideaway with a private balcony, beach access, an EV charger, and free parking",
+   "description": "Private patio and entrance near the beach",
    "link": "https://www.airbnb.com/rooms/913808997191574752",
    "rating": 4.91,
-   "reviews": 508,
+   "reviews": 513,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-913808997191574752/original/54b41efc-c4e8-435d-be9d-0710d1159717.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "area": "Carmel",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 171,
-      "value_score": 46,
-      "price_vs_area_pct": -37,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 192,
+      "value_score": 72,
+      "price_vs_area_pct": -38,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 36.60242,
+   "lon": -121.83824
   },
   "36815507": {
    "drive_hours": 4.5,
@@ -8788,54 +9013,67 @@
    "id": "1494328362785571301",
    "name": "Seascape OceanView Condo - Heated pool and Jacuzzi",
    "title": "Condo in Aptos",
-   "description": "Ocean-view condo with pool near beach",
+   "description": "Ocean views with a heated pool, a hot tub, beach access, and free parking",
    "link": "https://www.airbnb.com/rooms/1494328362785571301",
-   "rating": 4.88,
-   "reviews": 73,
+   "rating": 4.87,
+   "reviews": 75,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1494328362785571301/original/9389b4a9-7e0a-49df-8c0c-b7e6e18c07e4.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1494328362785571301/original/77b201a3-15eb-4795-93f9-d4e51a489abb.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 284,
-      "value_score": 32,
+      "nightly": 287,
+      "value_score": 37,
       "price_vs_area_pct": -1,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 36.95039,
+   "lon": -121.87758
   },
   "41531125": {
    "drive_hours": 2.3,
    "id": "41531125",
    "name": "The Great Escape - Luxury along The Carmel River… ",
    "title": "Guesthouse in Carmel Valley Village",
-   "description": "Mountain views from a private deck",
+   "description": "Spacious 1,000 sq. ft. suite with a private deck, mountain views, and free parking",
    "link": "https://www.airbnb.com/rooms/41531125",
    "rating": 4.88,
    "reviews": 238,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-41531125/original/c79e5245-ec70-4175-92cc-8c215876ed64.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-41531125/original/f000b1ae-9172-4490-bb67-94fe032112dc.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 292,
-      "value_score": 26,
-      "price_vs_area_pct": 1,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 265,
+      "value_score": 44,
+      "price_vs_area_pct": -8,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 5,
+      "deal": false
+     },
+     "planned": {
+      "nightly": 278,
+      "value_score": 41,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 36.47771,
+   "lon": -121.73614
   },
   "18979093": {
    "drive_hours": 4.9,
@@ -8869,27 +9107,29 @@
    "id": "35482588",
    "name": "Coastal Cottage #A",
    "title": "Cottage in Sand City",
-   "description": "Art-filled cottage near Monterey’s beaches",
+   "description": "Artist-decorated cottage with beach access, free parking, and a private entrance",
    "link": "https://www.airbnb.com/rooms/35482588",
    "rating": 4.89,
    "reviews": 471,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-35482588/original/baeb8d70-1ee6-42d9-be9c-d3db39f70bff.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/de12d38f-4b33-4595-b8a1-931eac2ad0ac.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 228,
-      "value_score": 49,
+      "value_score": 59,
       "price_vs_area_pct": -21,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 36.60983,
+   "lon": -121.85217
   },
   "632788393406348125": {
    "drive_hours": 2.1,
@@ -8950,27 +9190,29 @@
    "id": "1639509557068497253",
    "name": "Pristine Seascape Studio | Seasonal Boutique Decor",
    "title": "Condo in Aptos",
-   "description": "Gas fireplace and balcony near the beach",
+   "description": "Monterey Bay views, with a private balcony, a gas fireplace, and a hot tub",
    "link": "https://www.airbnb.com/rooms/1639509557068497253",
    "rating": 4.96,
    "reviews": 52,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1639509557068497253/original/37cb5798-25d4-4195-a28c-acccc5fc90ba.jpeg",
-   "area": "Big Sur and Carmel",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1639509557068497253/original/8b32aed1-c328-42ec-a320-0845c4ab535c.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 278,
-      "value_score": 56,
+      "nightly": 281,
+      "value_score": 61,
       "price_vs_area_pct": -3,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
      }
     }
-   }
+   },
+   "lat": 36.94887,
+   "lon": -121.87804
   },
   "48883452": {
    "drive_hours": 4.0,
@@ -12925,25 +13167,25 @@
    "lon": -123.52966,
    "id": "45828719",
    "name": "Elsewhere - Dreamy getaway in the Redwoods",
-   "title": "Elsewhere - Dreamy getaway in the Redwoods",
+   "title": "Cabin in Gualala",
    "description": "Redwood cabin with 3 decks and a fireplace",
    "link": "https://www.airbnb.com/rooms/45828719",
    "rating": 5.0,
-   "reviews": 0,
+   "reviews": 326,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-45828719/original/b6a3712a-9d40-48b3-bc79-1baac1eb7a88.jpeg",
-   "area": "Sea Ranch and Gualala",
-   "seen": "2026-12-10",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 375,
-      "value_score": 35,
-      "price_vs_area_pct": 15,
+      "nightly": 355,
+      "value_score": 58,
+      "price_vs_area_pct": 25,
       "check_in": "2026-12-18",
-      "checked": "2026-12-10"
+      "checked": "2026-12-16"
      }
     }
    }
@@ -13261,18 +13503,18 @@
    "lat": 38.451,
    "lon": -123.1144,
    "id": "1726506587636078257",
-   "name": "2BR Retreat w/ Projector & River Views",
-   "title": "2BR Retreat w/ Projector & River Views",
-   "description": "Sea and river views, with a clawfoot tub",
+   "name": "Sonoma Coast Cottage w/ Patio & Mountain Views",
+   "title": "Home in Jenner",
+   "description": "On the Russian River, with a fire pit",
    "link": "https://www.airbnb.com/rooms/1726506587636078257",
    "rating": 5.0,
-   "reviews": 0,
+   "reviews": 14,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1726506587636078257/original/df3330d0-2f7a-4738-9fed-99c9df66f4ba.jpeg",
-   "area": "Jenner and Bodega Bay",
-   "seen": "2026-12-10",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
    "by_group": {
     "two": {
      "last_minute": {
@@ -13281,6 +13523,13 @@
       "price_vs_area_pct": 16,
       "check_in": "2026-12-18",
       "checked": "2026-12-10"
+     },
+     "planned": {
+      "nightly": 386,
+      "value_score": 40,
+      "price_vs_area_pct": 34,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
      }
     }
    }
@@ -14726,6 +14975,3320 @@
      }
     }
    }
+  },
+  "773270869692346460": {
+   "drive_hours": 2.3,
+   "lat": 36.49055,
+   "lon": -121.74042,
+   "id": "773270869692346460",
+   "name": "Carmel Valley Village Vineyard Retreat",
+   "title": "Home in Carmel Valley Village",
+   "description": "Private hot tub, vineyard, and fire pit",
+   "link": "https://www.airbnb.com/rooms/773270869692346460",
+   "rating": 4.9,
+   "reviews": 118,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-773270869692346460/original/bf4a23b8-da40-4705-82a6-51164f12bdad.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 395,
+      "value_score": 22,
+      "price_vs_area_pct": 18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "50683371": {
+   "drive_hours": 2.2,
+   "lat": 36.54232,
+   "lon": -121.76334,
+   "id": "50683371",
+   "name": "Perfect Hideaway in Carmel Valley Hills",
+   "title": "Home in Carmel Valley Village",
+   "description": "Jetted tub, fireplace, and private deck",
+   "link": "https://www.airbnb.com/rooms/50683371",
+   "rating": 4.99,
+   "reviews": 418,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-50683371/original/36697cc6-9197-4fda-b81f-db698069267f.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 332,
+      "value_score": 57,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1244161": {
+   "drive_hours": 2.1,
+   "lat": 36.55805,
+   "lon": -121.91114,
+   "id": "1244161",
+   "name": "The Cottage Room in Carmel",
+   "title": "Guest suite in Carmel",
+   "description": "1927 French Normandy suite with a private entrance, a cast-iron tub, free parking",
+   "link": "https://www.airbnb.com/rooms/1244161",
+   "rating": 4.89,
+   "reviews": 659,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1244161/original/f23e00a8-823a-4de9-a6fe-a0fbeab2c217.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 359,
+      "value_score": 28,
+      "price_vs_area_pct": 15,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 359,
+      "value_score": 22,
+      "price_vs_area_pct": 24,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "7577328": {
+   "drive_hours": 1.5,
+   "lat": 36.9601,
+   "lon": -121.89044,
+   "id": "7577328",
+   "name": "The Cottage Getaway by the Sea",
+   "title": "Guesthouse in Aptos",
+   "description": "Cliffside cottage with 180° bay views",
+   "link": "https://www.airbnb.com/rooms/7577328",
+   "rating": 4.82,
+   "reviews": 881,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/0f8ac613-2619-481b-9c12-a471abfcdf0b.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 350,
+      "value_score": 4,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "68238": {
+   "drive_hours": 2.1,
+   "lat": 36.56642,
+   "lon": -121.92053,
+   "id": "68238",
+   "name": "Carmel Rustic Cabin Like a Treehouse + Dog",
+   "title": "Guesthouse in Carmel",
+   "description": "Rustic treehouse cabin in the woods",
+   "link": "https://www.airbnb.com/rooms/68238",
+   "rating": 4.8,
+   "reviews": 1739,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NjgyMzg%3D/original/649b203f-7d79-4e0e-aebe-d1df6f48b87d.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 290,
+      "value_score": 10,
+      "price_vs_area_pct": -13,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "16987511": {
+   "drive_hours": 2.1,
+   "lat": 36.55653,
+   "lon": -121.91108,
+   "id": "16987511",
+   "name": "Elegant Carmel Cottage",
+   "title": "Home in Carmel-by-the-Sea",
+   "description": "Oak-shaded deck on Ocean Ave",
+   "link": "https://www.airbnb.com/rooms/16987511",
+   "rating": 4.92,
+   "reviews": 508,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/79fa5b50-59a2-4942-b116-39ef76e5432a.jpg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 367,
+      "value_score": 36,
+      "price_vs_area_pct": 18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "7025081": {
+   "drive_hours": 2.2,
+   "lat": 36.5407,
+   "lon": -121.91207,
+   "id": "7025081",
+   "name": "Charming eco-friendly guest suite near the beach!",
+   "title": "Guest suite in Carmel-by-the-Sea",
+   "description": "Eco-friendly suite with EV charger near beach",
+   "link": "https://www.airbnb.com/rooms/7025081",
+   "rating": 4.93,
+   "reviews": 222,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-7025081/original/5abfc8a6-a4db-4bb7-b15e-492f06f46c3f.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 270,
+      "value_score": 57,
+      "price_vs_area_pct": -13,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "24770720": {
+   "drive_hours": 2.1,
+   "lat": 36.61189,
+   "lon": -121.90084,
+   "id": "24770720",
+   "name": "Mildred's Super King Suite",
+   "title": "Guesthouse in Monterey",
+   "description": "1904 Victorian penthouse with ocean views",
+   "link": "https://www.airbnb.com/rooms/24770720",
+   "rating": 4.95,
+   "reviews": 80,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-24770720/original/c01f03b5-48ee-4030-8259-e9c947559a0d.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 239,
+      "value_score": 69,
+      "price_vs_area_pct": -23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "14093484": {
+   "drive_hours": 2.4,
+   "lat": 36.4619,
+   "lon": -121.70414,
+   "id": "14093484",
+   "name": "Farm Stay in Carmel Valley",
+   "title": "Farm stay in Carmel Valley Village",
+   "description": "Farm stay with alpacas and a fire pit",
+   "link": "https://www.airbnb.com/rooms/14093484",
+   "rating": 4.99,
+   "reviews": 626,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-14093484/original/d3074aab-304d-4531-8c88-427a8fff7e14.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 394,
+      "value_score": 46,
+      "price_vs_area_pct": 18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "44340322": {
+   "drive_hours": 2.3,
+   "lat": 36.49,
+   "lon": -121.7452,
+   "id": "44340322",
+   "name": "Romantic Carmel Valley Casita & Hot Tub! Tax Incld",
+   "title": "Guesthouse in Carmel Valley Village",
+   "description": "Romantic 1-acre casita with a private hot tub, hill views, and a private deck",
+   "link": "https://www.airbnb.com/rooms/44340322",
+   "rating": 4.82,
+   "reviews": 241,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-44340322/original/5c3a3c6d-b459-444d-86a3-fcbca49289ff.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 366,
+      "value_score": 4,
+      "price_vs_area_pct": 9,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 386,
+      "value_score": 0,
+      "price_vs_area_pct": 33,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": -5,
+      "deal": false
+     }
+    }
+   }
+  },
+  "26304481": {
+   "drive_hours": 2.1,
+   "lat": 36.67051,
+   "lon": -121.66079,
+   "id": "26304481",
+   "name": "La Casita de Fuerte.",
+   "title": "Guesthouse in Salinas",
+   "description": "Brand new, cozy, and sunny with privacy",
+   "link": "https://www.airbnb.com/rooms/26304481",
+   "rating": 4.98,
+   "reviews": 653,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-26304481/original/fa4377c3-0a6e-44d0-b471-4add42077e9a.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 126,
+      "value_score": 100,
+      "price_vs_area_pct": -62,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "28360190": {
+   "drive_hours": 2.1,
+   "lat": 36.60977,
+   "lon": -121.85368,
+   "id": "28360190",
+   "name": "Coastal Cottage #C",
+   "title": "Cottage in Sand City",
+   "description": "In Sand City’s Westend art community",
+   "link": "https://www.airbnb.com/rooms/28360190",
+   "rating": 4.91,
+   "reviews": 543,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-28360190/original/e15ed9c0-554a-44f5-86c3-0f381bac978f.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 252,
+      "value_score": 56,
+      "price_vs_area_pct": -19,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "11755619": {
+   "drive_hours": 1.5,
+   "lat": 36.97669,
+   "lon": -121.88887,
+   "id": "11755619",
+   "name": "El Nido; a Peaceful, Relaxing, Restorative Retreat",
+   "title": "Guest suite in Aptos",
+   "description": "Private retreat with bird sanctuary views, a porch, and free parking",
+   "link": "https://www.airbnb.com/rooms/11755619",
+   "rating": 4.98,
+   "reviews": 524,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/712a2f6a-d53d-472b-944e-70840907b01b.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 210,
+      "value_score": 88,
+      "price_vs_area_pct": -32,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 188,
+      "value_score": 100,
+      "price_vs_area_pct": -35,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 10,
+      "deal": false
+     }
+    }
+   }
+  },
+  "21983402": {
+   "drive_hours": 1.5,
+   "lat": 36.95787,
+   "lon": -121.8742,
+   "id": "21983402",
+   "name": "Gorgeous private suite, walk to beach.",
+   "title": "Guest suite in Aptos",
+   "description": "Hot tub and fire pit near the beach",
+   "link": "https://www.airbnb.com/rooms/21983402",
+   "rating": 4.97,
+   "reviews": 314,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-21983402/original/50b4464b-2260-4e94-8f15-f90050ba44d8.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 286,
+      "value_score": 66,
+      "price_vs_area_pct": -8,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "904538594277641394": {
+   "drive_hours": 2.1,
+   "lat": 36.6062,
+   "lon": -121.8367,
+   "id": "904538594277641394",
+   "name": "The Seaside Cottage",
+   "title": "Home in Seaside",
+   "description": "Handcrafted kitchen and a clawfoot tub",
+   "link": "https://www.airbnb.com/rooms/904538594277641394",
+   "rating": 4.98,
+   "reviews": 134,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-904538594277641394/original/8e8cb8d1-77cc-43d2-9720-6b8b5b99bc66.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 389,
+      "value_score": 48,
+      "price_vs_area_pct": 25,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1454725508462245771": {
+   "drive_hours": 2.1,
+   "lat": 36.59974,
+   "lon": -121.83498,
+   "id": "1454725508462245771",
+   "name": "HOT TUB! Exclusive+Private Entrance & Patio Heater",
+   "title": "Place to stay in Seaside",
+   "description": "Cozy coastal retreat with a private hot tub, a private entrance, and free parking",
+   "link": "https://www.airbnb.com/rooms/1454725508462245771",
+   "rating": 4.92,
+   "reviews": 79,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1454725508462245771/original/74d0157d-dbc7-428f-be94-a136f32aa073.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 164,
+      "value_score": 96,
+      "price_vs_area_pct": -43,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "2487096": {
+   "drive_hours": 2.1,
+   "lat": 36.5589,
+   "lon": -121.9124,
+   "id": "2487096",
+   "name": "Your Carmel Destination Retreat, 1/4 Mile To Town",
+   "title": "Guest suite in Carmel",
+   "description": "Private stone patio with garden views, a private entrance, and free parking",
+   "link": "https://www.airbnb.com/rooms/2487096",
+   "rating": 4.97,
+   "reviews": 641,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-2487096/original/42eb9ca5-6333-4439-b5f7-c1d57c1ca42e.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 375,
+      "value_score": 54,
+      "price_vs_area_pct": 17,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1127547418960078720": {
+   "drive_hours": 1.7,
+   "lat": 36.8726,
+   "lon": -121.8197,
+   "id": "1127547418960078720",
+   "name": "Watsonville Condo w/ Ocean Views & Beach Access",
+   "title": "Condo in Watsonville",
+   "description": "Panoramic ocean views, with private beach access, a balcony, and a fireplace",
+   "link": "https://www.airbnb.com/rooms/1127547418960078720",
+   "rating": 4.89,
+   "reviews": 56,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1127547418960078720/original/2f3991c7-54f8-44d8-aa2c-3644c3d68753.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 293,
+      "value_score": 41,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "2710237": {
+   "drive_hours": 2.2,
+   "lat": 36.54188,
+   "lon": -121.91565,
+   "id": "2710237",
+   "name": "Private Suite Near Carmel Beach",
+   "title": "Guest suite in Carmel",
+   "description": "Private suite with an EV charger, workspace, and free parking",
+   "link": "https://www.airbnb.com/rooms/2710237",
+   "rating": 4.88,
+   "reviews": 862,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-2710237/original/7130ca2c-6d5e-472b-baa5-b9a88fd1d9ba.jpg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 288,
+      "value_score": 33,
+      "price_vs_area_pct": -10,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "34780324": {
+   "drive_hours": 1.3,
+   "lat": 37.02856,
+   "lon": -122.07369,
+   "id": "34780324",
+   "name": "Mid-Century Cabin • Redwood Canopy Deck Views",
+   "title": "Home in Felton",
+   "description": "Mid-Century Modern retreat with 2 decks, redwood views, and 2 fireplaces",
+   "link": "https://www.airbnb.com/rooms/34780324",
+   "rating": 5.0,
+   "reviews": 8,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-34780324/original/6eaf03e1-4ba9-46b2-bedb-a45ac37a7a8e.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 352,
+      "value_score": 40,
+      "price_vs_area_pct": 22,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1025604649934814205": {
+   "drive_hours": 2.0,
+   "lat": 36.62458,
+   "lon": -121.92187,
+   "id": "1025604649934814205",
+   "name": "A Tiny House - Two Blocks to the Beach!",
+   "title": "Tiny home in Pacific Grove",
+   "description": "2 blocks to the beach, with a patio, BBQ, fire pit, parking",
+   "link": "https://www.airbnb.com/rooms/1025604649934814205",
+   "rating": 4.95,
+   "reviews": 58,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1025604649934814205/original/698101b1-c9e0-4d04-9709-6abc272501fa.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 366,
+      "value_score": 44,
+      "price_vs_area_pct": 14,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "6676809": {
+   "drive_hours": 1.7,
+   "lat": 36.8736,
+   "lon": -121.8235,
+   "id": "6676809",
+   "name": "Your Coastal Sanctuary - Far from the Craziness",
+   "title": "Condo in Watsonville",
+   "description": "Oceanfront with a private deck and sweeping bay views",
+   "link": "https://www.airbnb.com/rooms/6676809",
+   "rating": 4.94,
+   "reviews": 515,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-6676809/original/963a0868-bc3c-41f6-bb27-8c5c81068d0e.png",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 398,
+      "value_score": 37,
+      "price_vs_area_pct": 24,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "48773940": {
+   "drive_hours": 2.3,
+   "lat": 36.51447,
+   "lon": -121.7759,
+   "id": "48773940",
+   "name": "Peaceful Farm Stay~Families Welcome~ Scenic Views",
+   "title": "Farm stay in Carmel Valley Village",
+   "description": "12-acre Carmel River homestead with a private balcony, a fire pit, and an EV charger",
+   "link": "https://www.airbnb.com/rooms/48773940",
+   "rating": 4.99,
+   "reviews": 246,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 5,
+   "image": "https://a0.muscache.com/im/pictures/c9163227-bee9-4468-8e49-73fafd02f77e.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 354,
+      "value_score": 55,
+      "price_vs_area_pct": 22,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1604028826620099598": {
+   "drive_hours": 2.1,
+   "lat": 36.60475,
+   "lon": -121.84684,
+   "id": "1604028826620099598",
+   "name": "A Groovy 420 Friendly Apartment",
+   "title": "Apartment in Seaside",
+   "description": "Newly renovated, with stunning sunset views and free parking",
+   "link": "https://www.airbnb.com/rooms/1604028826620099598",
+   "rating": 4.95,
+   "reviews": 37,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1604028826620099598/original/a1f150f4-92ec-45af-93df-acce4823aad6.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 214,
+      "value_score": 81,
+      "price_vs_area_pct": -33,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1639589267468462385": {
+   "drive_hours": 1.7,
+   "lat": 36.89718,
+   "lon": -121.83664,
+   "id": "1639589267468462385",
+   "name": "A Coastal Retreat - 2B/2B Pajaro Dunes Condo",
+   "title": "Condo in Santa Cruz County",
+   "description": "Beachfront with a partial ocean view, private deck, and BBQ",
+   "link": "https://www.airbnb.com/rooms/1639589267468462385",
+   "rating": 4.92,
+   "reviews": 37,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1639589267468462385/original/a468523b-ea16-4127-bf46-9cd75d84d376.jpeg",
+   "area": "Carmel",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 350,
+      "value_score": 38,
+      "price_vs_area_pct": 9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "887058949362972734": {
+   "drive_hours": 1.3,
+   "lat": 37.08639,
+   "lon": -121.96058,
+   "id": "887058949362972734",
+   "name": "Creekside Green Cabin",
+   "title": "Cabin in Scotts Valley",
+   "description": "Creekside cabin with a private balcony",
+   "link": "https://www.airbnb.com/rooms/887058949362972734",
+   "rating": 4.95,
+   "reviews": 185,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/aa014714-4b66-496c-844a-f8b99c3345e1.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 338,
+      "value_score": 44,
+      "price_vs_area_pct": 1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1194095": {
+   "drive_hours": 4.1,
+   "lat": 35.5519,
+   "lon": -121.07989,
+   "id": "1194095",
+   "name": "Peaceful, private garden studio.",
+   "title": "Apartment in Cambria",
+   "description": "Craftsman studio with a private garden deck",
+   "link": "https://www.airbnb.com/rooms/1194095",
+   "rating": 4.94,
+   "reviews": 2058,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTE5NDA5NQ%3D%3D/original/ffd23b65-1f07-4e94-837c-c20609dc3d53.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 173,
+      "value_score": 84,
+      "price_vs_area_pct": -48,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1384974429821196273": {
+   "drive_hours": 1.1,
+   "lat": 37.14568,
+   "lon": -122.15732,
+   "id": "1384974429821196273",
+   "name": "Luxe Glamping Cabin Near Big Basin State Park",
+   "title": "Cabin in Boulder Creek",
+   "description": "Unique UK-imported glamping cabin",
+   "link": "https://www.airbnb.com/rooms/1384974429821196273",
+   "rating": 5.0,
+   "reviews": 37,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM4NDk3NDQyOTgyMTE5NjI3Mw==/original/59cc2ef0-6b97-4274-a62c-138f1eeeb53d.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 280,
+      "value_score": 65,
+      "price_vs_area_pct": -16,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "20270619": {
+   "drive_hours": 1.2,
+   "lat": 37.18671,
+   "lon": -121.89294,
+   "id": "20270619",
+   "name": "Cabana in Sierra Azul Open Space Preserve",
+   "title": "Guesthouse in Los Gatos",
+   "description": "Secluded at 1,700 ft, with a pool, a hot tub, and sweeping valley views",
+   "link": "https://www.airbnb.com/rooms/20270619",
+   "rating": 4.97,
+   "reviews": 1043,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-20270619/original/14b64bf3-3003-4097-a693-c21b113529b3.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 310,
+      "value_score": 61,
+      "price_vs_area_pct": 7,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "18672835": {
+   "drive_hours": 2.4,
+   "lat": 36.517,
+   "lon": -121.527,
+   "id": "18672835",
+   "name": "Barlocker's Rustling Oaks Ranch - The Cottage",
+   "title": "Cottage in Salinas",
+   "description": "Rustic ranch cottage with a whirlpool tub, a private balcony, and a fireplace",
+   "link": "https://www.airbnb.com/rooms/18672835",
+   "rating": 4.76,
+   "reviews": 234,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/3c055f43-4c85-432d-a989-7e46be207907.jpg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 246,
+      "value_score": 13,
+      "price_vs_area_pct": -15,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "746499831750329277": {
+   "drive_hours": 1.2,
+   "lat": 37.10946,
+   "lon": -122.10766,
+   "id": "746499831750329277",
+   "name": "Peaceful Sanctuary in the Redwoods",
+   "title": "Cottage in Brookdale",
+   "description": "Peaceful Redwood retreat with a private balcony, a fireplace, and a fire pit",
+   "link": "https://www.airbnb.com/rooms/746499831750329277",
+   "rating": 4.96,
+   "reviews": 138,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-746499831750329277/original/598c93b0-6c35-4277-90da-fe8fef5cc09f.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 300,
+      "value_score": 59,
+      "price_vs_area_pct": 4,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "3115923": {
+   "drive_hours": 2.3,
+   "lat": 36.48971,
+   "lon": -121.75097,
+   "id": "3115923",
+   "name": "2 BDR, Private Bath, Sitting Room Suite",
+   "title": "Apartment in Carmel Valley Village",
+   "description": "Secluded 2BR suite with a private entrance, a courtyard, and free parking",
+   "link": "https://www.airbnb.com/rooms/3115923",
+   "rating": 4.92,
+   "reviews": 337,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-3115923/original/9eaedf69-f5df-43c1-bf2f-67dbfdcae4d8.jpeg",
+   "area": "Big Sur",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 264,
+      "value_score": 57,
+      "price_vs_area_pct": -9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1519602526231835517": {
+   "drive_hours": 1.5,
+   "lat": 38.6173,
+   "lon": -122.8691,
+   "id": "1519602526231835517",
+   "name": "Curated Carriage House • Plaza • Wine Tasting",
+   "title": "Guesthouse in Healdsburg",
+   "description": "5-min walk to the Plaza, with a private garden & fire pit",
+   "link": "https://www.airbnb.com/rooms/1519602526231835517",
+   "rating": 5.0,
+   "reviews": 66,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTUxOTYwMjUyNjIzMTgzNTUxNw==/original/16682424-768b-4d98-8571-5f6940e1ca30.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 387,
+      "value_score": 50,
+      "price_vs_area_pct": 28,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "14088383": {
+   "drive_hours": 1.4,
+   "lat": 38.52446,
+   "lon": -122.86575,
+   "id": "14088383",
+   "name": "Gracianna Winery Vineyard Loft - Farm Stay",
+   "title": "Farm stay in Healdsburg",
+   "description": "Luxury vineyard loft with a private balcony, a full kitchen, and an EV charger",
+   "link": "https://www.airbnb.com/rooms/14088383",
+   "rating": 4.97,
+   "reviews": 740,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQwODgzODM=/original/8a7d7e11-f24a-4976-99ff-b56b25e3d6b2.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 278,
+      "value_score": 62,
+      "price_vs_area_pct": -8,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "885487700814051586": {
+   "drive_hours": 1.5,
+   "lat": 38.6219,
+   "lon": -122.8329,
+   "id": "885487700814051586",
+   "name": "Mediterranean Getaway with breakfast Healdsburg",
+   "title": "Guesthouse in Healdsburg",
+   "description": "Mediterranean patio with gourmet breakfast & river access",
+   "link": "https://www.airbnb.com/rooms/885487700814051586",
+   "rating": 4.95,
+   "reviews": 249,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-885487700814051586/original/5540f11b-2bd4-4644-89c3-f58341366cbc.png",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 198,
+      "value_score": 75,
+      "price_vs_area_pct": -34,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1564767315836636799": {
+   "drive_hours": 1.4,
+   "lat": 38.475,
+   "lon": -123.0034,
+   "id": "1564767315836636799",
+   "name": "Riverhaus | Sunny Boutique 1BR w/ Hot Tub",
+   "title": "Home in Monte Rio",
+   "description": "Private hot tub and fenced backyard",
+   "link": "https://www.airbnb.com/rooms/1564767315836636799",
+   "rating": 4.98,
+   "reviews": 46,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1564767315836636799/original/aa24f9f4-e957-4a24-b816-974069916422.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 340,
+      "value_score": 52,
+      "price_vs_area_pct": 18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "41598821": {
+   "drive_hours": 1.4,
+   "lat": 38.5047,
+   "lon": -122.91309,
+   "id": "41598821",
+   "name": "Nestled in Nature",
+   "title": "Cottage in Forestville",
+   "description": "Redwood retreat with a private jacuzzi",
+   "link": "https://www.airbnb.com/rooms/41598821",
+   "rating": 4.93,
+   "reviews": 507,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-41598821/original/100e8765-1a4c-4a6f-b7fc-ea711369bc7c.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 344,
+      "value_score": 24,
+      "price_vs_area_pct": 19,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "13789296": {
+   "drive_hours": 1.1,
+   "lat": 38.3602,
+   "lon": -122.872,
+   "id": "13789296",
+   "name": "Stunning Wood-Fire Sauna Cabin on Vineyard 340sqft",
+   "title": "Cottage in Sebastopol",
+   "description": "Wood-fire sauna retreat with a fire pit and heated floors",
+   "link": "https://www.airbnb.com/rooms/13789296",
+   "rating": 4.91,
+   "reviews": 498,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-13789296/original/e219bb61-4ae2-4b92-886c-95a90a228e76.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 391,
+      "value_score": 0,
+      "price_vs_area_pct": 29,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1735828672933445744": {
+   "drive_hours": 1.4,
+   "lat": 38.4767,
+   "lon": -123.02155,
+   "id": "1735828672933445744",
+   "name": "Hot Tub Hideaway near the Russian River",
+   "title": "Cabin in Monte Rio",
+   "description": "Hot tub, fireplace, and private deck",
+   "link": "https://www.airbnb.com/rooms/1735828672933445744",
+   "rating": 5.0,
+   "reviews": 5,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1735828672933445744/original/1fd06ac1-ebbc-45fc-867b-c9e653219c53.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 284,
+      "value_score": 60,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "6575126": {
+   "drive_hours": 1.5,
+   "lat": 38.60529,
+   "lon": -122.85185,
+   "id": "6575126",
+   "name": "Healdsburg Garden House",
+   "title": "Home in Healdsburg",
+   "description": "Vineyard views, with a covered redwood deck and gas grill",
+   "link": "https://www.airbnb.com/rooms/6575126",
+   "rating": 4.93,
+   "reviews": 665,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/c2ea9a70-04f0-4d06-8205-9891736c8f5c.jpg",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 234,
+      "value_score": 58,
+      "price_vs_area_pct": -26,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "892983724065433767": {
+   "drive_hours": 1.4,
+   "lat": 38.54791,
+   "lon": -122.87209,
+   "id": "892983724065433767",
+   "name": "Bucher Vineyard Studio",
+   "title": "Apartment in Healdsburg",
+   "description": "Renovated studio on a Pinot Noir vineyard",
+   "link": "https://www.airbnb.com/rooms/892983724065433767",
+   "rating": 4.99,
+   "reviews": 141,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-892983724065433767/original/ce942145-0fcc-4b8d-aade-02e80e18d054.jpeg",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 288,
+      "value_score": 77,
+      "price_vs_area_pct": -9,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 276,
+      "value_score": 76,
+      "price_vs_area_pct": -11,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 4,
+      "deal": false
+     }
+    }
+   }
+  },
+  "33591550": {
+   "drive_hours": 1.7,
+   "lat": 38.7115,
+   "lon": -122.90984,
+   "id": "33591550",
+   "name": "Country Carriage House in Downtown Geyserville",
+   "title": "Cottage in Geyserville",
+   "description": "1950s carriage house on 6 acres",
+   "link": "https://www.airbnb.com/rooms/33591550",
+   "rating": 4.99,
+   "reviews": 196,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-33591550/original/dfa6fc65-2fc2-4f99-83cc-6b5b20ff9835.jpg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 250,
+      "value_score": 84,
+      "price_vs_area_pct": -27,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1400052747676124922": {
+   "drive_hours": 1.2,
+   "lat": 38.39763,
+   "lon": -122.8299,
+   "id": "1400052747676124922",
+   "name": "The Wildflower Acre",
+   "title": "Home in Sebastopol",
+   "description": "Chic country acre near downtown Sebastopol",
+   "link": "https://www.airbnb.com/rooms/1400052747676124922",
+   "rating": 4.9,
+   "reviews": 77,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-1400052747676124922/original/34f7ac01-68b2-49ca-bbd9-9b52a5c5ec0f.jpg",
+   "area": "Healdsburg and Dry Creek",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 400,
+      "value_score": 5,
+      "price_vs_area_pct": 30,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "22103256": {
+   "drive_hours": 1.0,
+   "lat": 38.39396,
+   "lon": -122.55024,
+   "id": "22103256",
+   "name": "Unique Historic Getaway w/Hot Tub and Fireplace",
+   "title": "Cabin in Glen Ellen",
+   "description": "Historic redwood cabin with a hot tub",
+   "link": "https://www.airbnb.com/rooms/22103256",
+   "rating": 4.99,
+   "reviews": 277,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/565bdebb-15bc-4437-8e86-69737466b21b.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 309,
+      "value_score": 55,
+      "price_vs_area_pct": 19,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1941538": {
+   "drive_hours": 1.4,
+   "lat": 38.45226,
+   "lon": -123.11126,
+   "id": "1941538",
+   "name": "The Haven in Jenner - Private Pet Friendly Cabin",
+   "title": "Cabin in Jenner",
+   "description": "Hot tub and wraparound deck in Jenner",
+   "link": "https://www.airbnb.com/rooms/1941538",
+   "rating": 5.0,
+   "reviews": 47,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1941538/original/e4b1545a-644e-4cf3-aa0b-103b927bd6b8.png",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 396,
+      "value_score": 53,
+      "price_vs_area_pct": 18,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "447354": {
+   "drive_hours": 1.3,
+   "lat": 38.54231,
+   "lon": -122.6234,
+   "id": "447354",
+   "name": "Wine Country Mountain Home",
+   "title": "Cabin in Calistoga",
+   "description": "Secluded forest cabin with a private balcony, a garden, and a large kitchen",
+   "link": "https://www.airbnb.com/rooms/447354",
+   "rating": 4.89,
+   "reviews": 310,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-447354/original/01d2ba71-6229-4fb3-8142-2e762b163d61.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 220,
+      "value_score": 32,
+      "price_vs_area_pct": -27,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1489987270284830878": {
+   "drive_hours": 1.0,
+   "lat": 38.3914,
+   "lon": -122.4843,
+   "id": "1489987270284830878",
+   "name": "Cozy Napa Sonoma Airstream with Hot Tub",
+   "title": "Home in Glen Ellen",
+   "description": "27-acre estate with pool and hot tub",
+   "link": "https://www.airbnb.com/rooms/1489987270284830878",
+   "rating": 4.97,
+   "reviews": 71,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1489987270284830878/original/f81d9577-50bf-4a14-b9d3-ece9f681687f.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 368,
+      "value_score": 36,
+      "price_vs_area_pct": 28,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "46601630": {
+   "drive_hours": 1.0,
+   "lat": 38.37119,
+   "lon": -122.53423,
+   "id": "46601630",
+   "name": "Creekside Sonoma Cottage • Patio, Hot Tub & BBQ",
+   "title": "Home in Glen Ellen",
+   "description": "Waterfront hot tub, BBQ, and EV charger",
+   "link": "https://www.airbnb.com/rooms/46601630",
+   "rating": 4.92,
+   "reviews": 213,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-46601630/original/b0c9e025-1c57-49d5-985e-f656fc29e153.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 286,
+      "value_score": 24,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "6293144": {
+   "drive_hours": 1.0,
+   "lat": 38.3944,
+   "lon": -122.54935,
+   "id": "6293144",
+   "name": "Wine Country Cabin in the Woods",
+   "title": "Cabin in Glen Ellen",
+   "description": "Hot spa, gas fireplace, and private deck",
+   "link": "https://www.airbnb.com/rooms/6293144",
+   "rating": 4.98,
+   "reviews": 800,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/0177e7a5-28d4-4b89-9921-b6eea049155a.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 175,
+      "value_score": 88,
+      "price_vs_area_pct": -39,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1490213447869454473": {
+   "drive_hours": 1.0,
+   "lat": 38.39235,
+   "lon": -122.48606,
+   "id": "1490213447869454473",
+   "name": "Cozy Sonoma Napa Hot Tub Airstream",
+   "title": "Home in Glen Ellen",
+   "description": "Airstream on 27 acres with vineyard views",
+   "link": "https://www.airbnb.com/rooms/1490213447869454473",
+   "rating": 4.97,
+   "reviews": 79,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1490213447869454473/original/b911a2b8-b52a-4db8-b657-3b8625948190.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 373,
+      "value_score": 36,
+      "price_vs_area_pct": 30,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 368,
+      "value_score": 30,
+      "price_vs_area_pct": 41,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 1,
+      "deal": false
+     }
+    }
+   }
+  },
+  "4364199": {
+   "drive_hours": 1.0,
+   "lat": 38.33098,
+   "lon": -122.62013,
+   "id": "4364199",
+   "name": "Valley View-Sonoma Mountain Terrace",
+   "title": "Apartment in Penngrove",
+   "description": "50-acre farm stay with valley views",
+   "link": "https://www.airbnb.com/rooms/4364199",
+   "rating": 4.97,
+   "reviews": 541,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/3fae8911-60c9-44d0-a4c7-6d90232b8ac8.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 223,
+      "value_score": 67,
+      "price_vs_area_pct": -23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "15634022": {
+   "drive_hours": 0.9,
+   "lat": 38.29039,
+   "lon": -122.43729,
+   "id": "15634022",
+   "name": "Sonoma Berry Blossom Farm",
+   "title": "Cabin in Sonoma",
+   "description": "Modern cabin with goats and a fire pit",
+   "link": "https://www.airbnb.com/rooms/15634022",
+   "rating": 4.99,
+   "reviews": 595,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/7f844533-9fbf-466b-a64a-e86083a6d75a.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 322,
+      "value_score": 58,
+      "price_vs_area_pct": 12,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "46496673": {
+   "drive_hours": 1.4,
+   "lat": 38.5829,
+   "lon": -122.5826,
+   "id": "46496673",
+   "name": "The Atlas Calistoga - Cottage #2",
+   "title": "Cottage in Calistoga",
+   "description": "Luxury cottage on a historic Calistoga estate",
+   "link": "https://www.airbnb.com/rooms/46496673",
+   "rating": 4.97,
+   "reviews": 111,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-46496673/original/0b44b6e4-1bea-4692-b505-d9390ddaa9b0.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 322,
+      "value_score": 48,
+      "price_vs_area_pct": -6,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1764692449913690782": {
+   "drive_hours": 1.6,
+   "lat": 38.7532,
+   "lon": -122.6172,
+   "id": "1764692449913690782",
+   "name": "Stunning NEW Downtown Cottage",
+   "title": "Home in Middletown",
+   "description": "New cottage 2 blocks from Main Street",
+   "link": "https://www.airbnb.com/rooms/1764692449913690782",
+   "rating": 5.0,
+   "reviews": 14,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1764692449913690782/original/2a83a118-0352-4529-af53-f6b0ec43939d.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 175,
+      "value_score": 100,
+      "price_vs_area_pct": -49,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1615752891929238837": {
+   "drive_hours": 0.9,
+   "lat": 38.297,
+   "lon": -122.29485,
+   "id": "1615752891929238837",
+   "name": "Napa Cottage, Walk to Downtown, Oxbow, Wine Bars",
+   "title": "Home in Napa",
+   "description": "Walk to Oxbow Market and downtown",
+   "link": "https://www.airbnb.com/rooms/1615752891929238837",
+   "rating": 4.93,
+   "reviews": 71,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1615752891929238837/original/491f7037-88c3-42f1-9d5a-3f5e8660666f.jpeg",
+   "area": "Calistoga and St. Helena",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 376,
+      "value_score": 11,
+      "price_vs_area_pct": 10,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "7294240": {
+   "drive_hours": 1.5,
+   "lat": 38.45047,
+   "lon": -123.12194,
+   "id": "7294240",
+   "name": "Riverfront Serenity on the Sonoma Coast",
+   "title": "Cottage in Jenner",
+   "description": "Riverfront 1930s cottage with a hot tub",
+   "link": "https://www.airbnb.com/rooms/7294240",
+   "rating": 4.99,
+   "reviews": 484,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/49792446-26b9-48b8-8744-773fd8b6e3d6.jpg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 362,
+      "value_score": 64,
+      "price_vs_area_pct": 8,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "25228832": {
+   "drive_hours": 1.0,
+   "lat": 38.36269,
+   "lon": -122.52948,
+   "id": "25228832",
+   "name": "Glen Ellen Hideaway",
+   "title": "Guesthouse in Glen Ellen",
+   "description": "Private patio, king bed, and free parking",
+   "link": "https://www.airbnb.com/rooms/25228832",
+   "rating": 4.92,
+   "reviews": 628,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/cab3cfa0-f4a1-41f0-b3c2-bbb1e597a9f7.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 175,
+      "value_score": 51,
+      "price_vs_area_pct": -39,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "813106925031205619": {
+   "drive_hours": 1.0,
+   "lat": 38.35726,
+   "lon": -122.52555,
+   "id": "813106925031205619",
+   "name": "Modern + Quiet Creekside Guesthouse, Private Deck",
+   "title": "Guesthouse in Glen Ellen",
+   "description": "Quiet creekside retreat with a private deck",
+   "link": "https://www.airbnb.com/rooms/813106925031205619",
+   "rating": 4.99,
+   "reviews": 206,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-813106925031205619/original/2875838a-d54d-4585-815f-a58cdc684360.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 242,
+      "value_score": 73,
+      "price_vs_area_pct": -16,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 242,
+      "value_score": 72,
+      "price_vs_area_pct": -7,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "895034312070397817": {
+   "drive_hours": 1.0,
+   "lat": 38.36208,
+   "lon": -122.52634,
+   "id": "895034312070397817",
+   "name": "Wine Country Studio in Glen Ellen (Sonoma)",
+   "title": "Guest suite in Glen Ellen",
+   "description": "Modern wine country studio with sun deck",
+   "link": "https://www.airbnb.com/rooms/895034312070397817",
+   "rating": 5.0,
+   "reviews": 109,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/f0efc950-d22a-479f-8cfa-e147b2c67d56.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 295,
+      "value_score": 65,
+      "price_vs_area_pct": 2,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "817431105222741648": {
+   "drive_hours": 1.0,
+   "lat": 38.3702,
+   "lon": -122.53526,
+   "id": "817431105222741648",
+   "name": "Cozy Sonoma Creekside Escape: Couples Retreat",
+   "title": "Home in Glen Ellen",
+   "description": "Creekside boho retreat with free parking",
+   "link": "https://www.airbnb.com/rooms/817431105222741648",
+   "rating": 4.93,
+   "reviews": 180,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-817431105222741648/original/987aaa5a-1ae8-46e5-9e5f-2069d108b92b.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 159,
+      "value_score": 64,
+      "price_vs_area_pct": -45,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "19751411": {
+   "drive_hours": 1.1,
+   "lat": 38.428,
+   "lon": -122.5591,
+   "id": "19751411",
+   "name": "The Carriage House Sonoma • Vineyard • Hot Tub",
+   "title": "Home in Kenwood",
+   "description": "Vineyard carriage house with a hot tub",
+   "link": "https://www.airbnb.com/rooms/19751411",
+   "rating": 4.9,
+   "reviews": 562,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-19751411/original/fb778ee3-f18f-419e-97c3-da143993442e.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 396,
+      "value_score": 0,
+      "price_vs_area_pct": 38,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "614476974753775594": {
+   "drive_hours": 1.0,
+   "lat": 38.39502,
+   "lon": -122.54909,
+   "id": "614476974753775594",
+   "name": "Artist retreat/Hot Tub/2B/Best part of Sonoma",
+   "title": "Home in Glen Ellen",
+   "description": "Private hot tub and English garden",
+   "link": "https://www.airbnb.com/rooms/614476974753775594",
+   "rating": 4.95,
+   "reviews": 133,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-614476974753775594/original/25622473-f627-4111-932c-b4c866c04d27.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 391,
+      "value_score": 23,
+      "price_vs_area_pct": 36,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "11655171": {
+   "drive_hours": 1.0,
+   "lat": 38.34341,
+   "lon": -122.50894,
+   "id": "11655171",
+   "name": "Glen Ellen Creek House/ Heart of Sonoma Valley",
+   "title": "Cottage in Glen Ellen",
+   "description": "Creekside with a hot tub and fire pit",
+   "link": "https://www.airbnb.com/rooms/11655171",
+   "rating": 4.94,
+   "reviews": 303,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-11655171/original/efa8e7f5-a263-42c0-bfee-329a112629c5.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 290,
+      "value_score": 34,
+      "price_vs_area_pct": 1,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1156127031828681499": {
+   "drive_hours": 0.9,
+   "lat": 38.2904,
+   "lon": -122.4558,
+   "id": "1156127031828681499",
+   "name": "Cedar Mansion Estate & Bungalows - The Barn",
+   "title": "Cottage in Sonoma",
+   "description": "Historic barn on a 2-acre gated estate",
+   "link": "https://www.airbnb.com/rooms/1156127031828681499",
+   "rating": 4.89,
+   "reviews": 44,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1156127031828681499/original/fa57ac7a-794c-4538-81d7-64c11138372c.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 365,
+      "value_score": 4,
+      "price_vs_area_pct": 27,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "784391858757751645": {
+   "drive_hours": 0.9,
+   "lat": 38.3108,
+   "lon": -122.4855,
+   "id": "784391858757751645",
+   "name": "Enchanting KING Wooded Sanctuary ‘Fawns Creek’",
+   "title": "Guest suite in Sonoma",
+   "description": "Farmhouse suite with Sonoma Creek views",
+   "link": "https://www.airbnb.com/rooms/784391858757751645",
+   "rating": 5.0,
+   "reviews": 227,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/b624cc36-b795-416b-bcb7-312b09211eb6.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 344,
+      "value_score": 59,
+      "price_vs_area_pct": 19,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 328,
+      "value_score": 57,
+      "price_vs_area_pct": 26,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 5,
+      "deal": false
+     }
+    }
+   }
+  },
+  "8306725": {
+   "drive_hours": 0.9,
+   "lat": 38.31994,
+   "lon": -122.48117,
+   "id": "8306725",
+   "name": "Sonoma Studio",
+   "title": "Guesthouse in Sonoma",
+   "description": "Mountain views and art-filled hillside studio",
+   "link": "https://www.airbnb.com/rooms/8306725",
+   "rating": 4.96,
+   "reviews": 269,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-8306725/original/2ef1867f-a0f5-4af0-8cb3-a293d21cca08.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 180,
+      "value_score": 74,
+      "price_vs_area_pct": -38,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 178,
+      "value_score": 75,
+      "price_vs_area_pct": -32,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 1,
+      "deal": false
+     }
+    }
+   }
+  },
+  "795665413241600936": {
+   "drive_hours": 1.0,
+   "lat": 38.36398,
+   "lon": -122.5227,
+   "id": "795665413241600936",
+   "name": "Glen Ellen Retreats Sunset Cottage",
+   "title": "Home in Glen Ellen",
+   "description": "Wine country cottage in Glen Ellen",
+   "link": "https://www.airbnb.com/rooms/795665413241600936",
+   "rating": 4.98,
+   "reviews": 91,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-795665413241600936/original/06358071-eea0-4e12-87f7-2512af3738c4.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 303,
+      "value_score": 49,
+      "price_vs_area_pct": 16,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "51804562": {
+   "drive_hours": 1.0,
+   "lat": 38.36343,
+   "lon": -122.5277,
+   "id": "51804562",
+   "name": "Hummingbird Hideaway, Glen Ellen in Sonoma Valley",
+   "title": "Guest suite in Glen Ellen",
+   "description": "Walk to wine tasting in Glen Ellen",
+   "link": "https://www.airbnb.com/rooms/51804562",
+   "rating": 4.96,
+   "reviews": 331,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/3b0e2ac5-955f-41aa-b36d-b99bf08f43cb.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 175,
+      "value_score": 76,
+      "price_vs_area_pct": -33,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1116664612166359525": {
+   "drive_hours": 0.8,
+   "lat": 38.27428,
+   "lon": -122.46332,
+   "id": "1116664612166359525",
+   "name": "Sonoma Cottage | Private Pool, Hot Tub & Fire Pit",
+   "title": "Home in Sonoma",
+   "description": "Saltwater pool, hot tub, and fire pit",
+   "link": "https://www.airbnb.com/rooms/1116664612166359525",
+   "rating": 4.96,
+   "reviews": 112,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1116664612166359525/original/30f8ce67-4e78-4b2d-b882-067df8d1be5b.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 386,
+      "value_score": 21,
+      "price_vs_area_pct": 48,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "20898171": {
+   "drive_hours": 1.0,
+   "lat": 38.36186,
+   "lon": -122.52306,
+   "id": "20898171",
+   "name": "Wine Country Harvest Hideaway-Private entry/space",
+   "title": "Guest suite in Glen Ellen",
+   "description": "Walk to wine tasting in Glen Ellen",
+   "link": "https://www.airbnb.com/rooms/20898171",
+   "rating": 4.95,
+   "reviews": 239,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/e2269b19-e758-4d38-82d3-715991d71418.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 184,
+      "value_score": 66,
+      "price_vs_area_pct": -29,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "7572982": {
+   "drive_hours": 0.9,
+   "lat": 38.3102,
+   "lon": -122.4885,
+   "id": "7572982",
+   "name": "Garden House: A Romantic Wine Country Cottage",
+   "title": "Guesthouse in Sonoma",
+   "description": "Wine country cottage with lush gardens",
+   "link": "https://www.airbnb.com/rooms/7572982",
+   "rating": 4.96,
+   "reviews": 750,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-7572982/original/d881a0e8-324c-43ee-b78d-df64bda60a6a.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 262,
+      "value_score": 48,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "13824980": {
+   "drive_hours": 0.9,
+   "lat": 38.30663,
+   "lon": -122.55091,
+   "id": "13824980",
+   "name": "Tranquil Wine Country Guest Cottage",
+   "title": "Guesthouse in Sonoma",
+   "description": "Valley views from Sonoma Mountain’s redwoods",
+   "link": "https://www.airbnb.com/rooms/13824980",
+   "rating": 4.96,
+   "reviews": 530,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/8f5dce2c-da10-432c-9346-25d3e03c35cf.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 180,
+      "value_score": 74,
+      "price_vs_area_pct": -31,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "18085293": {
+   "drive_hours": 0.9,
+   "lat": 38.3158,
+   "lon": -122.482,
+   "id": "18085293",
+   "name": "JAK W Casitas, a modern eco-friendly 2BR",
+   "title": "Townhouse in Sonoma",
+   "description": "Eco-friendly retreat in Boyes Hot Springs",
+   "link": "https://www.airbnb.com/rooms/18085293",
+   "rating": 4.88,
+   "reviews": 315,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-18085293/original/c192a77c-48f7-4bef-903e-d916f880c6e6.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 318,
+      "value_score": 0,
+      "price_vs_area_pct": 22,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "45412699": {
+   "drive_hours": 0.9,
+   "lat": 38.33775,
+   "lon": -122.49167,
+   "id": "45412699",
+   "name": "Cozy Sonoma Studio Nearby Wineries and Restaurants",
+   "title": "Guesthouse in Sonoma",
+   "description": "Wine country studio on 12 acres",
+   "link": "https://www.airbnb.com/rooms/45412699",
+   "rating": 4.91,
+   "reviews": 222,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/24619546-1d03-487c-86f3-4758cb4a3114.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 210,
+      "value_score": 33,
+      "price_vs_area_pct": -19,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "20710395": {
+   "drive_hours": 0.9,
+   "lat": 38.29247,
+   "lon": -122.49466,
+   "id": "20710395",
+   "name": "Wine Country Gem - Sonoma Cottage with Pool Oasis",
+   "title": "Guesthouse in Sonoma",
+   "description": "Vineyard cottage with a saltwater pool",
+   "link": "https://www.airbnb.com/rooms/20710395",
+   "rating": 4.95,
+   "reviews": 305,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA3MTAzOTU%3D/original/0e87ec0b-b540-46b0-87b7-d7b9a08eb8dc.jpeg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 351,
+      "value_score": 21,
+      "price_vs_area_pct": 35,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "18657279": {
+   "drive_hours": 0.9,
+   "lat": 38.30378,
+   "lon": -122.46986,
+   "id": "18657279",
+   "name": "Casa Vita Bella. Easy Walk to the Plaza",
+   "title": "Guesthouse in Sonoma",
+   "description": "Complimentary wine and sweeping hillside views",
+   "link": "https://www.airbnb.com/rooms/18657279",
+   "rating": 4.98,
+   "reviews": 328,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/d2b0bf28-dc52-48b2-b700-55bfdc6b1899.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 280,
+      "value_score": 56,
+      "price_vs_area_pct": 7,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "23960400": {
+   "drive_hours": 0.9,
+   "lat": 38.32546,
+   "lon": -122.48715,
+   "id": "23960400",
+   "name": "*Couples Getaway*",
+   "title": "Guest suite in Sonoma",
+   "description": "Hot tub and wineries in Sonoma",
+   "link": "https://www.airbnb.com/rooms/23960400",
+   "rating": 4.94,
+   "reviews": 360,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/59b3d550-7c44-4a44-ae52-c2529fb79cbf.jpg",
+   "area": "Glen Ellen and Kenwood",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 259,
+      "value_score": 36,
+      "price_vs_area_pct": -1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "35524647": {
+   "drive_hours": 2.5,
+   "lat": 39.06444,
+   "lon": -123.43059,
+   "id": "35524647",
+   "name": "Linger Longer cabin w/ Mtn Views, Sunsets & Stars",
+   "title": "Cabin in Philo",
+   "description": "Mountain views, private balcony, and BBQ",
+   "link": "https://www.airbnb.com/rooms/35524647",
+   "rating": 4.97,
+   "reviews": 303,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/1d9dea14-6b17-4d1c-acf8-94a5a81e8fe5.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 288,
+      "value_score": 58,
+      "price_vs_area_pct": 5,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 288,
+      "value_score": 58,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "23998589": {
+   "drive_hours": 2.5,
+   "lat": 39.06162,
+   "lon": -123.43302,
+   "id": "23998589",
+   "name": "Crispin Cottage",
+   "title": "Cabin in Philo",
+   "description": "Crispin Cottage",
+   "link": "https://www.airbnb.com/rooms/23998589",
+   "rating": 4.94,
+   "reviews": 301,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-23998589/original/c45b3b2e-2ccb-4f54-816e-335cb3be5dc4.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 201,
+      "value_score": 69,
+      "price_vs_area_pct": -27,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1237120282246945651": {
+   "drive_hours": 2.4,
+   "lat": 39.01787,
+   "lon": -123.38988,
+   "id": "1237120282246945651",
+   "name": "Tiny house(s) retreat",
+   "title": "Tiny home in Boonville",
+   "description": "3-acre retreat with a fireplace and hammock",
+   "link": "https://www.airbnb.com/rooms/1237120282246945651",
+   "rating": 5.0,
+   "reviews": 70,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTIzNzEyMDI4MjI0Njk0NTY1MQ%3D%3D/original/87abd5ad-3d14-4782-bbfa-7048d9ac34f8.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 220,
+      "value_score": 88,
+      "price_vs_area_pct": -20,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 214,
+      "value_score": 85,
+      "price_vs_area_pct": -25,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 3,
+      "deal": false
+     }
+    }
+   }
+  },
+  "1550407510722343782": {
+   "drive_hours": 2.4,
+   "lat": 39.00426,
+   "lon": -123.40958,
+   "id": "1550407510722343782",
+   "name": "Zen Redwood Escape w Pool, Hot Tub and Cold Plunge",
+   "title": "Home in Boonville",
+   "description": "Pool, hot tub, and cold plunge in redwoods",
+   "link": "https://www.airbnb.com/rooms/1550407510722343782",
+   "rating": 4.91,
+   "reviews": 32,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1496893376670558720/original/563414bd-0d3c-4862-aa10-717e08e1592c.png",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 360,
+      "value_score": 18,
+      "price_vs_area_pct": 31,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 392,
+      "value_score": 19,
+      "price_vs_area_pct": 38,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": -9,
+      "deal": false
+     }
+    }
+   }
+  },
+  "1405954609842005430": {
+   "drive_hours": 2.4,
+   "lat": 39.00722,
+   "lon": -123.36649,
+   "id": "1405954609842005430",
+   "name": "Boont Cottage",
+   "title": "Home in Boonville",
+   "description": "Walk to Boonville, with a fenced backyard",
+   "link": "https://www.airbnb.com/rooms/1405954609842005430",
+   "rating": 4.96,
+   "reviews": 25,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1394331189278702754/original/5b88c9b8-a1cf-4d88-9e3d-cd0f88809076.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 260,
+      "value_score": 57,
+      "price_vs_area_pct": -5,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 258,
+      "value_score": 58,
+      "price_vs_area_pct": -9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 1,
+      "deal": false
+     }
+    }
+   }
+  },
+  "4440948": {
+   "drive_hours": 2.4,
+   "lat": 39.0342,
+   "lon": -123.39146,
+   "id": "4440948",
+   "name": "Spacious Boonville Guest House",
+   "title": "Cottage in Boonville",
+   "description": "Spacious Boonville Guest House",
+   "link": "https://www.airbnb.com/rooms/4440948",
+   "rating": 4.96,
+   "reviews": 208,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/77651416/7443a44f_original.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 285,
+      "value_score": 53,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "34211718": {
+   "drive_hours": 2.9,
+   "lat": 39.1934,
+   "lon": -123.7622,
+   "id": "34211718",
+   "name": "Navarro Guest House- hot tub | beach | pets ok",
+   "title": "Guesthouse in Albion",
+   "description": "Navarro Guest House- hot tub | beach | pets ok",
+   "link": "https://www.airbnb.com/rooms/34211718",
+   "rating": 4.97,
+   "reviews": 187,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-34211718/original/0929642b-66aa-46fb-9487-2d1eff17fd10.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 338,
+      "value_score": 45,
+      "price_vs_area_pct": 23,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "35915293": {
+   "drive_hours": 2.5,
+   "lat": 39.06602,
+   "lon": -123.43125,
+   "id": "35915293",
+   "name": "Linger longer guesthouse with kitchenette.",
+   "title": "Cabin in Philo",
+   "description": "Ranch trails, porch, and private entrance",
+   "link": "https://www.airbnb.com/rooms/35915293",
+   "rating": 4.91,
+   "reviews": 97,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/710dc858-9c9e-4ebf-8aad-82323ccbeb92.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 218,
+      "value_score": 50,
+      "price_vs_area_pct": -21,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 218,
+      "value_score": 51,
+      "price_vs_area_pct": -23,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "650247505785187945": {
+   "drive_hours": 2.5,
+   "lat": 39.0541,
+   "lon": -123.4467,
+   "id": "650247505785187945",
+   "name": "Spacious 2 Bed Cabin with Pool Access",
+   "title": "Cabin in Philo",
+   "description": "Pool access on a 160-acre eco retreat",
+   "link": "https://www.airbnb.com/rooms/650247505785187945",
+   "rating": 5.0,
+   "reviews": 5,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-650247505785187945/original/8ea37d34-27bc-4ae0-a9b3-2720dc8f81f0.png",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 258,
+      "value_score": 59,
+      "price_vs_area_pct": -6,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 236,
+      "value_score": 64,
+      "price_vs_area_pct": -17,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 9,
+      "deal": false
+     }
+    }
+   }
+  },
+  "20150167": {
+   "drive_hours": 2.7,
+   "lat": 39.02433,
+   "lon": -123.68712,
+   "id": "20150167",
+   "name": "Paradise Found :EV Charger,ONLY ONE PET allowed.",
+   "title": "Home in Manchester",
+   "description": "Ocean views with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/20150167",
+   "rating": 4.94,
+   "reviews": 453,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/811bf0cb-0b92-48bd-b481-a83a8920801e.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 373,
+      "value_score": 23,
+      "price_vs_area_pct": 36,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 373,
+      "value_score": 29,
+      "price_vs_area_pct": 31,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "1009258": {
+   "drive_hours": 3.0,
+   "lat": 39.27486,
+   "lon": -123.69494,
+   "id": "1009258",
+   "name": "Big River Farm - \"The Zendo\"",
+   "title": "Cabin in Mendocino",
+   "description": "Big River Farm - \"The Zendo\"",
+   "link": "https://www.airbnb.com/rooms/1009258",
+   "rating": 4.93,
+   "reviews": 483,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/d2d797e9-ec63-438b-83e1-44ba5b36e2ee.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 305,
+      "value_score": 33,
+      "price_vs_area_pct": 11,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "46390": {
+   "drive_hours": 2.7,
+   "lat": 39.12452,
+   "lon": -123.52588,
+   "id": "46390",
+   "name": "Cabin in the Meadow - Philo - Anderson Valley",
+   "title": "Cabin in Philo",
+   "description": "Cabin on 10 acres of meadows and redwoods",
+   "link": "https://www.airbnb.com/rooms/46390",
+   "rating": 4.96,
+   "reviews": 188,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/264163/22552f6f_original.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 227,
+      "value_score": 70,
+      "price_vs_area_pct": -17,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 227,
+      "value_score": 68,
+      "price_vs_area_pct": -20,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": 0,
+      "deal": false
+     }
+    }
+   }
+  },
+  "1664967845573696317": {
+   "drive_hours": 2.7,
+   "lat": 39.0246,
+   "lon": -123.6876,
+   "id": "1664967845573696317",
+   "name": "The Glasshouse",
+   "title": "Home in Manchester",
+   "description": "The Glasshouse",
+   "link": "https://www.airbnb.com/rooms/1664967845573696317",
+   "rating": 4.98,
+   "reviews": 60,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1664967845573696317/original/01ce8e1c-8037-4368-a657-22d10e27dbd3.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 397,
+      "value_score": 35,
+      "price_vs_area_pct": 45,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "11106436": {
+   "drive_hours": 3.2,
+   "lat": 39.36193,
+   "lon": -123.78392,
+   "id": "11106436",
+   "name": "Cozy cabin in the forest, 5 acres",
+   "title": "Cottage in Caspar",
+   "description": "Cozy cabin in the forest, 5 acres",
+   "link": "https://www.airbnb.com/rooms/11106436",
+   "rating": 4.98,
+   "reviews": 485,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/a4de0faa-ed63-4afd-943e-fb83cd9fc3d8.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 240,
+      "value_score": 77,
+      "price_vs_area_pct": -13,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1557279308022169647": {
+   "drive_hours": 2.5,
+   "lat": 39.0535,
+   "lon": -123.4334,
+   "id": "1557279308022169647",
+   "name": "Poleeko Basecamp | Tiny cabin on a 160-acre ranch",
+   "title": "Cabin in Philo",
+   "description": "160-acre ranch cabin with a private deck",
+   "link": "https://www.airbnb.com/rooms/1557279308022169647",
+   "rating": 4.76,
+   "reviews": 29,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1557279308022169647/original/58cb8643-98f3-439f-b9f0-68f9cda360d5.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 150,
+      "value_score": 38,
+      "price_vs_area_pct": -45,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 154,
+      "value_score": 38,
+      "price_vs_area_pct": -46,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16",
+      "discount_pct": -3,
+      "deal": false
+     }
+    }
+   }
+  },
+  "52151509": {
+   "drive_hours": 2.7,
+   "lat": 39.12478,
+   "lon": -123.52511,
+   "id": "52151509",
+   "name": "Brennan's Cottage",
+   "title": "Home in Philo",
+   "description": "40 acres, outdoor tub, and wraparound porch",
+   "link": "https://www.airbnb.com/rooms/52151509",
+   "rating": 4.95,
+   "reviews": 275,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 5,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52151509/original/f2075423-e974-4b68-a92e-31bca63ed44c.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 280,
+      "value_score": 51,
+      "price_vs_area_pct": -1,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1206744458502049790": {
+   "drive_hours": 2.6,
+   "lat": 39.0171,
+   "lon": -123.6786,
+   "id": "1206744458502049790",
+   "name": "Coastal Farmhouse With Private Hiking Trails",
+   "title": "Home in Manchester",
+   "description": "30-acre coastal retreat with a hot tub",
+   "link": "https://www.airbnb.com/rooms/1206744458502049790",
+   "rating": 4.96,
+   "reviews": 142,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTIwNjc0NDQ1ODUwMjA0OTc5MA%3D%3D/original/d0b8a05a-33b5-4622-897c-b514fde30ca7.png",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 312,
+      "value_score": 48,
+      "price_vs_area_pct": 10,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "847255175207734210": {
+   "drive_hours": 2.5,
+   "lat": 38.9145,
+   "lon": -123.7077,
+   "id": "847255175207734210",
+   "name": "Boathouse Cottage (Historic Coast Guard property)",
+   "title": "Bungalow in Point Arena",
+   "description": "Historic boathouse with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/847255175207734210",
+   "rating": 4.85,
+   "reviews": 112,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-847255175207734210/original/efdfc816-258f-437b-a9d8-96f90b2791c0.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 248,
+      "value_score": 19,
+      "price_vs_area_pct": -13,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "22610870": {
+   "drive_hours": 2.6,
+   "lat": 39.02127,
+   "lon": -123.68119,
+   "id": "22610870",
+   "name": "Need to get away? Enjoy Ocean Waves and Birdsong",
+   "title": "Home in Manchester",
+   "description": "Ocean views with a 7-mile private beach",
+   "link": "https://www.airbnb.com/rooms/22610870",
+   "rating": 4.94,
+   "reviews": 415,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/ccb32240-ebec-46aa-93ce-4cb196003762.jpg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 323,
+      "value_score": 37,
+      "price_vs_area_pct": 14,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1695120146825827675": {
+   "drive_hours": 2.7,
+   "lat": 39.12657,
+   "lon": -123.52466,
+   "id": "1695120146825827675",
+   "name": "Philo Ranch",
+   "title": "Home in Philo",
+   "description": "Mid-century ranch amid redwood trees",
+   "link": "https://www.airbnb.com/rooms/1695120146825827675",
+   "rating": 5.0,
+   "reviews": 12,
+   "guest_favorite": true,
+   "bedrooms": 4,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1695120146825827675/original/3bff7599-6917-4c5d-a7ad-0a91b45ee994.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 375,
+      "value_score": 40,
+      "price_vs_area_pct": 32,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "52955907": {
+   "drive_hours": 2.5,
+   "lat": 39.17049,
+   "lon": -123.22382,
+   "id": "52955907",
+   "name": "Newly built one-bedroom near wineries and redwoods",
+   "title": "Guesthouse in Ukiah",
+   "description": "Newly built with a private patio and yard",
+   "link": "https://www.airbnb.com/rooms/52955907",
+   "rating": 4.95,
+   "reviews": 428,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NTI5NTU5MDc=/original/9dc33468-e5b4-40d9-b9b1-7ba6ea0f262f.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 156,
+      "value_score": 87,
+      "price_vs_area_pct": -45,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1394331189278702754": {
+   "drive_hours": 2.4,
+   "lat": 39.00887,
+   "lon": -123.36553,
+   "id": "1394331189278702754",
+   "name": "Boont House",
+   "title": "Home in Boonville",
+   "description": "Charming Boonville home with free parking",
+   "link": "https://www.airbnb.com/rooms/1394331189278702754",
+   "rating": 5.0,
+   "reviews": 34,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1394331189278702754/original/5b88c9b8-a1cf-4d88-9e3d-cd0f88809076.jpeg",
+   "area": "Anderson Valley",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 388,
+      "value_score": 44,
+      "price_vs_area_pct": 37,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "27697684": {
+   "drive_hours": 1.4,
+   "lat": 38.52001,
+   "lon": -122.98136,
+   "id": "27697684",
+   "name": "Haven in the Woods",
+   "title": "Home in Guerneville",
+   "description": "Redwood retreat with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/27697684",
+   "rating": 4.92,
+   "reviews": 474,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/29fff71f-7548-4f2d-8e98-a35aa2030bb9.jpg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 287,
+      "value_score": 33,
+      "price_vs_area_pct": 0,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "863274719308819743": {
+   "drive_hours": 1.4,
+   "lat": 38.49134,
+   "lon": -122.97627,
+   "id": "863274719308819743",
+   "name": "Cozy cabin deep in the redwoods / WiFi & Hot Tub",
+   "title": "Home in Guerneville",
+   "description": "Redwood cabin with a hot tub and fireplace",
+   "link": "https://www.airbnb.com/rooms/863274719308819743",
+   "rating": 4.97,
+   "reviews": 326,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-863274719308819743/original/971f43e7-e935-4cb7-bb45-b29ddcacb857.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 322,
+      "value_score": 55,
+      "price_vs_area_pct": 12,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "46832879": {
+   "drive_hours": 1.4,
+   "lat": 38.46557,
+   "lon": -123.01252,
+   "id": "46832879",
+   "name": "Riverview Treehouse with Hot Tub",
+   "title": "Cabin in Monte Rio",
+   "description": "Riverview treehouse with a cedar hot tub",
+   "link": "https://www.airbnb.com/rooms/46832879",
+   "rating": 4.9,
+   "reviews": 551,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-46832879/original/90a03222-6d8d-4d93-94be-64c717ce9cfa.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 236,
+      "value_score": 37,
+      "price_vs_area_pct": -18,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "18958951": {
+   "drive_hours": 1.4,
+   "lat": 38.47372,
+   "lon": -123.0198,
+   "id": "18958951",
+   "name": "LoLLIPoP Hot Tub Yard Incredible River View!",
+   "title": "Cabin in Monte Rio",
+   "description": "Riverfront cabin with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/18958951",
+   "rating": 4.92,
+   "reviews": 353,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/05e740fc-53ab-4f08-a9c1-533211b85969.jpg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 352,
+      "value_score": 16,
+      "price_vs_area_pct": 22,
+      "check_in": "2027-01-22",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "50765969": {
+   "drive_hours": 1.4,
+   "lat": 38.50008,
+   "lon": -122.99027,
+   "id": "50765969",
+   "name": "Russian River Getaway Cabin- walk to town/beach",
+   "title": "Home in Guerneville",
+   "description": "Redwood cabin with a fire pit",
+   "link": "https://www.airbnb.com/rooms/50765969",
+   "rating": 4.91,
+   "reviews": 149,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50765969/original/49600426-e701-48db-ac21-1514f35e550c.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 334,
+      "value_score": 31,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1397350514990218631": {
+   "drive_hours": 1.4,
+   "lat": 38.44953,
+   "lon": -123.11581,
+   "id": "1397350514990218631",
+   "name": "Erinleigh by the Sea ~ Riverfront Getaway",
+   "title": "Cabin in Jenner",
+   "description": "Riverfront cabin with porch over the water",
+   "link": "https://www.airbnb.com/rooms/1397350514990218631",
+   "rating": 4.94,
+   "reviews": 54,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1397350514990218631/original/5f7781a0-6a24-4050-9f71-3e63e8792a74.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 398,
+      "value_score": 31,
+      "price_vs_area_pct": 19,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "1364093338401162983": {
+   "drive_hours": 1.5,
+   "lat": 38.49972,
+   "lon": -123.07218,
+   "id": "1364093338401162983",
+   "name": "Cazadero Heaven Secluded 2 Bed 1 bath Cottage",
+   "title": "Home in Cazadero",
+   "description": "Secluded in the redwoods with a hot tub",
+   "link": "https://www.airbnb.com/rooms/1364093338401162983",
+   "rating": 4.93,
+   "reviews": 42,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1364093338401162983/original/5bd19f36-c437-4015-8d3e-ccabd1a05f77.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 306,
+      "value_score": 49,
+      "price_vs_area_pct": -9,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "8797685": {
+   "drive_hours": 1.4,
+   "lat": 38.48839,
+   "lon": -123.01489,
+   "id": "8797685",
+   "name": "LuCKY BEND 12pm Check-in Available 12/18 Perfect!",
+   "title": "Home in Guerneville",
+   "description": "Contemporary riverfront home with river views",
+   "link": "https://www.airbnb.com/rooms/8797685",
+   "rating": 4.86,
+   "reviews": 161,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/d8d37212-d757-4963-88af-660c0dd704dd.jpg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 396,
+      "value_score": 0,
+      "price_vs_area_pct": 18,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "896216598013947852": {
+   "drive_hours": 1.4,
+   "lat": 38.49972,
+   "lon": -123.01464,
+   "id": "896216598013947852",
+   "name": "Redwood River Retreat",
+   "title": "Guesthouse in Guerneville",
+   "description": "Redwood retreat near the Russian River",
+   "link": "https://www.airbnb.com/rooms/896216598013947852",
+   "rating": 4.97,
+   "reviews": 149,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-896216598013947852/original/173e2a8a-41d2-4b81-83ef-6a3e3602d968.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 248,
+      "value_score": 84,
+      "price_vs_area_pct": -26,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
+  },
+  "513435": {
+   "drive_hours": 1.4,
+   "lat": 38.4793,
+   "lon": -122.998,
+   "id": "513435",
+   "name": "LittleRedHouse~Holiday Fun~Wine~Golf~HotTub-Dog",
+   "title": "Home in Guerneville",
+   "description": "Hot tub among towering redwoods",
+   "link": "https://www.airbnb.com/rooms/513435",
+   "rating": 4.89,
+   "reviews": 38,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-513435/original/3e071583-b24b-4b86-85a3-9623972a785d.jpeg",
+   "area": "Russian River redwoods",
+   "seen": "2026-12-16",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 387,
+      "value_score": 17,
+      "price_vs_area_pct": 15,
+      "check_in": "2026-12-18",
+      "checked": "2026-12-16"
+     }
+    }
+   }
   }
  },
  "last_minute_log": [
@@ -14765,6 +18328,20 @@
     "Point Reyes and Inverness",
     "Stinson, Bolinas, Muir Beach",
     "Half Moon Bay and Pescadero"
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "matched": 36,
+   "median_pct": 0,
+   "areas": [
+    "Carmel",
+    "Big Sur",
+    "Healdsburg and Dry Creek",
+    "Calistoga and St. Helena",
+    "Glen Ellen and Kenwood",
+    "Anderson Valley",
+    "Russian River redwoods"
    ]
   }
  ]
