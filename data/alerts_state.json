@@ -31,9 +31,18 @@
   "fare:Toronto:week:28": "2026-12-15",
   "fare:Nantucket:weekend:55": "2026-12-15",
   "any:Santa Ana, United States:week:2027-01-16": "2026-12-15",
-  "ev:ape:85220": "2026-12-18"
+  "ev:ape:85220": "2026-12-18",
+  "ev:dtb:17883059": "2026-12-19"
  },
  "recent": [
+  {
+   "key": "ev:dtb:17883059",
+   "kind": "event",
+   "title": "Rayland Baxter at The Independent",
+   "detail": "Sat Mar 6 · 21+",
+   "link": "https://dothebay.com/events/2027/3/6/rayland-baxter-tickets",
+   "at": "2026-12-19T14:43:23+00:00"
+  },
   {
    "key": "ev:ape:85220",
    "kind": "event",
