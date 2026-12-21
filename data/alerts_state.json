@@ -32,9 +32,89 @@
   "fare:Nantucket:weekend:55": "2026-12-15",
   "any:Santa Ana, United States:week:2027-01-16": "2026-12-15",
   "ev:ape:85220": "2026-12-18",
-  "ev:dtb:17883059": "2026-12-19"
+  "ev:dtb:17883059": "2026-12-19",
+  "fare:Boston:week:27": "2026-12-21",
+  "fare:New York:weekend:24": "2026-12-21",
+  "fare:New York:week:22": "2026-12-21",
+  "fare:Nantucket:weekend:51": "2026-12-21",
+  "fare:Nantucket:week:37": "2026-12-21",
+  "any:San Diego, United States:weekend:2027-03-06": "2026-12-21",
+  "any:Santa Ana, United States:weekend:2027-03-06": "2026-12-21",
+  "any:Santa Ana, United States:week:2027-02-25": "2026-12-21"
  },
  "recent": [
+  {
+   "key": "any:Santa Ana, United States:week:2027-02-25",
+   "kind": "anywhere",
+   "title": "68% off: SFO to Santa Ana, United States $62",
+   "detail": "Thu Feb 25 to Sat Mar 6 · one week · usually $194",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAyLTI1agcIARIDU0ZPcgwIAhIIL20vMGpicnIaIxIKMjAyNy0wMy0wNmoMCAISCC9tLzBqYnJycgcIARIDU0ZPQAFIAVIDVVNEenxDalJJVVZoS2RGbGxXazVKVDFGQlRGaEJUMEZDUnkwdExTMHRMUzB0TFdWbVltSTBNRUZCUVVGQlIzTndVVUZGUkRjNFdUaEJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVEFhQ2dpME1CQUNHZ05WVTBRNE9IQzBNQT09&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 62,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "any:Santa Ana, United States:weekend:2027-03-06",
+   "kind": "anywhere",
+   "title": "72% off: SFO to Santa Ana, United States $69",
+   "detail": "Sat Mar 6 to Mon Mar 8 · weekend · usually $244",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAzLTA2agcIARIDU0ZPcgwIAhIIL20vMGpicnIaIxIKMjAyNy0wMy0wOGoMCAISCC9tLzBqYnJycgcIARIDU0ZPQAFIAVIDVVNEenxDalJJVDJSU1EzaG9ZV1pXVFZWQllqTjZaWGRDUnkwdExTMHRMUzB0TFMxMmRHbHdPRUZCUVVGQlIzTndVVUZWU0hOM1RXRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVEVhQ2dqd05SQUNHZ05WVTBRNE9IRHdOUT09&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 69,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "any:San Diego, United States:weekend:2027-03-06",
+   "kind": "anywhere",
+   "title": "76% off: SFO to San Diego, United States $47",
+   "detail": "Sat Mar 6 to Mon Mar 8 · weekend · usually $193",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAzLTA2agcIARIDU0ZPcgwIAhIIL20vMDcxdnIaIxIKMjAyNy0wMy0wOGoMCAISCC9tLzA3MXZycgcIARIDU0ZPQAFIAVIDVVNEenxDalJJVDJSU1EzaG9ZV1pXVFZWQllqTjZaWGRDUnkwdExTMHRMUzB0TFMxMmRHbHdPRUZCUVVGQlIzTndVVUZWU0hOM1RXRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVEFhQ2dqWUpCQUNHZ05WVTBRNE9IRFlKQT09&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 47,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "fare:Nantucket:week:37",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $379",
+   "detail": "Sat May 29 to Mon Jun 7 · one week · 62% below the usual $1002",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-05-29%20through%202027-06-07",
+   "price": 379,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "fare:Nantucket:weekend:51",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $519",
+   "detail": "Fri Jun 4 to Mon Jun 7 · weekend · 49% below the usual $1013",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-06-04%20through%202027-06-07",
+   "price": 519,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "fare:New York:week:22",
+   "kind": "fare",
+   "title": "New low: SFO to New York $226",
+   "detail": "Sat Feb 27 to Sat Mar 6 · one week · 33% below the usual $339",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20New%20York%20on%202027-02-27%20through%202027-03-06",
+   "price": 226,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "fare:New York:weekend:24",
+   "kind": "fare",
+   "title": "New low: SFO to New York $247",
+   "detail": "Fri Jan 8 to Mon Jan 11 · weekend · 34% below the usual $373",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20New%20York%20on%202027-01-08%20through%202027-01-11",
+   "price": 247,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
+  {
+   "key": "fare:Boston:week:27",
+   "kind": "fare",
+   "title": "New low: SFO to Boston $279",
+   "detail": "Sat Feb 13 to Mon Feb 22 · one week · 39% below the usual $456",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Boston%20on%202027-02-13%20through%202027-02-22",
+   "price": 279,
+   "at": "2026-12-21T15:04:44+00:00"
+  },
   {
    "key": "ev:dtb:17883059",
    "kind": "event",
