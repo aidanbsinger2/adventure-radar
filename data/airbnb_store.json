@@ -4,25 +4,25 @@
    "id": "51049716",
    "name": "Hidden Valley Redwood Creek & Hot Tub Retreat",
    "title": "Cabin in Guerneville",
-   "description": "Redwood retreat with a new hot tub",
+   "description": "Hidden Valley Redwood Creek & Hot Tub Retreat",
    "link": "https://www.airbnb.com/rooms/51049716",
    "rating": 4.92,
-   "reviews": 375,
+   "reviews": 378,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51049716/original/63688cf7-f8e4-446d-9bcc-4ed3031cd962.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 318,
-      "value_score": 25,
-      "price_vs_area_pct": 10,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 326,
+      "value_score": 29,
+      "price_vs_area_pct": 3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -60,28 +60,30 @@
    "id": "983979974344562969",
    "name": "2 Beds 1.5 Bath 700 sq ft, Kitchen Laundry Desk",
    "title": "Cottage in Guerneville",
-   "description": "Redwood treehouse with a private deck",
+   "description": "2 Beds 1.5 Bath 700 sq ft, Kitchen Laundry Desk",
    "link": "https://www.airbnb.com/rooms/983979974344562969",
    "rating": 4.96,
-   "reviews": 156,
+   "reviews": 159,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-983979974344562969/original/8772a15a-7bb3-4241-aae7-6d4092f58d29.jpeg",
-   "drive_hours": 1.4,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-983979974344562969/original/9fddba04-9379-4f2a-bb38-85eb42c3e6e8.jpeg",
+   "drive_hours": 1.5,
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 216,
-      "value_score": 73,
-      "price_vs_area_pct": -28,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 189,
+      "value_score": 97,
+      "price_vs_area_pct": -40,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 38.5245,
+   "lon": -122.9873
   },
   "33469799": {
    "id": "33469799",
@@ -268,7 +270,7 @@
    "id": "1385591070454011044",
    "name": "Melody Vineyard Cottage",
    "title": "Cottage in Guerneville",
-   "description": "Vineyard views from a private balcony",
+   "description": "Vineyard views, private balcony, and BBQ",
    "link": "https://www.airbnb.com/rooms/1385591070454011044",
    "rating": 4.95,
    "reviews": 63,
@@ -277,8 +279,8 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1385591070454011044/original/f4dc9f7e-3b43-4b1a-9ee7-10ec2afe842b.png",
    "drive_hours": 1.4,
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -289,13 +291,11 @@
       "checked": "2026-12-16"
      },
      "last_minute": {
-      "nightly": 248,
-      "value_score": 74,
-      "price_vs_area_pct": -26,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-16",
-      "discount_pct": 4,
-      "deal": false
+      "nightly": 260,
+      "value_score": 62,
+      "price_vs_area_pct": -12,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -306,25 +306,25 @@
    "id": "1034216756087694060",
    "name": "Tiny house among the redwoods + hot tub",
    "title": "Guesthouse in Cazadero",
-   "description": "Redwood tiny house with a private hot tub",
+   "description": "Tiny house among the redwoods + hot tub",
    "link": "https://www.airbnb.com/rooms/1034216756087694060",
    "rating": 4.95,
-   "reviews": 96,
+   "reviews": 97,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1034216756087694060/original/311d63c5-f565-462e-bc20-df3aa701d0e0.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 257,
-      "value_score": 62,
-      "price_vs_area_pct": -11,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 250,
+      "value_score": 68,
+      "price_vs_area_pct": -21,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 242,
@@ -344,7 +344,7 @@
    "id": "33916149",
    "name": "Romantic Russian River Garden Cottage",
    "title": "Cottage in Monte Rio",
-   "description": "Redwood garden cottage with a 240 sq ft deck and fireplace",
+   "description": "Romantic Russian River Garden Cottage",
    "link": "https://www.airbnb.com/rooms/33916149",
    "rating": 5.0,
    "reviews": 35,
@@ -353,19 +353,21 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-33916149/original/0d7289a7-1529-4c15-9ffe-65a0bb97e85d.jpg",
    "drive_hours": 1.4,
-   "area": "Russian River",
-   "seen": "2026-12-09",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 352,
-      "value_score": 59,
-      "price_vs_area_pct": 25,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 58,
+      "price_vs_area_pct": 11,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 38.46947,
+   "lon": -123.03023
   },
   "805913143627372882": {
    "id": "805913143627372882",
@@ -1230,17 +1232,17 @@
    "id": "692084894102735219",
    "name": "Immersive Stylish Cabin with Sauna",
    "title": "Cabin in Monte Rio",
-   "description": "Private sauna, deck, and forest seclusion",
+   "description": "Immersive Stylish Cabin with Sauna",
    "link": "https://www.airbnb.com/rooms/692084894102735219",
    "rating": 4.97,
-   "reviews": 154,
+   "reviews": 156,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-692084894102735219/original/873db873-5f33-4d7f-b220-56d37e50eaec.jpeg",
    "drive_hours": 1.4,
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -1252,10 +1254,10 @@
      },
      "planned": {
       "nightly": 350,
-      "value_score": 48,
-      "price_vs_area_pct": 22,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "value_score": 52,
+      "price_vs_area_pct": 10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -1429,26 +1431,26 @@
   "53572054": {
    "id": "53572054",
    "name": "Walk to the Beach, Ocean Views on Salmon Creek",
-   "title": "Walk to the Beach, Ocean Views on Salmon Creek",
-   "description": "Waterfront ocean views and beach access",
+   "title": "Cottage in Bodega Bay",
+   "description": "Walk to the Beach, Ocean Views on Salmon Creek",
    "link": "https://www.airbnb.com/rooms/53572054",
    "rating": 4.93,
-   "reviews": 0,
+   "reviews": 405,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-53572054/original/a2bb32f2-9c88-4d54-aec0-cceeb582ce40.jpeg",
    "drive_hours": 1.3,
    "area": "Jenner and Bodega Bay",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 346,
-      "value_score": 38,
-      "price_vs_area_pct": 12,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "nightly": 308,
+      "value_score": 40,
+      "price_vs_area_pct": -3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 278,
@@ -1625,7 +1627,7 @@
    "id": "13141446",
    "name": "CASA DE CAZA Creek | Fireplace | Hot Tub",
    "title": "Cabin in Cazadero",
-   "description": "Creekside cabin with a hot tub and fireplace",
+   "description": "CASA DE CAZA Creek | Fireplace | Hot Tub",
    "link": "https://www.airbnb.com/rooms/13141446",
    "rating": 4.97,
    "reviews": 516,
@@ -1634,16 +1636,16 @@
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/a15f5a44-cbcf-4a96-83ea-26a450cd0f37.jpg",
    "drive_hours": 1.5,
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 355,
-      "value_score": 48,
-      "price_vs_area_pct": 23,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "value_score": 52,
+      "price_vs_area_pct": 12,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -2301,17 +2303,17 @@
    "id": "19523140",
    "name": "River Edge Retreat",
    "title": "Bungalow in Duncans Mills",
-   "description": "Light-filled cabin on the Russian River",
+   "description": "River Edge Retreat",
    "link": "https://www.airbnb.com/rooms/19523140",
    "rating": 4.9,
-   "reviews": 411,
+   "reviews": 412,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 3,
-   "image": "https://a0.muscache.com/im/pictures/c36b295a-32db-4539-8efb-852686226e3f.jpg",
+   "image": "https://a0.muscache.com/im/pictures/349eb430-f67d-4b17-837b-274e89629315.jpg",
    "drive_hours": 1.4,
-   "area": "Sonoma Coast",
-   "seen": "2026-12-09",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -2320,9 +2322,18 @@
       "price_vs_area_pct": -26,
       "check_in": "2026-12-11",
       "checked": "2026-12-09"
+     },
+     "planned": {
+      "nightly": 266,
+      "value_score": 34,
+      "price_vs_area_pct": -16,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 38.44432,
+   "lon": -123.0655
   },
   "908900262266887471": {
    "id": "908900262266887471",
@@ -2517,26 +2528,26 @@
   "5805327": {
    "id": "5805327",
    "name": "Mendocino Redwoods Cabin w/ Trail to Stream",
-   "title": "Mendocino Redwoods Cabin w/ Trail to Stream",
-   "description": "Handcrafted cabin among 600-year-old redwoods",
+   "title": "Cabin in Little River",
+   "description": "Redwood cabin with a private stream trail",
    "link": "https://www.airbnb.com/rooms/5805327",
    "rating": 4.95,
-   "reviews": 0,
+   "reviews": 165,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-5805327/original/5918a878-1529-480a-854b-70f96cc5fa62.jpeg",
    "drive_hours": 3.0,
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 329,
-      "value_score": 39,
-      "price_vs_area_pct": 12,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 45,
+      "price_vs_area_pct": -2,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 369,
@@ -2565,16 +2576,16 @@
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-53632095/original/54fff67e-681d-48b3-9741-053b1ce07808.jpeg",
    "drive_hours": 2.9,
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 398,
-      "value_score": 27,
-      "price_vs_area_pct": 35,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 54,
+      "price_vs_area_pct": 19,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 398,
@@ -2592,25 +2603,25 @@
    "id": "737077853265399620",
    "name": "Cozy Sea View Cabin with Ocean Views",
    "title": "Home in Manchester",
-   "description": "Cozy Sea View Cabin with Ocean Views",
+   "description": "Waterfront cabin with a private hot tub",
    "link": "https://www.airbnb.com/rooms/737077853265399620",
-   "rating": 4.9,
-   "reviews": 166,
+   "rating": 4.88,
+   "reviews": 167,
    "guest_favorite": true,
    "bedrooms": 1,
-   "beds": 3,
+   "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-737077853265399620/original/541d24c4-0b8e-4cab-b3b8-77c3c25b4113.jpeg",
    "drive_hours": 2.7,
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 348,
-      "value_score": 9,
-      "price_vs_area_pct": 27,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 342,
+      "value_score": 2,
+      "price_vs_area_pct": 2,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -2621,7 +2632,7 @@
    "id": "1614923787088546449",
    "name": "A Round in the Redwoods - Redwood Retreat House",
    "title": "Home in Philo",
-   "description": "A Round in the Redwoods - Redwood Retreat House",
+   "description": "Redwood retreat on 10 private acres",
    "link": "https://www.airbnb.com/rooms/1614923787088546449",
    "rating": 5.0,
    "reviews": 34,
@@ -2630,16 +2641,16 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1614923787088546449/original/c6b74d2c-37d9-4835-908c-3c7caf3838e4.jpeg",
    "drive_hours": 2.8,
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 264,
-      "value_score": 69,
-      "price_vs_area_pct": -4,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 270,
+      "value_score": 77,
+      "price_vs_area_pct": -19,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -2678,26 +2689,26 @@
   "17587398": {
    "id": "17587398",
    "name": "Mendocino Ocean View Cottage",
-   "title": "Mendocino Ocean View Cottage",
+   "title": "Cottage in Caspar",
    "description": "Solar-powered cottage with ocean views",
    "link": "https://www.airbnb.com/rooms/17587398",
    "rating": 4.95,
-   "reviews": 0,
+   "reviews": 883,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/2c3e9fd5-d630-4cf8-b617-2552e8f177b0.jpg",
    "drive_hours": 3.2,
    "area": "Mendocino",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 290,
-      "value_score": 49,
-      "price_vs_area_pct": 0,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "nightly": 272,
+      "value_score": 57,
+      "price_vs_area_pct": -10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 288,
@@ -2774,26 +2785,26 @@
   "648080817552696500": {
    "id": "648080817552696500",
    "name": "Craftsman Cabin in Redwood Retreat Setting",
-   "title": "Craftsman Cabin in Redwood Retreat Setting",
-   "description": "23-acre redwood retreat with a deck, fire pit, & waterfall trail",
+   "title": "Cabin in Mendocino",
+   "description": "Craftsman cabin on 23 redwood acres",
    "link": "https://www.airbnb.com/rooms/648080817552696500",
    "rating": 4.79,
-   "reviews": 0,
+   "reviews": 319,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-648080817552696500/original/996413be-10c1-4870-8a48-c4b1a5506e41.jpeg",
    "drive_hours": 3.1,
    "area": "Mendocino",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 376,
-      "value_score": 25,
-      "price_vs_area_pct": 30,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "nightly": 368,
+      "value_score": 0,
+      "price_vs_area_pct": 21,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 368,
@@ -2812,26 +2823,26 @@
   "849364866627517057": {
    "id": "849364866627517057",
    "name": "Mendocino Coast Townhouse - OCEAN VIEWS",
-   "title": "Mendocino Coast Townhouse - OCEAN VIEWS",
+   "title": "Guesthouse in Little River",
    "description": "Ocean views from a private balcony",
    "link": "https://www.airbnb.com/rooms/849364866627517057",
    "rating": 4.95,
-   "reviews": 0,
+   "reviews": 314,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-849364866627517057/original/92063805-94a5-414c-ad7f-fa9501a4036c.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-849364866627517057/original/6c0e038b-ca62-44c6-a546-2ecef6f7a640.jpeg",
    "drive_hours": 3.0,
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 384,
-      "value_score": 29,
-      "price_vs_area_pct": 30,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 33,
+      "price_vs_area_pct": 15,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -2917,26 +2928,26 @@
   "6887064": {
    "id": "6887064",
    "name": "Water Tower Retreat",
-   "title": "Water Tower Retreat",
-   "description": "Nestled in redwoods, with a private garden",
+   "title": "Tiny home in Elk",
+   "description": "Water tower retreat nestled in redwoods",
    "link": "https://www.airbnb.com/rooms/6887064",
    "rating": 4.98,
-   "reviews": 0,
+   "reviews": 943,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/4d64ae65-5eba-43a0-98ba-70881def73de.jpg",
+   "image": "https://a0.muscache.com/im/pictures/1007ea7e-ba3e-4ee0-9937-00e86a2fff2b.jpg",
    "drive_hours": 2.9,
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 243,
-      "value_score": 57,
-      "price_vs_area_pct": -18,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 86,
+      "price_vs_area_pct": -27,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -3600,18 +3611,18 @@
   "899918524175151855": {
    "id": "899918524175151855",
    "name": "Peaceful Mendocino Cottage Surrounded By Redwoods",
-   "title": "Peaceful Mendocino Cottage Surrounded By Redwoods",
+   "title": "Cottage in Mendocino",
    "description": "Redwood cottage with an on-site trail",
    "link": "https://www.airbnb.com/rooms/899918524175151855",
    "rating": 4.97,
-   "reviews": 0,
+   "reviews": 94,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-899918524175151855/original/d1292317-4197-457f-b071-c2af130425ad.jpeg",
    "drive_hours": 3.0,
    "area": "Mendocino",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -3620,6 +3631,13 @@
       "price_vs_area_pct": 2,
       "check_in": "2026-12-18",
       "checked": "2026-12-10"
+     },
+     "planned": {
+      "nightly": 302,
+      "value_score": 55,
+      "price_vs_area_pct": 0,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -3829,18 +3847,18 @@
   "1398775734103672356": {
    "id": "1398775734103672356",
    "name": "The Dome in the redwood",
-   "title": "The Dome in the redwood",
+   "title": "Dome in Albion",
    "description": "Redwood dome with a private outdoor tub",
    "link": "https://www.airbnb.com/rooms/1398775734103672356",
    "rating": 4.96,
-   "reviews": 0,
+   "reviews": 46,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1398775734103672356/original/9a9f1b44-cbf7-4309-b3ec-fa3d5d608310.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1398775734103672356/original/f57a2d33-57eb-4298-b85e-6a56b7c9f8fa.jpeg",
    "drive_hours": 3.0,
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -3849,6 +3867,13 @@
       "price_vs_area_pct": 26,
       "check_in": "2026-12-18",
       "checked": "2026-12-10"
+     },
+     "planned": {
+      "nightly": 352,
+      "value_score": 43,
+      "price_vs_area_pct": 5,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -4769,28 +4794,30 @@
    "id": "53683012",
    "name": "Waterfront Carriage House on Tomales Bay with Dock",
    "title": "Guesthouse in Marshall",
-   "description": "Waterfront dock, beach access, and fireplace",
+   "description": "Waterfront on Tomales Bay with a private dock",
    "link": "https://www.airbnb.com/rooms/53683012",
    "rating": 4.94,
    "reviews": 49,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 3,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-53683012/original/170efda3-7fd3-4bc1-b7a3-f36fa6b8d7c0.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-53683012/original/4720bd51-0e86-4a64-bfe8-be2c008253db.jpeg",
    "drive_hours": 1.0,
-   "area": "Point Reyes",
-   "seen": "2026-12-09",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 388,
-      "value_score": 27,
-      "price_vs_area_pct": 31,
-      "check_in": "2026-12-11",
-      "checked": "2026-12-09"
+      "nightly": 345,
+      "value_score": 34,
+      "price_vs_area_pct": 17,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 38.1915,
+   "lon": -122.91663
   },
   "47488381": {
    "id": "47488381",
@@ -5045,17 +5072,17 @@
    "id": "7379857",
    "name": "The Roost - Sun Room",
    "title": "Guesthouse in Healdsburg",
-   "description": "1860s charm with a private sun porch",
+   "description": "1860s farmhouse with a private porch",
    "link": "https://www.airbnb.com/rooms/7379857",
    "rating": 4.94,
-   "reviews": 380,
+   "reviews": 383,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzM3OTg1Nw%3D%3D/original/afc8a723-c65d-40a7-a947-cc7eb3173916.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzM3OTg1Nw%3D%3D/original/57d0b746-89eb-4acc-9a28-3c33fc28a5e9.jpeg",
    "drive_hours": 1.5,
-   "area": "Healdsburg",
-   "seen": "2026-12-09",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -5064,9 +5091,18 @@
       "price_vs_area_pct": 6,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 260,
+      "value_score": 58,
+      "price_vs_area_pct": -12,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 38.61154,
+   "lon": -122.86702
   },
   "869083": {
    "id": "869083",
@@ -5184,10 +5220,10 @@
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52941476/original/db6d40f5-0484-4099-b2c5-c40aa6a02ba6.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52941476/original/b772e40b-b853-44d9-81a0-fd92bb5f7361.jpeg",
    "drive_hours": 1.5,
-   "area": "Healdsburg and Dry Creek",
-   "seen": "2026-12-16",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -5198,13 +5234,11 @@
       "checked": "2026-12-16"
      },
      "last_minute": {
-      "nightly": 358,
-      "value_score": 16,
-      "price_vs_area_pct": 16,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-16",
-      "discount_pct": 0,
-      "deal": false
+      "nightly": 368,
+      "value_score": 14,
+      "price_vs_area_pct": 35,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -5280,7 +5314,7 @@
    "id": "897937482392009966",
    "name": "Eco Modern Casita in the Vineyards",
    "title": "Farm stay in Healdsburg",
-   "description": "Vineyard casita in Dry Creek Valley",
+   "description": "Eco casita in the Napa vineyards",
    "link": "https://www.airbnb.com/rooms/897937482392009966",
    "rating": 4.9,
    "reviews": 107,
@@ -5289,8 +5323,8 @@
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6ODk3OTM3NDgyMzkyMDA5OTY2/original/cdd27b8a-59ab-4b6d-8a18-52d7b383fe8a.jpeg",
    "drive_hours": 1.6,
-   "area": "Healdsburg and Dry Creek",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -5302,10 +5336,10 @@
      },
      "last_minute": {
       "nightly": 300,
-      "value_score": 29,
-      "price_vs_area_pct": -3,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-16"
+      "value_score": 28,
+      "price_vs_area_pct": 2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    },
@@ -9246,27 +9280,29 @@
    "id": "1466881928715801833",
    "name": "Rustic Modern Cabin - 1 block from the Lake - A/C",
    "title": "Tiny home in Kings Beach",
-   "description": "Beach access, 1 block from Lake Tahoe",
+   "description": "Rustic modern cabin, one block from Tahoe",
    "link": "https://www.airbnb.com/rooms/1466881928715801833",
    "rating": 4.99,
-   "reviews": 77,
+   "reviews": 78,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ2Njg4MTkyODcxNTgwMTgzMw==/original/40913daf-fe5b-4239-86e1-40ba14e57eba.jpeg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 284,
-      "value_score": 87,
-      "price_vs_area_pct": -19,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 92,
+      "price_vs_area_pct": -17,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.23896,
+   "lon": -120.02716
   },
   "1211825722804585290": {
    "drive_hours": 4.0,
@@ -9300,7 +9336,7 @@
    "id": "32423319",
    "name": "Tahoe Getaway",
    "title": "Condo in Tahoe Vista",
-   "description": "Jacuzzi, sauna, and pool",
+   "description": "Jacuzzi, sauna, and a fireplace near Tahoe",
    "link": "https://www.airbnb.com/rooms/32423319",
    "rating": 4.79,
    "reviews": 248,
@@ -9308,19 +9344,21 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/a044834a-cdf8-4a28-bef9-4609e8cc527b.jpg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 346,
-      "value_score": 0,
-      "price_vs_area_pct": -1,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 296,
+      "value_score": 14,
+      "price_vs_area_pct": -14,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.18975,
+   "lon": -120.10944
   },
   "893614521191065521": {
    "drive_hours": 4.0,
@@ -9543,7 +9581,7 @@
    "id": "63535",
    "name": "Studio Near Tahoe City, California",
    "title": "Guest suite in Dollar Point",
-   "description": "Private studio near Tahoe City",
+   "description": "Private studio with a trailhead nearby",
    "link": "https://www.airbnb.com/rooms/63535",
    "rating": 4.87,
    "reviews": 724,
@@ -9551,35 +9589,37 @@
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/419968/f2b85bb1_original.jpg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 259,
-      "value_score": 60,
-      "price_vs_area_pct": -26,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 234,
+      "value_score": 78,
+      "price_vs_area_pct": -32,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.20995,
+   "lon": -120.10327
   },
   "1605545253483438034": {
    "drive_hours": 4.0,
    "id": "1605545253483438034",
    "name": "Luxury Suite - Walk to Beach",
    "title": "Condo in Incline Village",
-   "description": "Newly remodeled suite, 7 min to Ski Beach",
+   "description": "Newly remodeled near Ski Beach",
    "link": "https://www.airbnb.com/rooms/1605545253483438034",
-   "rating": 4.92,
-   "reviews": 13,
+   "rating": 4.93,
+   "reviews": 14,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 3,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1605545253483438034/original/451196d2-e2a8-40af-8225-8561ed57ee6b.jpeg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1605545253483438034/original/87d561dd-a774-4c0e-a8a0-c387f026afe8.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -9588,9 +9628,18 @@
       "price_vs_area_pct": -16,
       "check_in": "2027-01-15",
       "checked": "2026-12-09"
+     },
+     "last_minute": {
+      "nightly": 350,
+      "value_score": 48,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.24385,
+   "lon": -119.94057
   },
   "974877556822252062": {
    "drive_hours": 4.0,
@@ -10415,8 +10464,8 @@
    "bedrooms": null,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-18616794/original/7565d06a-057d-49be-8744-a97a06055277.jpeg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -10425,9 +10474,18 @@
       "price_vs_area_pct": -5,
       "check_in": "2026-12-11",
       "checked": "2026-12-09"
+     },
+     "planned": {
+      "nightly": 388,
+      "value_score": 25,
+      "price_vs_area_pct": 13,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.24061,
+   "lon": -120.05809
   },
   "89514": {
    "drive_hours": 3.9,
@@ -10577,8 +10635,8 @@
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/1bf727fb-41dd-4a7a-a00e-16a096f13d92.jpg",
-   "area": "North Lake Tahoe",
-   "seen": "2026-12-09",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -10587,9 +10645,18 @@
       "price_vs_area_pct": -11,
       "check_in": "2026-12-11",
       "checked": "2026-12-09"
+     },
+     "planned": {
+      "nightly": 357,
+      "value_score": 45,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.23906,
+   "lon": -120.03713
   },
   "45056572": {
    "drive_hours": 4.0,
@@ -10677,27 +10744,29 @@
    "id": "1140222711898672758",
    "name": "Light-Filled Nevada City Suite 5 min Walk to Town",
    "title": "Apartment in Nevada City",
-   "description": "Nine windows over the Sierra foothills",
+   "description": "Light-filled 1930s suite with 9 windows & foothill views",
    "link": "https://www.airbnb.com/rooms/1140222711898672758",
    "rating": 4.99,
-   "reviews": 148,
+   "reviews": 151,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1140222711898672758/original/ae877518-6345-4658-bc20-125d13d3904b.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 178,
-      "value_score": 83,
-      "price_vs_area_pct": -21,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 84,
+      "price_vs_area_pct": -25,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.2631,
+   "lon": -121.0248
   },
   "637573639921074226": {
    "drive_hours": 3.1,
@@ -10731,108 +10800,116 @@
    "id": "38074522",
    "name": "Sugarloaf Madrone Studio",
    "title": "Home in Nevada City",
-   "description": "Mountain-view studio with bamboo ceilings",
+   "description": "100% solar studio with mountain views, a private deck, and a loft",
    "link": "https://www.airbnb.com/rooms/38074522",
    "rating": 4.96,
-   "reviews": 212,
+   "reviews": 215,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-38074522/original/7d3b4e2e-8422-4cdc-aa81-2e58b1639a69.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MzgwNzQ1MjI%3D/original/951c9018-95e8-47d7-bd7f-d133af4ab356.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 231,
-      "value_score": 46,
-      "price_vs_area_pct": 2,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 206,
+      "value_score": 56,
+      "price_vs_area_pct": -13,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.2723,
+   "lon": -121.0201
   },
   "1706599013658297425": {
    "drive_hours": 3.1,
    "id": "1706599013658297425",
    "name": "Earthen Sanctuary wood fired hot tub & Sauna",
    "title": "Guesthouse in Nevada City",
-   "description": "Earthen sanctuary with wood-fired hot tub",
+   "description": "5-acre sanctuary with a wood-fired hot tub, sauna, & cold plunge",
    "link": "https://www.airbnb.com/rooms/1706599013658297425",
    "rating": 5.0,
-   "reviews": 21,
+   "reviews": 24,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1706599013658297425/original/0e476adf-9c39-4f09-aa75-ebbdb19f4e0a.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1706599013658297425/original/dd68a51a-6687-46b9-b918-ef9da84be00d.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 354,
-      "value_score": 31,
-      "price_vs_area_pct": 57,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 37,
+      "price_vs_area_pct": 49,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.289,
+   "lon": -121.0237
   },
   "1022720509494637342": {
    "drive_hours": 3.1,
    "id": "1022720509494637342",
    "name": "Sunrise Suite at the Gold City Getaway",
    "title": "Apartment in Nevada City",
-   "description": "1880 Victorian with a clawfoot tub",
+   "description": "1880s Victorian with a clawfoot tub and private entrance",
    "link": "https://www.airbnb.com/rooms/1022720509494637342",
-   "rating": 4.98,
-   "reviews": 294,
+   "rating": 4.97,
+   "reviews": 300,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1022720509494637342/original/429d3032-43a1-46c3-8e08-8e58ed0c2ca7.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 172,
-      "value_score": 80,
-      "price_vs_area_pct": -24,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 152,
+      "value_score": 81,
+      "price_vs_area_pct": -36,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.26279,
+   "lon": -121.01825
   },
   "14859627": {
    "drive_hours": 3.1,
    "id": "14859627",
    "name": "Chic Downtown Designer Apt  ~ 750 sq ft.",
    "title": "Guest suite in Nevada City",
-   "description": "1865 Victorian one block from downtown",
+   "description": "1865 Victorian, 2 min to downtown, with a deep soaking tub",
    "link": "https://www.airbnb.com/rooms/14859627",
    "rating": 4.95,
-   "reviews": 731,
+   "reviews": 736,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-14859627/original/5bff01a3-dc35-4169-b4d2-681075e09726.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 210,
+      "nightly": 216,
       "value_score": 46,
-      "price_vs_area_pct": -7,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "price_vs_area_pct": -9,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.2644,
+   "lon": -121.0214
   },
   "54036794": {
    "drive_hours": 3.1,
@@ -10866,7 +10943,7 @@
    "id": "1332123585648185462",
    "name": "Family Friendly Downtown Nevada City Bungalow",
    "title": "Guesthouse in Nevada City",
-   "description": "Light-filled bungalow with a fire pit",
+   "description": "Downtown hideaway with a large deck, fire pit, & record player",
    "link": "https://www.airbnb.com/rooms/1332123585648185462",
    "rating": 5.0,
    "reviews": 139,
@@ -10874,73 +10951,79 @@
    "bedrooms": 1,
    "beds": 4,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1332123585648185462/original/18d0ab10-9b7a-424f-9bf5-52c17ef8a888.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 242,
-      "value_score": 68,
-      "price_vs_area_pct": 7,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "nightly": 240,
+      "value_score": 71,
+      "price_vs_area_pct": 1,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.2651,
+   "lon": -121.0219
   },
   "18407133": {
    "drive_hours": 3.1,
    "id": "18407133",
    "name": "The Fox Den",
    "title": "Cottage in Nevada City",
-   "description": "Historic gem with a working fireplace",
+   "description": "Historic downtown hideaway with a fireplace & private balcony",
    "link": "https://www.airbnb.com/rooms/18407133",
    "rating": 4.96,
-   "reviews": 259,
+   "reviews": 262,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/410e98c2-878c-4f4f-8aa6-09cf45a6337c.jpg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 289,
-      "value_score": 31,
-      "price_vs_area_pct": 28,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 35,
+      "price_vs_area_pct": 22,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.26226,
+   "lon": -121.01869
   },
   "47786943": {
    "drive_hours": 3.1,
    "id": "47786943",
    "name": "Designer Gold Miner’s Cabin on Pond-Fully Restored",
    "title": "Cabin in Nevada City",
-   "description": "Restored gold miner’s cabin on a pond",
+   "description": "Pondfront cabin with a hot tub, fireplace, and large deck",
    "link": "https://www.airbnb.com/rooms/47786943",
-   "rating": 4.9,
-   "reviews": 177,
+   "rating": 4.91,
+   "reviews": 180,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-47786943/original/d6af1be5-f1c4-4360-9c0f-88c2ca8b7969.jpeg",
-   "area": "Gold Country",
-   "seen": "2026-12-09",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 298,
-      "value_score": 0,
-      "price_vs_area_pct": 32,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-09"
+      "value_score": 1,
+      "price_vs_area_pct": 26,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
-   }
+   },
+   "lat": 39.27123,
+   "lon": -121.00584
   },
   "52714674": {
    "drive_hours": 3.1,
@@ -12158,17 +12241,17 @@
    "lon": -123.73053,
    "id": "1173227591350770811",
    "name": "New! Super Luxe cabin 8",
-   "title": "New! Super Luxe cabin 8",
-   "description": "Redwood glamping with a full-wall forest view",
+   "title": "Tent in Mendocino",
+   "description": "Luxe cabin with a heated king bed & full-wall forest views",
    "link": "https://www.airbnb.com/rooms/1173227591350770811",
    "rating": 5.0,
-   "reviews": 0,
+   "reviews": 39,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1173227591350770811/original/54f7a268-a702-489b-8e71-81d8563371e6.jpeg",
-   "area": "Mendocino",
-   "seen": "2026-12-10",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -12179,13 +12262,11 @@
       "checked": "2026-12-10"
      },
      "last_minute": {
-      "nightly": 231,
-      "value_score": 65,
-      "price_vs_area_pct": -20,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-10",
-      "discount_pct": 8,
-      "deal": false
+      "nightly": 261,
+      "value_score": 70,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -12350,25 +12431,25 @@
    "lon": -123.79177,
    "id": "2956330",
    "name": "Serenity",
-   "title": "Serenity",
-   "description": "Ocean-view deck on a quiet hilltop",
+   "title": "Cottage in Mendocino",
+   "description": "Private deck with ocean views, on a quiet 5-acre hilltop",
    "link": "https://www.airbnb.com/rooms/2956330",
    "rating": 4.95,
-   "reviews": 0,
+   "reviews": 272,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/cfdba7c8-21bc-42d9-8559-4011a7aaac0e.jpg",
-   "area": "Mendocino",
-   "seen": "2026-12-10",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 300,
-      "value_score": 47,
-      "price_vs_area_pct": 4,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-10"
+      "value_score": 39,
+      "price_vs_area_pct": 15,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -12495,25 +12576,25 @@
    "lon": -123.70495,
    "id": "18407769",
    "name": "Cozy Cottage in the Redwoods ('Hammer House')",
-   "title": "Cozy Cottage in the Redwoods ('Hammer House')",
-   "description": "Nautical-themed cottage among the redwoods",
+   "title": "Home in Mendocino",
+   "description": "Cozy nautical cottage with a fireplace, fire pit, and BBQ",
    "link": "https://www.airbnb.com/rooms/18407769",
    "rating": 4.93,
-   "reviews": 0,
+   "reviews": 116,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 3,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTg0MDc3Njk%3D/original/766a9968-b6ab-4c9b-8622-cbd99c73b601.jpeg",
-   "area": "Mendocino",
-   "seen": "2026-12-10",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 288,
-      "value_score": 50,
-      "price_vs_area_pct": 0,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-10"
+      "value_score": 31,
+      "price_vs_area_pct": 10,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -12582,25 +12663,25 @@
    "lon": -123.7141,
    "id": "1558665660517649382",
    "name": "Oceanview Studio - Beach, Fireplace & Deck",
-   "title": "Oceanview Studio - Beach, Fireplace & Deck",
-   "description": "Ocean views, fireplace, and deck near beach",
+   "title": "Home in Elk",
+   "description": "Ocean views with a fireplace and deck",
    "link": "https://www.airbnb.com/rooms/1558665660517649382",
    "rating": 4.95,
-   "reviews": 0,
+   "reviews": 21,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1558665660517649382/original/48426cde-b949-43cb-86d0-43c4f4b56d16.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1558665660517649382/original/851d6004-b5fb-4032-b0f1-0e3f35e951eb.jpeg",
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 230,
-      "value_score": 61,
-      "price_vs_area_pct": -22,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "nightly": 233,
+      "value_score": 69,
+      "price_vs_area_pct": -30,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 230,
@@ -12783,25 +12864,25 @@
    "lon": -123.76895,
    "id": "1637901757161317557",
    "name": "Sunset Studio — Albion (near Mendocino)",
-   "title": "Sunset Studio — Albion (near Mendocino)",
+   "title": "Guesthouse in Albion",
    "description": "Oceanfront studio with a wood stove",
    "link": "https://www.airbnb.com/rooms/1637901757161317557",
    "rating": 4.85,
-   "reviews": 0,
+   "reviews": 26,
    "guest_favorite": true,
    "bedrooms": null,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1637901757161317557/original/59f4df48-30b4-4352-b694-3e388f192c2a.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1637901757161317557/original/24599c06-a4d5-4509-97e7-ee5e2badcefa.jpeg",
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 210,
-      "value_score": 66,
-      "price_vs_area_pct": -29,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "nightly": 175,
+      "value_score": 57,
+      "price_vs_area_pct": -48,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 190,
@@ -12975,25 +13056,25 @@
    "lon": -123.76819,
    "id": "49951585",
    "name": "Mendocino Coast Hideaway",
-   "title": "Mendocino Coast Hideaway",
-   "description": "Perched over the Albion River",
+   "title": "Guest suite in Albion",
+   "description": "Perched over the river, with a private balcony & sunset views",
    "link": "https://www.airbnb.com/rooms/49951585",
    "rating": 4.93,
-   "reviews": 0,
+   "reviews": 41,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/f71a81d8-09c1-4dd5-bc7e-b49e5887dc0b.jpg",
    "area": "Elk and Albion",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
       "nightly": 262,
-      "value_score": 53,
-      "price_vs_area_pct": -6,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-10"
+      "value_score": 39,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -13171,13 +13252,13 @@
    "description": "Redwood cabin with 3 decks and a fireplace",
    "link": "https://www.airbnb.com/rooms/45828719",
    "rating": 5.0,
-   "reviews": 326,
+   "reviews": 328,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-45828719/original/b6a3712a-9d40-48b3-bc79-1baac1eb7a88.jpeg",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-45828719/original/ccecae4f-318d-45fc-b439-c7643a311641.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -13186,6 +13267,13 @@
       "price_vs_area_pct": 25,
       "check_in": "2026-12-18",
       "checked": "2026-12-16"
+     },
+     "planned": {
+      "nightly": 375,
+      "value_score": 56,
+      "price_vs_area_pct": 20,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -13254,17 +13342,17 @@
    "lon": -123.52143,
    "id": "1659584616480685965",
    "name": "Ocean view home with stone fireplace, dog-friendly",
-   "title": "Ocean view home with stone fireplace, dog-friendly",
+   "title": "Home in Sea Ranch",
    "description": "Ocean views with a stone fireplace",
    "link": "https://www.airbnb.com/rooms/1659584616480685965",
    "rating": 4.7,
-   "reviews": 0,
+   "reviews": 20,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1659584616480685965/original/515d17d5-641f-4e54-b9d4-d5c6bc158a32.jpeg",
    "area": "Sea Ranch and Gualala",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -13273,6 +13361,13 @@
       "price_vs_area_pct": 17,
       "check_in": "2026-12-18",
       "checked": "2026-12-10"
+     },
+     "planned": {
+      "nightly": 388,
+      "value_score": 0,
+      "price_vs_area_pct": 24,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -13283,25 +13378,25 @@
    "lon": -123.53555,
    "id": "1649247975004891937",
    "name": "Gualala cabin with gas fireplace",
-   "title": "Gualala cabin with gas fireplace",
+   "title": "Home in Mendocino County",
    "description": "Ocean views with a gas fireplace",
    "link": "https://www.airbnb.com/rooms/1649247975004891937",
    "rating": 4.86,
-   "reviews": 0,
+   "reviews": 162,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649247975004891937/original/274b28a5-ebae-43c8-bd27-742424e2bbe7.jpeg",
-   "area": "Sea Ranch and Gualala",
-   "seen": "2026-12-10",
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649247975004891937/original/ad9d98bb-5458-43f2-9543-e0d69d6c89c5.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
-      "nightly": 280,
-      "value_score": 64,
-      "price_vs_area_pct": -14,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-10"
+      "nightly": 310,
+      "value_score": 6,
+      "price_vs_area_pct": 5,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -13399,25 +13494,25 @@
    "lon": -123.118,
    "id": "30440002",
    "name": "SueSea’s By the SeaShore\n\n",
-   "title": "SueSea’s By the SeaShore\n\n",
-   "description": "Waterfront suite with a private deck",
+   "title": "Guest suite in Jenner",
+   "description": "SueSea’s By the SeaShore\n\n",
    "link": "https://www.airbnb.com/rooms/30440002",
    "rating": 4.92,
-   "reviews": 0,
+   "reviews": 532,
    "guest_favorite": true,
-   "bedrooms": null,
+   "bedrooms": 1,
    "beds": 1,
-   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-30440002/original/f96cdc48-1137-4948-9efa-20e995536656.jpeg",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-30440002/original/9609e4de-de20-47ed-9e4a-f36d7ab84181.jpeg",
    "area": "Jenner and Bodega Bay",
-   "seen": "2026-12-10",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 273,
-      "value_score": 59,
-      "price_vs_area_pct": -12,
-      "check_in": "2027-01-15",
-      "checked": "2026-12-10"
+      "value_score": 44,
+      "price_vs_area_pct": -14,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 224,
@@ -13503,18 +13598,18 @@
    "lat": 38.451,
    "lon": -123.1144,
    "id": "1726506587636078257",
-   "name": "Sonoma Coast Cottage w/ Patio & Mountain Views",
+   "name": "Cozy Retreat w/ River & Mountain Views",
    "title": "Home in Jenner",
-   "description": "On the Russian River, with a fire pit",
+   "description": "Cozy Retreat w/ River & Mountain Views",
    "link": "https://www.airbnb.com/rooms/1726506587636078257",
-   "rating": 5.0,
-   "reviews": 14,
+   "rating": 4.93,
+   "reviews": 15,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1726506587636078257/original/df3330d0-2f7a-4738-9fed-99c9df66f4ba.jpeg",
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "last_minute": {
@@ -13526,10 +13621,10 @@
      },
      "planned": {
       "nightly": 386,
-      "value_score": 40,
-      "price_vs_area_pct": 34,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "value_score": 27,
+      "price_vs_area_pct": 22,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -16110,26 +16205,26 @@
    "lat": 38.4767,
    "lon": -123.02155,
    "id": "1735828672933445744",
-   "name": "Hot Tub Hideaway near the Russian River",
+   "name": "Redwood Cabin w/ Backyard & Hammock",
    "title": "Cabin in Monte Rio",
-   "description": "Hot tub, fireplace, and private deck",
+   "description": "Redwood Cabin w/ Backyard & Hammock",
    "link": "https://www.airbnb.com/rooms/1735828672933445744",
    "rating": 5.0,
-   "reviews": 5,
+   "reviews": 6,
    "guest_favorite": true,
    "bedrooms": 2,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1735828672933445744/original/1fd06ac1-ebbc-45fc-867b-c9e653219c53.jpeg",
-   "area": "Russian River redwoods",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 284,
-      "value_score": 60,
-      "price_vs_area_pct": -1,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 300,
+      "value_score": 57,
+      "price_vs_area_pct": -5,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -16681,7 +16776,7 @@
    "id": "813106925031205619",
    "name": "Modern + Quiet Creekside Guesthouse, Private Deck",
    "title": "Guesthouse in Glen Ellen",
-   "description": "Quiet creekside retreat with a private deck",
+   "description": "Modern creekside guesthouse with a deck",
    "link": "https://www.airbnb.com/rooms/813106925031205619",
    "rating": 4.99,
    "reviews": 206,
@@ -16689,8 +16784,8 @@
    "bedrooms": null,
    "beds": 1,
    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-813106925031205619/original/2875838a-d54d-4585-815f-a58cdc684360.jpeg",
-   "area": "Glen Ellen and Kenwood",
-   "seen": "2026-12-16",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -16702,12 +16797,10 @@
      },
      "last_minute": {
       "nightly": 242,
-      "value_score": 72,
-      "price_vs_area_pct": -7,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-16",
-      "discount_pct": 0,
-      "deal": false
+      "value_score": 88,
+      "price_vs_area_pct": -18,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -17469,7 +17562,7 @@
    "id": "4440948",
    "name": "Spacious Boonville Guest House",
    "title": "Cottage in Boonville",
-   "description": "Spacious Boonville Guest House",
+   "description": "Country rustic on 5 acres near wineries",
    "link": "https://www.airbnb.com/rooms/4440948",
    "rating": 4.96,
    "reviews": 208,
@@ -17477,8 +17570,8 @@
    "bedrooms": 1,
    "beds": 3,
    "image": "https://a0.muscache.com/im/pictures/77651416/7443a44f_original.jpg",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -17487,6 +17580,13 @@
       "price_vs_area_pct": 4,
       "check_in": "2027-01-22",
       "checked": "2026-12-16"
+     },
+     "last_minute": {
+      "nightly": 285,
+      "value_score": 60,
+      "price_vs_area_pct": 5,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -17565,7 +17665,7 @@
    "id": "650247505785187945",
    "name": "Spacious 2 Bed Cabin with Pool Access",
    "title": "Cabin in Philo",
-   "description": "Pool access on a 160-acre eco retreat",
+   "description": "Wilderness cabin on a 160-acre retreat",
    "link": "https://www.airbnb.com/rooms/650247505785187945",
    "rating": 5.0,
    "reviews": 5,
@@ -17573,8 +17673,8 @@
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-650247505785187945/original/8ea37d34-27bc-4ae0-a9b3-2720dc8f81f0.png",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
@@ -17586,12 +17686,10 @@
      },
      "last_minute": {
       "nightly": 236,
-      "value_score": 64,
-      "price_vs_area_pct": -17,
-      "check_in": "2026-12-18",
-      "checked": "2026-12-16",
-      "discount_pct": 9,
-      "deal": false
+      "value_score": 63,
+      "price_vs_area_pct": -13,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -17611,16 +17709,16 @@
    "bedrooms": 2,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/811bf0cb-0b92-48bd-b481-a83a8920801e.jpg",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
-      "nightly": 373,
-      "value_score": 23,
-      "price_vs_area_pct": 36,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "nightly": 374,
+      "value_score": 29,
+      "price_vs_area_pct": 12,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      },
      "last_minute": {
       "nightly": 373,
@@ -17641,24 +17739,24 @@
    "id": "1009258",
    "name": "Big River Farm - \"The Zendo\"",
    "title": "Cabin in Mendocino",
-   "description": "Big River Farm - \"The Zendo\"",
+   "description": "Redwood house hidden in the forest",
    "link": "https://www.airbnb.com/rooms/1009258",
    "rating": 4.93,
-   "reviews": 483,
+   "reviews": 485,
    "guest_favorite": true,
    "bedrooms": 1,
    "beds": 2,
-   "image": "https://a0.muscache.com/im/pictures/d2d797e9-ec63-438b-83e1-44ba5b36e2ee.jpg",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTAwOTI1OA%3D%3D/original/33ffa107-27b9-4b17-9e41-e20f674db0e4.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 305,
-      "value_score": 33,
-      "price_vs_area_pct": 11,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "value_score": 38,
+      "price_vs_area_pct": -9,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -17737,7 +17835,7 @@
    "id": "11106436",
    "name": "Cozy cabin in the forest, 5 acres",
    "title": "Cottage in Caspar",
-   "description": "Cozy cabin in the forest, 5 acres",
+   "description": "Owner-built cabin with redwood beam ceilings",
    "link": "https://www.airbnb.com/rooms/11106436",
    "rating": 4.98,
    "reviews": 485,
@@ -17745,16 +17843,16 @@
    "bedrooms": 1,
    "beds": 2,
    "image": "https://a0.muscache.com/im/pictures/a4de0faa-ed63-4afd-943e-fb83cd9fc3d8.jpg",
-   "area": "Anderson Valley",
-   "seen": "2026-12-16",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
    "by_group": {
     "two": {
      "planned": {
       "nightly": 240,
-      "value_score": 77,
-      "price_vs_area_pct": -13,
-      "check_in": "2027-01-22",
-      "checked": "2026-12-16"
+      "value_score": 80,
+      "price_vs_area_pct": -21,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
      }
     }
    }
@@ -18289,6 +18387,3716 @@
      }
     }
    }
+  },
+  "26742637": {
+   "drive_hours": 3.7,
+   "lat": 39.0601,
+   "lon": -120.12916,
+   "id": "26742637",
+   "name": "Tahoma Cabin – EV Charger, Trails & Lake Access",
+   "title": "Cabin in Tahoma",
+   "description": "Renovated 1940s cabin with lake access",
+   "link": "https://www.airbnb.com/rooms/26742637",
+   "rating": 4.97,
+   "reviews": 149,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-26742637/original/dea5e798-ff3a-4ccc-9fcc-4c565761d1d8.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 356,
+      "value_score": 53,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "28403748": {
+   "drive_hours": 3.7,
+   "lat": 39.0586,
+   "lon": -120.13119,
+   "id": "28403748",
+   "name": "Easy Living",
+   "title": "Cabin in Tahoma",
+   "description": "Storybook cabin with a gas fireplace",
+   "link": "https://www.airbnb.com/rooms/28403748",
+   "rating": 4.91,
+   "reviews": 138,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-28403748/original/fa25c86b-754f-4c96-b491-9d34bf478de1.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 379,
+      "value_score": 22,
+      "price_vs_area_pct": 10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "903242858336529715": {
+   "drive_hours": 4.0,
+   "lat": 39.24312,
+   "lon": -120.01615,
+   "id": "903242858336529715",
+   "name": "Cozy Kings Beach Chalet near beach, trails & golf",
+   "title": "Chalet in Kings Beach",
+   "description": "Fireplace and blocks from Lake Tahoe",
+   "link": "https://www.airbnb.com/rooms/903242858336529715",
+   "rating": 4.92,
+   "reviews": 212,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-903242858336529715/original/7e9ace77-9ef0-4dbb-8f75-28b094c636fa.png",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 343,
+      "value_score": 40,
+      "price_vs_area_pct": 0,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1516087262318311376": {
+   "drive_hours": 4.0,
+   "lat": 39.24108,
+   "lon": -120.01873,
+   "id": "1516087262318311376",
+   "name": "Mountain Modern Mini Chalet -walk to lake & trails",
+   "title": "Tiny home in Kings Beach",
+   "description": "Artisan cabin with a clawfoot tub",
+   "link": "https://www.airbnb.com/rooms/1516087262318311376",
+   "rating": 5.0,
+   "reviews": 85,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1516087262318311376/original/dcd0175d-264b-48c9-9e02-e56fe116ba62.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 348,
+      "value_score": 65,
+      "price_vs_area_pct": 1,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "31517135": {
+   "drive_hours": 3.8,
+   "lat": 39.20687,
+   "lon": -120.09941,
+   "id": "31517135",
+   "name": "Summit Retreat",
+   "title": "Apartment in Carnelian Bay",
+   "description": "Gas fireplace with a trailhead nearby",
+   "link": "https://www.airbnb.com/rooms/31517135",
+   "rating": 4.95,
+   "reviews": 110,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-31517135/original/36492852-3871-46c3-81dd-1622ce631302.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 358,
+      "value_score": 45,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "20057248": {
+   "drive_hours": 3.8,
+   "lat": 39.2059,
+   "lon": -120.1039,
+   "id": "20057248",
+   "name": "Privacy high above the forest - “Tahoe Tree Haus”",
+   "title": "Guest suite in Carnelian Bay",
+   "description": "High above the forest with a jacuzzi",
+   "link": "https://www.airbnb.com/rooms/20057248",
+   "rating": 4.95,
+   "reviews": 327,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-20057248/original/81dda791-cad2-4c20-b179-3fe90271b323.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 335,
+      "value_score": 55,
+      "price_vs_area_pct": -2,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1551081805906412443": {
+   "drive_hours": 3.9,
+   "lat": 39.2414,
+   "lon": -120.0446,
+   "id": "1551081805906412443",
+   "name": "Charming Lake Tahoe Cabin near beaches and trails",
+   "title": "Home in Tahoe Vista",
+   "description": "5-minute walk to beaches, fenced backyard",
+   "link": "https://www.airbnb.com/rooms/1551081805906412443",
+   "rating": 5.0,
+   "reviews": 10,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1551081805906412443/original/baa327be-b099-44bc-8e46-b32c64ea7256.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 340,
+      "value_score": 56,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "38855878": {
+   "drive_hours": 3.9,
+   "lat": 39.23933,
+   "lon": -120.04414,
+   "id": "38855878",
+   "name": "Charming Cabin in Centrally Located Tahoe Vista",
+   "title": "Cabin in Tahoe Vista",
+   "description": "Vintage cabin 2 blocks from the beach",
+   "link": "https://www.airbnb.com/rooms/38855878",
+   "rating": 4.99,
+   "reviews": 130,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6Mzg4NTU4Nzg%3D/original/6a837c82-8a49-463b-92a0-bef7cc527e08.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 328,
+      "value_score": 72,
+      "price_vs_area_pct": -5,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "13144690": {
+   "drive_hours": 4.0,
+   "lat": 39.2444,
+   "lon": -119.9508,
+   "id": "13144690",
+   "name": "Steps from Lake Tahoe - Incline Village (McCloud)",
+   "title": "Condo in Incline Village",
+   "description": "Gas fireplace and vaulted ceilings near Tahoe",
+   "link": "https://www.airbnb.com/rooms/13144690",
+   "rating": 4.94,
+   "reviews": 291,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-13144690/original/0fd80add-bb19-4318-951f-6614c8008b95.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 306,
+      "value_score": 65,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "3378472": {
+   "drive_hours": 3.7,
+   "lat": 39.06922,
+   "lon": -120.13921,
+   "id": "3378472",
+   "name": "Magical West Shore Retreat",
+   "title": "Guesthouse in Tahoma",
+   "description": "Vaulted ceilings and lake access in Tahoe",
+   "link": "https://www.airbnb.com/rooms/3378472",
+   "rating": 4.88,
+   "reviews": 226,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/c8335f94-d81b-4373-98d5-71dcc9362697.jpg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 375,
+      "value_score": 12,
+      "price_vs_area_pct": 9,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1075618028367905460": {
+   "drive_hours": 3.8,
+   "lat": 39.3551,
+   "lon": -120.2588,
+   "id": "1075618028367905460",
+   "name": "Cozy Mountain Studio in Truckee",
+   "title": "Condo in Truckee",
+   "description": "Ski-in/ski-out with ski hill views",
+   "link": "https://www.airbnb.com/rooms/1075618028367905460",
+   "rating": 4.9,
+   "reviews": 67,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1075618028367905460/original/079996e5-cf1f-4b8c-b6f6-ba78e1557212.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 308,
+      "value_score": 52,
+      "price_vs_area_pct": -10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "44522699": {
+   "drive_hours": 3.8,
+   "lat": 38.99942,
+   "lon": -119.94456,
+   "id": "44522699",
+   "name": "The \"Canyon Loft\"",
+   "title": "Home in Zephyr Cove",
+   "description": "Private guest house near Lake Tahoe",
+   "link": "https://www.airbnb.com/rooms/44522699",
+   "rating": 4.97,
+   "reviews": 424,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/9b94acf1-bcc3-4a57-8fbf-ddcac6b78be0.jpg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 344,
+      "value_score": 59,
+      "price_vs_area_pct": 0,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1335594612202907604": {
+   "drive_hours": 3.9,
+   "lat": 39.2396,
+   "lon": -120.0492,
+   "id": "1335594612202907604",
+   "name": "Franciscan Lakeside # 29 by Hauserman Rental Group",
+   "title": "Home in Tahoe Vista",
+   "description": "Lakefront cottage with a private beach",
+   "link": "https://www.airbnb.com/rooms/1335594612202907604",
+   "rating": 5.0,
+   "reviews": 10,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1335594612202907604/original/354da08c-6026-48fe-9440-de39c0ddb67a.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 354,
+      "value_score": 50,
+      "price_vs_area_pct": 3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1529294301945867070": {
+   "drive_hours": 4.0,
+   "lat": 39.25441,
+   "lon": -120.04506,
+   "id": "1529294301945867070",
+   "name": "North Tahoe Ski Studio | Fireplace + Hot Tub",
+   "title": "Condo in Tahoe Vista",
+   "description": "Fireplace and hot tub near Northstar",
+   "link": "https://www.airbnb.com/rooms/1529294301945867070",
+   "rating": 4.79,
+   "reviews": 29,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-768302610080518459/original/5aa90a62-50c1-41b5-8dca-ac32d754a35a.png",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 352,
+      "value_score": 12,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "553574116813265494": {
+   "drive_hours": 3.7,
+   "lat": 38.92423,
+   "lon": -119.98627,
+   "id": "553574116813265494",
+   "name": "Tahoe studio #4 with kitchen and parking",
+   "title": "Apartment in South Lake Tahoe",
+   "description": "Home base on Lake Tahoe Boulevard",
+   "link": "https://www.airbnb.com/rooms/553574116813265494",
+   "rating": 4.91,
+   "reviews": 169,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-553574116813265494/original/44a28d50-82d1-4ad6-b1bb-e21e39dc28e1.jpeg",
+   "area": "Tahoe West Shore",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 228,
+      "value_score": 91,
+      "price_vs_area_pct": -35,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1305558832111189424": {
+   "drive_hours": 3.2,
+   "lat": 39.2633,
+   "lon": -120.9148,
+   "id": "1305558832111189424",
+   "name": "Cascade Dream",
+   "title": "Home in Nevada City",
+   "description": "Freshly remodeled, with lake access, a fireplace, a fire pit, and a private balcony",
+   "link": "https://www.airbnb.com/rooms/1305558832111189424",
+   "rating": 4.92,
+   "reviews": 96,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMwNTU1ODgzMjExMTE4OTQyNA==/original/6d9198f9-4b7d-44ab-a331-a41241eea5ed.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 314,
+      "value_score": 7,
+      "price_vs_area_pct": 32,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1041331910688588939": {
+   "drive_hours": 3.1,
+   "lat": 39.26558,
+   "lon": -120.98837,
+   "id": "1041331910688588939",
+   "name": "Land Yacht AirDream - w/ Hot tub & Creek access",
+   "title": "Guesthouse in Nevada City",
+   "description": "Secluded Airstream with a hot tub, creek access, a fire pit, and a home theater",
+   "link": "https://www.airbnb.com/rooms/1041331910688588939",
+   "rating": 4.97,
+   "reviews": 194,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1041331910688588939/original/5de804fa-c9bb-4a8a-9f34-fb65470c4256.png",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 316,
+      "value_score": 36,
+      "price_vs_area_pct": 33,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "10661046": {
+   "drive_hours": 3.1,
+   "lat": 39.2882,
+   "lon": -120.96869,
+   "id": "10661046",
+   "name": "Harmony Mountain Retreat",
+   "title": "Cabin in Nevada City",
+   "description": "2.5-acre retreat with 80-mile Sierra views, a gas fireplace, and breakfast",
+   "link": "https://www.airbnb.com/rooms/10661046",
+   "rating": 4.99,
+   "reviews": 243,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-10661046/original/6c3e4235-853c-474c-aa62-7f0fb7f3f9ec.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 187,
+      "value_score": 81,
+      "price_vs_area_pct": -21,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1044392946155063361": {
+   "drive_hours": 3.1,
+   "lat": 39.24791,
+   "lon": -120.99342,
+   "id": "1044392946155063361",
+   "name": "Magical Yurt in the woods - 2 miles from town",
+   "title": "Yurt in Nevada City",
+   "description": "Forest yurt with a wood-fired hot tub, a creek outside, and a private balcony",
+   "link": "https://www.airbnb.com/rooms/1044392946155063361",
+   "rating": 4.96,
+   "reviews": 158,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA0NDM5Mjk0NjE1NTA2MzM2MQ%3D%3D/original/a05f1bcb-4386-4f50-884a-3cbec7734aff.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 247,
+      "value_score": 45,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1194950129763293788": {
+   "drive_hours": 3.1,
+   "lat": 39.27125,
+   "lon": -120.9986,
+   "id": "1194950129763293788",
+   "name": "The Fawn - Nevada City",
+   "title": "Home in Nevada City",
+   "description": "Luxe loft with a fireplace, patio, garden, and free parking",
+   "link": "https://www.airbnb.com/rooms/1194950129763293788",
+   "rating": 4.98,
+   "reviews": 57,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1194950129763293788/original/dd6b4711-0dd7-4d7d-a18c-cb7b98e17d1e.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 234,
+      "value_score": 58,
+      "price_vs_area_pct": -1,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "770377650249666771": {
+   "drive_hours": 3.1,
+   "lat": 39.2607,
+   "lon": -121.02537,
+   "id": "770377650249666771",
+   "name": "Jennie's Cabin",
+   "title": "Guesthouse in Nevada City",
+   "description": "Refurbished cabin overlooking Deer Creek, with a private deck",
+   "link": "https://www.airbnb.com/rooms/770377650249666771",
+   "rating": 4.94,
+   "reviews": 321,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-770377650249666771/original/33a55768-07a0-46e4-82a2-09d70a118c74.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 118,
+      "value_score": 77,
+      "price_vs_area_pct": -50,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "49345913": {
+   "drive_hours": 3.1,
+   "lat": 39.28617,
+   "lon": -121.06275,
+   "id": "49345913",
+   "name": "Romantic Zen Retreat with Hot Tub & Fire Table",
+   "title": "Earthen home in Nevada City",
+   "description": "Secluded Zen retreat with a private saltwater pool, a hot tub, and a fire table",
+   "link": "https://www.airbnb.com/rooms/49345913",
+   "rating": 4.99,
+   "reviews": 148,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-49345913/original/d7f72d2c-489d-4913-bf6f-f44ecc57a209.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 339,
+      "value_score": 43,
+      "price_vs_area_pct": 43,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "901397009696865751": {
+   "drive_hours": 3.3,
+   "lat": 39.3886,
+   "lon": -120.9777,
+   "id": "901397009696865751",
+   "name": "Dogwood Cabin",
+   "title": "Home in Nevada City",
+   "description": "Modern off-grid cabin with a fire pit, patio, and private yard",
+   "link": "https://www.airbnb.com/rooms/901397009696865751",
+   "rating": 4.97,
+   "reviews": 259,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/eceb4e67-61ff-415e-a1ae-b215f79b7d02.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 224,
+      "value_score": 57,
+      "price_vs_area_pct": -5,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "4016734": {
+   "drive_hours": 3.1,
+   "lat": 39.26791,
+   "lon": -121.02493,
+   "id": "4016734",
+   "name": "Adorable Place for 2, Downtown NC",
+   "title": "Guesthouse in Nevada City",
+   "description": "5-min walk to downtown, with a private patio, grill, & creek",
+   "link": "https://www.airbnb.com/rooms/4016734",
+   "rating": 4.98,
+   "reviews": 509,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/3c3cb13a-c6d8-484a-a2cd-50eb5b82f9d0.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 166,
+      "value_score": 83,
+      "price_vs_area_pct": -30,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1331576603478466144": {
+   "drive_hours": 3.1,
+   "lat": 39.28121,
+   "lon": -121.04479,
+   "id": "1331576603478466144",
+   "name": "The Oaks Cabin & Spa",
+   "title": "Cabin in Nevada City",
+   "description": "Private clawfoot tub, sauna, and redwood deck in the woods",
+   "link": "https://www.airbnb.com/rooms/1331576603478466144",
+   "rating": 4.89,
+   "reviews": 124,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMzMTU3NjYwMzQ3ODQ2NjE0NA%3D%3D/original/7c3a28bf-964f-4e16-8d1a-c3d4241c43ba.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 245,
+      "value_score": 3,
+      "price_vs_area_pct": 3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1216002269604576491": {
+   "drive_hours": 3.1,
+   "lat": 39.2655,
+   "lon": -121.0185,
+   "id": "1216002269604576491",
+   "name": "Charming Apt In Center Of Town",
+   "title": "Apartment in Nevada City",
+   "description": "Newly renovated with views of a 100+ year old Giant Sequoia and free parking",
+   "link": "https://www.airbnb.com/rooms/1216002269604576491",
+   "rating": 4.88,
+   "reviews": 80,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1216002269604576491/original/70793290-0f1a-42f4-a74b-7989c0b98d6a.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 176,
+      "value_score": 34,
+      "price_vs_area_pct": -12,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "46138854": {
+   "drive_hours": 2.9,
+   "lat": 39.19994,
+   "lon": -121.08627,
+   "id": "46138854",
+   "name": "Relaxing safe haven-Sierra Foothills!",
+   "title": "Home in Grass Valley",
+   "description": "Hidden 3-acre retreat with a private balcony, a private backyard, and free parking",
+   "link": "https://www.airbnb.com/rooms/46138854",
+   "rating": 4.98,
+   "reviews": 328,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-46138854/original/f34b0d72-0a99-4ec4-aac6-94d9bc09cd35.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 218,
+      "value_score": 64,
+      "price_vs_area_pct": 9,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1027645458890759118": {
+   "drive_hours": 3.1,
+   "lat": 39.2629,
+   "lon": -121.0208,
+   "id": "1027645458890759118",
+   "name": "The Parsonage 1865 | Cottage downtown",
+   "title": "Cabin in Nevada City",
+   "description": "1800s miners cottage with a clawfoot tub, a flagstone patio, and free parking",
+   "link": "https://www.airbnb.com/rooms/1027645458890759118",
+   "rating": 5.0,
+   "reviews": 33,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1027645458890759118/original/cc0f1a8e-bedc-46a8-87b7-6f11003143bc.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 360,
+      "value_score": 29,
+      "price_vs_area_pct": 80,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "33114316": {
+   "drive_hours": 3.1,
+   "lat": 39.26261,
+   "lon": -121.0195,
+   "id": "33114316",
+   "name": "In the heart of downtown Nevada City",
+   "title": "Loft in Nevada City",
+   "description": "Downtown loft in the historical district, with a front porch and a private entrance",
+   "link": "https://www.airbnb.com/rooms/33114316",
+   "rating": 4.96,
+   "reviews": 183,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/95efdd02-3695-473d-9490-130408f47b4b.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 324,
+      "value_score": 26,
+      "price_vs_area_pct": 62,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "854687522764494102": {
+   "drive_hours": 3.1,
+   "lat": 39.2653,
+   "lon": -121.0221,
+   "id": "854687522764494102",
+   "name": "Historic Craftsman, Nevada City",
+   "title": "Guest suite in Nevada City",
+   "description": "1880s Craftsman with a wraparound porch, a clawfoot tub, and a private entrance",
+   "link": "https://www.airbnb.com/rooms/854687522764494102",
+   "rating": 4.95,
+   "reviews": 95,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-854687522764494102/original/8607c4b4-9449-44b6-a200-76a0723111da.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 200,
+      "value_score": 54,
+      "price_vs_area_pct": 0,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1597515706179185617": {
+   "drive_hours": 3.0,
+   "lat": 39.20997,
+   "lon": -121.06607,
+   "id": "1597515706179185617",
+   "name": "Garden Cottage Retreat - \n2 mins from downtown",
+   "title": "Guesthouse in Grass Valley",
+   "description": "Private garden cottage, 2 mins from downtown, with free parking",
+   "link": "https://www.airbnb.com/rooms/1597515706179185617",
+   "rating": 5.0,
+   "reviews": 77,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1597515706179185617/original/d2b8ae5a-bf32-446c-a8cf-cd136c873067.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 187,
+      "value_score": 80,
+      "price_vs_area_pct": -6,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1113840783696743571": {
+   "drive_hours": 3.0,
+   "lat": 39.16829,
+   "lon": -121.00226,
+   "id": "1113840783696743571",
+   "name": "Vineyard Getaway",
+   "title": "Barn in Grass Valley",
+   "description": "Romantic vineyard retreat with forest views and a fireplace",
+   "link": "https://www.airbnb.com/rooms/1113840783696743571",
+   "rating": 5.0,
+   "reviews": 39,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1113840783696743571/original/89ad218d-8515-451b-a851-2ddf302ebee5.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 264,
+      "value_score": 52,
+      "price_vs_area_pct": 32,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "643491315937360212": {
+   "drive_hours": 3.1,
+   "lat": 39.26995,
+   "lon": -121.04921,
+   "id": "643491315937360212",
+   "name": "Quiet and peaceful setting in Nevada City",
+   "title": "Guesthouse in Nevada City",
+   "description": "5-acre wooded retreat with a wood stove, balcony, & free parking",
+   "link": "https://www.airbnb.com/rooms/643491315937360212",
+   "rating": 4.98,
+   "reviews": 47,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-643491315937360212/original/d4921979-55eb-4641-92ed-9bb1f9c4d91b.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 204,
+      "value_score": 64,
+      "price_vs_area_pct": 2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "16708037": {
+   "drive_hours": 3.1,
+   "lat": 39.30595,
+   "lon": -121.0452,
+   "id": "16708037",
+   "name": "Custom Tiny Home in community",
+   "title": "Tiny home in Nevada City",
+   "description": "Secluded hilltop tiny home with sunset canyon views",
+   "link": "https://www.airbnb.com/rooms/16708037",
+   "rating": 4.92,
+   "reviews": 170,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/1f67236b-73a3-4185-8a60-3749c413474e.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 159,
+      "value_score": 56,
+      "price_vs_area_pct": -20,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1121899357787010579": {
+   "drive_hours": 3.0,
+   "lat": 39.2065,
+   "lon": -120.974,
+   "id": "1121899357787010579",
+   "name": "The Puppet Inn",
+   "title": "Apartment in Grass Valley",
+   "description": "Pinocchio-themed hideaway with a private patio & king bed",
+   "link": "https://www.airbnb.com/rooms/1121899357787010579",
+   "rating": 4.97,
+   "reviews": 31,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTEyMTg5OTM1Nzc4NzAxMDU3OQ%3D%3D/original/affdc562-f249-4851-86b5-7e9fe641cdcd.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 240,
+      "value_score": 48,
+      "price_vs_area_pct": 20,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "43537776": {
+   "drive_hours": 3.1,
+   "lat": 39.26844,
+   "lon": -121.02667,
+   "id": "43537776",
+   "name": "Vintage 18'  trailer glamping in Nevada City",
+   "title": "Camper/RV in Nevada City",
+   "description": "Vintage 1950s trailer, 10-min walk to downtown, with a hammock",
+   "link": "https://www.airbnb.com/rooms/43537776",
+   "rating": 4.84,
+   "reviews": 51,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-43537776/original/b918c1e1-56de-4b39-ae6d-96d3c39c1967.jpeg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 138,
+      "value_score": 40,
+      "price_vs_area_pct": -31,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "960875866892859318": {
+   "drive_hours": 3.0,
+   "lat": 39.224,
+   "lon": -121.0642,
+   "id": "960875866892859318",
+   "name": "Organic Sheets-Tempur Pedic Bed-Private",
+   "title": "Guesthouse in Grass Valley",
+   "description": "Private retreat with a Tempur-Pedic bed & forested patio",
+   "link": "https://www.airbnb.com/rooms/960875866892859318",
+   "rating": 4.91,
+   "reviews": 45,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/4c64b94b-5bca-4257-82eb-950c91b4a07e.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 188,
+      "value_score": 45,
+      "price_vs_area_pct": -6,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "25211825": {
+   "drive_hours": 3.3,
+   "lat": 39.3982,
+   "lon": -120.9172,
+   "id": "25211825",
+   "name": "Trinity Cabin, eco- preserve",
+   "title": "Cabin in Nevada City",
+   "description": "Handcrafted log cabin on a 200-acre eco-preserve",
+   "link": "https://www.airbnb.com/rooms/25211825",
+   "rating": 4.95,
+   "reviews": 59,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/8ec146e6-8067-422c-847c-22ee1f57e57a.jpg",
+   "area": "Nevada City",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 184,
+      "value_score": 60,
+      "price_vs_area_pct": -8,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1192169421937565438": {
+   "drive_hours": 3.6,
+   "lat": 37.6454,
+   "lon": -119.7201,
+   "id": "1192169421937565438",
+   "name": "YoBee~U2 Yosemite Reservation EV~Central~Breakfast",
+   "title": "Apartment in Yosemite West",
+   "description": "Inside Yosemite with breakfast and a fireplace",
+   "link": "https://www.airbnb.com/rooms/1192169421937565438",
+   "rating": 4.99,
+   "reviews": 161,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1192169421937565438/original/3d6718db-6e39-40a3-a146-8b3cee5dcbf7.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 272,
+      "value_score": 71,
+      "price_vs_area_pct": -3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     },
+     "last_minute": {
+      "nightly": 374,
+      "value_score": 54,
+      "price_vs_area_pct": 62,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23",
+      "discount_pct": -38,
+      "deal": false
+     }
+    }
+   }
+  },
+  "816004863097943192": {
+   "drive_hours": 3.6,
+   "lat": 37.6499,
+   "lon": -119.7233,
+   "id": "816004863097943192",
+   "name": "Apex Yosemite East modern duplex",
+   "title": "Home in Yosemite National Park",
+   "description": "Mountain views, chef’s kitchen, and deck",
+   "link": "https://www.airbnb.com/rooms/816004863097943192",
+   "rating": 4.95,
+   "reviews": 229,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-816004863097943192/original/8c5e8502-47a7-40db-a222-6ee074e789a5.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 344,
+      "value_score": 44,
+      "price_vs_area_pct": 23,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "39321216": {
+   "drive_hours": 3.6,
+   "lat": 37.6454,
+   "lon": -119.72,
+   "id": "39321216",
+   "name": "YoBee!Heart of Yosemite.Park Entrance+Breakfast~L8",
+   "title": "Apartment in Yosemite National Park",
+   "description": "In Yosemite, with breakfast and a fireplace",
+   "link": "https://www.airbnb.com/rooms/39321216",
+   "rating": 4.94,
+   "reviews": 465,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/66ad0b07-5cf7-43c3-addf-4ea90aee081a.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 273,
+      "value_score": 61,
+      "price_vs_area_pct": -3,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1011110186405157415": {
+   "drive_hours": 3.6,
+   "lat": 37.645,
+   "lon": -119.7193,
+   "id": "1011110186405157415",
+   "name": "Cozy, King Bed, Central Inside Yosemite's Gates!",
+   "title": "Home in Yosemite National Park",
+   "description": "Inside Yosemite, with a deck and EV charger",
+   "link": "https://www.airbnb.com/rooms/1011110186405157415",
+   "rating": 4.98,
+   "reviews": 112,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1011110186405157415/original/a00c3282-2a24-420f-8392-6735aed4abf1.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 332,
+      "value_score": 52,
+      "price_vs_area_pct": 19,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1447989262537822298": {
+   "drive_hours": 3.7,
+   "lat": 37.4802,
+   "lon": -119.636,
+   "id": "1447989262537822298",
+   "name": "Blackwood Yosemite Escape by LMH Stays",
+   "title": "Cabin in Fish Camp",
+   "description": "2 mi to Yosemite, with a fire pit and BBQ",
+   "link": "https://www.airbnb.com/rooms/1447989262537822298",
+   "rating": 4.95,
+   "reviews": 92,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1447989262537822298/original/63218169-c773-4395-9eb6-00558a8024e2.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 287,
+      "value_score": 57,
+      "price_vs_area_pct": 2,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "9258057": {
+   "drive_hours": 3.6,
+   "lat": 37.64737,
+   "lon": -119.71383,
+   "id": "9258057",
+   "name": "Yosemite Condo Unit B110",
+   "title": "Condo in Yosemite National Park",
+   "description": "Inside Yosemite, with a fireplace and grill",
+   "link": "https://www.airbnb.com/rooms/9258057",
+   "rating": 4.73,
+   "reviews": 340,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/58baf55a-650e-4164-8af9-797fe690c0f3.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 176,
+      "value_score": 46,
+      "price_vs_area_pct": -37,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1412416927681640375": {
+   "drive_hours": 3.6,
+   "lat": 37.6455,
+   "lon": -119.7209,
+   "id": "1412416927681640375",
+   "name": "Welcome to the Fiske Studio!",
+   "title": "Apartment in Yosemite West",
+   "description": "Detached studio inside Yosemite’s gates",
+   "link": "https://www.airbnb.com/rooms/1412416927681640375",
+   "rating": 4.91,
+   "reviews": 34,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1412416927681640375/original/390a45c7-2329-4220-ab8b-80cad4960042.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 208,
+      "value_score": 75,
+      "price_vs_area_pct": -26,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     },
+     "last_minute": {
+      "nightly": 242,
+      "value_score": 44,
+      "price_vs_area_pct": 5,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23",
+      "discount_pct": -16,
+      "deal": false
+     }
+    }
+   }
+  },
+  "867249240053689198": {
+   "drive_hours": 3.5,
+   "lat": 37.699,
+   "lon": -119.7511,
+   "id": "867249240053689198",
+   "name": "Owl Moon Cabin",
+   "title": "Cabin in California",
+   "description": "Yosemite cabin with a private fireplace",
+   "link": "https://www.airbnb.com/rooms/867249240053689198",
+   "rating": 4.91,
+   "reviews": 53,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-867249240053689198/original/cd52d3f4-6e4e-416d-a6ce-53df91208fe1.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 375,
+      "value_score": 28,
+      "price_vs_area_pct": 34,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1547915172319069900": {
+   "drive_hours": 3.6,
+   "lat": 37.6465,
+   "lon": -119.7151,
+   "id": "1547915172319069900",
+   "name": "Elmer's Hideout inside Yosemite Ntl Park",
+   "title": "Condo in Yosemite West",
+   "description": "Inside Yosemite, with a private balcony",
+   "link": "https://www.airbnb.com/rooms/1547915172319069900",
+   "rating": 5.0,
+   "reviews": 28,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1547915172319069900/original/cfd2f29a-6023-48c8-86e8-def500869629.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 300,
+      "value_score": 58,
+      "price_vs_area_pct": 7,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "576050774056644922": {
+   "drive_hours": 3.6,
+   "lat": 37.64754,
+   "lon": -119.71892,
+   "id": "576050774056644922",
+   "name": "Ravens Lair, Cozy modern cabin inside Yosemite",
+   "title": "Cabin in Yosemite National Park",
+   "description": "Modern cabin inside Yosemite National Park",
+   "link": "https://www.airbnb.com/rooms/576050774056644922",
+   "rating": 4.9,
+   "reviews": 199,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-576050774056644922/original/cbb6f506-4104-49f3-bea5-8344068dd61a.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 366,
+      "value_score": 28,
+      "price_vs_area_pct": 31,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "754402952181031165": {
+   "drive_hours": 3.6,
+   "lat": 37.64532,
+   "lon": -119.71471,
+   "id": "754402952181031165",
+   "name": "Yosemite West Studio Condo B108",
+   "title": "Condo in Yosemite West",
+   "description": "Yosemite condo with a hillside-view deck",
+   "link": "https://www.airbnb.com/rooms/754402952181031165",
+   "rating": 4.75,
+   "reviews": 216,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-754402952181031165/original/1eb5b4a2-be9c-4b66-b6fe-9c6e585ec1d7.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 200,
+      "value_score": 42,
+      "price_vs_area_pct": -29,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "54111": {
+   "drive_hours": 3.6,
+   "lat": 37.6463,
+   "lon": -119.7205,
+   "id": "54111",
+   "name": "The Red Door Apt ~Inside Park ~A/C ~Kitchen ~WiFi",
+   "title": "Apartment in Yosemite National Park",
+   "description": "Inside Yosemite, with a private deck",
+   "link": "https://www.airbnb.com/rooms/54111",
+   "rating": 4.91,
+   "reviews": 524,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/1219692/e123215c_original.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 385,
+      "value_score": 26,
+      "price_vs_area_pct": 38,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "7747922": {
+   "drive_hours": 3.6,
+   "lat": 37.64546,
+   "lon": -119.71606,
+   "id": "7747922",
+   "name": "Yosemite Loft Condo Unit A206",
+   "title": "Loft in Yosemite National Park",
+   "description": "Inside Yosemite, with a balcony and grill",
+   "link": "https://www.airbnb.com/rooms/7747922",
+   "rating": 4.75,
+   "reviews": 375,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-7747922/original/9837f1c3-e062-409b-bf8a-0a621163c52c.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 218,
+      "value_score": 34,
+      "price_vs_area_pct": -22,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1438109793941544213": {
+   "drive_hours": 3.2,
+   "lat": 37.56362,
+   "lon": -119.96648,
+   "id": "1438109793941544213",
+   "name": "Twisted Manzanita Near Yosemite!",
+   "title": "Home in Midpines",
+   "description": "10 private acres near Yosemite",
+   "link": "https://www.airbnb.com/rooms/1438109793941544213",
+   "rating": 5.0,
+   "reviews": 82,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxNDYxNzQ5MjAyODQ3MDQ0MQ==/original/0dc9b46f-df3b-4ff1-8b66-07ed47154209.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 270,
+      "value_score": 72,
+      "price_vs_area_pct": -4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "5375137": {
+   "drive_hours": 3.6,
+   "lat": 37.65248,
+   "lon": -119.72481,
+   "id": "5375137",
+   "name": "Yosemite's Strawberry Creek",
+   "title": "Home in Yosemite National Park",
+   "description": "Yosemite cabin with an EV charger",
+   "link": "https://www.airbnb.com/rooms/5375137",
+   "rating": 4.9,
+   "reviews": 250,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-5375137/original/d5637b8e-87fe-4aa5-9616-3fcb27cde59e.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 385,
+      "value_score": 24,
+      "price_vs_area_pct": 38,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "664717275733710448": {
+   "drive_hours": 3.4,
+   "lat": 37.5123,
+   "lon": -119.8267,
+   "id": "664717275733710448",
+   "name": "Lovers Nest | A Loft in the Woods",
+   "title": "Guesthouse in Mariposa",
+   "description": "Wooded retreat with a pool table and EV",
+   "link": "https://www.airbnb.com/rooms/664717275733710448",
+   "rating": 4.94,
+   "reviews": 179,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-664717275733710448/original/a28e1f67-b9a6-4441-a9c2-4e1a4b674635.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 291,
+      "value_score": 55,
+      "price_vs_area_pct": 4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1406686226564865896": {
+   "drive_hours": 3.7,
+   "lat": 37.54716,
+   "lon": -119.64806,
+   "id": "1406686226564865896",
+   "name": "Fir House",
+   "title": "Cabin in Wawona",
+   "description": "Inside Yosemite, with a Wawona Dome view",
+   "link": "https://www.airbnb.com/rooms/1406686226564865896",
+   "rating": 4.91,
+   "reviews": 70,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1406686226564865896/original/31f0c18f-10dc-4039-9fb5-1811a833c7c0.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 264,
+      "value_score": 56,
+      "price_vs_area_pct": -6,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "36199649": {
+   "drive_hours": 3.6,
+   "lat": 37.6454,
+   "lon": -119.72,
+   "id": "36199649",
+   "name": "YoBee~U1 Yosemite Reservation EV>Central>Breakfast",
+   "title": "Apartment in Yosemite West",
+   "description": "Inside Yosemite with complimentary breakfast",
+   "link": "https://www.airbnb.com/rooms/36199649",
+   "rating": 4.96,
+   "reviews": 462,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-36199649/original/042896c5-fcdb-4175-858d-059500d34fbd.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 256,
+      "value_score": 70,
+      "price_vs_area_pct": -9,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     },
+     "last_minute": {
+      "nightly": 351,
+      "value_score": 44,
+      "price_vs_area_pct": 52,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23",
+      "discount_pct": -37,
+      "deal": false
+     }
+    }
+   }
+  },
+  "39315100": {
+   "drive_hours": 3.6,
+   "lat": 37.6454,
+   "lon": -119.72,
+   "id": "39315100",
+   "name": "YoBee!Heart of Yosemite.Park Entrance+Breakfast~U3",
+   "title": "Apartment in Yosemite West",
+   "description": "Inside Yosemite with breakfast and a fireplace",
+   "link": "https://www.airbnb.com/rooms/39315100",
+   "rating": 4.94,
+   "reviews": 487,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/92f140b8-8b35-4ffb-8375-5b7a748ace43.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 394,
+      "value_score": 27,
+      "price_vs_area_pct": 70,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1015525016337402210": {
+   "drive_hours": 3.3,
+   "lat": 37.56463,
+   "lon": -119.92893,
+   "id": "1015525016337402210",
+   "name": "25mi to Yosemite | Stargazing, Fast WiFi, EV, HVAC",
+   "title": "Home in Midpines",
+   "description": "Secluded forest retreat near Yosemite",
+   "link": "https://www.airbnb.com/rooms/1015525016337402210",
+   "rating": 4.98,
+   "reviews": 95,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1015525016337402210/original/caa8bc61-1ca6-4bcd-98ae-71571a6ee19f.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 343,
+      "value_score": 52,
+      "price_vs_area_pct": 48,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "51605006": {
+   "drive_hours": 3.3,
+   "lat": 37.48484,
+   "lon": -119.96663,
+   "id": "51605006",
+   "name": "#6 Cozy 1938 Boho Bungalow ON historic MainStreet!",
+   "title": "Bungalow in Mariposa",
+   "description": "1938 bungalow, 32 miles from Yosemite",
+   "link": "https://www.airbnb.com/rooms/51605006",
+   "rating": 4.95,
+   "reviews": 318,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/81fdcbdc-7799-47ff-ab2d-d7e98f9f833f.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 189,
+      "value_score": 73,
+      "price_vs_area_pct": -18,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "12450142": {
+   "drive_hours": 3.2,
+   "lat": 37.56272,
+   "lon": -119.96847,
+   "id": "12450142",
+   "name": "The Creek House near Yosemite",
+   "title": "Home in Midpines",
+   "description": "8-acre ranch with creek near Yosemite",
+   "link": "https://www.airbnb.com/rooms/12450142",
+   "rating": 4.87,
+   "reviews": 489,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/6dbd56f1-da2f-474c-986e-0a83f385b1ba.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 226,
+      "value_score": 21,
+      "price_vs_area_pct": -2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "34907178": {
+   "drive_hours": 3.3,
+   "lat": 37.5414,
+   "lon": -119.9196,
+   "id": "34907178",
+   "name": "Kozy Korner is a studio w/Qbed",
+   "title": "Apartment in Midpines",
+   "description": "Quiet country setting, 30 miles from Yosemite",
+   "link": "https://www.airbnb.com/rooms/34907178",
+   "rating": 4.94,
+   "reviews": 297,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/85f6754e-8126-4183-be98-dcf73808610b.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 178,
+      "value_score": 72,
+      "price_vs_area_pct": -23,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "53476031": {
+   "drive_hours": 3.3,
+   "lat": 37.48419,
+   "lon": -119.96631,
+   "id": "53476031",
+   "name": "#8 Downtown Apt | Historic main street | King Bed",
+   "title": "Apartment in Mariposa",
+   "description": "Vintage 1938 hotel, 40 miles to Yosemite",
+   "link": "https://www.airbnb.com/rooms/53476031",
+   "rating": 4.96,
+   "reviews": 263,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/82484049-17ff-4b82-a7fe-3259cfb52aa4.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 168,
+      "value_score": 85,
+      "price_vs_area_pct": -27,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "22598088": {
+   "drive_hours": 3.4,
+   "lat": 37.50167,
+   "lon": -119.82427,
+   "id": "22598088",
+   "name": "Donya Marie's Cottage on Evergreen",
+   "title": "Cottage in Mariposa",
+   "description": "Country cottage with a gazebo near Yosemite",
+   "link": "https://www.airbnb.com/rooms/22598088",
+   "rating": 4.96,
+   "reviews": 272,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/8bfd1a59-239f-447b-ae48-e1cdc5eda53a.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 206,
+      "value_score": 74,
+      "price_vs_area_pct": -11,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "45079612": {
+   "drive_hours": 3.2,
+   "lat": 37.5671,
+   "lon": -119.97161,
+   "id": "45079612",
+   "name": "Cozy Woodworker's Cabin, 26 miles to Yosemite!",
+   "title": "Home in Midpines",
+   "description": "Handcrafted cabin with canyon views near Yosemite",
+   "link": "https://www.airbnb.com/rooms/45079612",
+   "rating": 4.96,
+   "reviews": 146,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/54329a62-4d4f-4386-991f-a406044d310c.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 356,
+      "value_score": 42,
+      "price_vs_area_pct": 54,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "53511945": {
+   "drive_hours": 3.3,
+   "lat": 37.48648,
+   "lon": -119.96581,
+   "id": "53511945",
+   "name": "#9 walk to Downtown | Vintage 1938 hotel room",
+   "title": "Apartment in Mariposa",
+   "description": "1938 Art Deco room near Yosemite",
+   "link": "https://www.airbnb.com/rooms/53511945",
+   "rating": 4.91,
+   "reviews": 284,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/60fb293e-4a0c-453d-a206-4ff9a882a634.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 156,
+      "value_score": 64,
+      "price_vs_area_pct": -33,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "25018103": {
+   "drive_hours": 3.5,
+   "lat": 37.48974,
+   "lon": -119.79562,
+   "id": "25018103",
+   "name": "Relaxing Butterfly Cottage near Yosemite",
+   "title": "Cottage in Mariposa",
+   "description": "Secluded 10-acre retreat near Yosemite",
+   "link": "https://www.airbnb.com/rooms/25018103",
+   "rating": 4.89,
+   "reviews": 209,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/7ec379c9-04c1-4e97-967d-e66f7f3f18a9.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 228,
+      "value_score": 33,
+      "price_vs_area_pct": -2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1687157788248609536": {
+   "drive_hours": 3.4,
+   "lat": 37.4787,
+   "lon": -119.86055,
+   "id": "1687157788248609536",
+   "name": "NearYosemite|King Suite|2Fire pits|3peaceful acres",
+   "title": "Home in Mariposa",
+   "description": "3 acres with fire pits and mountain views",
+   "link": "https://www.airbnb.com/rooms/1687157788248609536",
+   "rating": 5.0,
+   "reviews": 9,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1687157788248609536/original/4bdc74dc-797f-4ac5-8d5e-d46509f99689.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 348,
+      "value_score": 41,
+      "price_vs_area_pct": 50,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "981244133380242146": {
+   "drive_hours": 3.3,
+   "lat": 37.49505,
+   "lon": -119.97093,
+   "id": "981244133380242146",
+   "name": "1 Bd/1B In Town Whole House W/Hot tub 45 mi YNP",
+   "title": "Home in Mariposa",
+   "description": "Private jacuzzi near Mariposa’s Main Street",
+   "link": "https://www.airbnb.com/rooms/981244133380242146",
+   "rating": 4.85,
+   "reviews": 96,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-981244133380242146/original/914ad1f9-fce9-4591-a42f-0ae2e7f175f4.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 181,
+      "value_score": 31,
+      "price_vs_area_pct": -22,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "43834739": {
+   "drive_hours": 3.3,
+   "lat": 37.47986,
+   "lon": -119.96399,
+   "id": "43834739",
+   "name": "Bearfoot Bungalow \nYosemite National Park -HOT TUB",
+   "title": "Bungalow in Mariposa",
+   "description": "Hot tub, 30 miles from Yosemite",
+   "link": "https://www.airbnb.com/rooms/43834739",
+   "rating": 4.89,
+   "reviews": 292,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-43834739/original/b5b2d11a-4436-4de5-a75e-cb6a04cc4664.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 235,
+      "value_score": 30,
+      "price_vs_area_pct": 2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "30482753": {
+   "drive_hours": 3.4,
+   "lat": 37.46638,
+   "lon": -119.90048,
+   "id": "30482753",
+   "name": "*The Bunkhouse* Quiet Countryside, 1 hr to YNP",
+   "title": "Guesthouse in Mariposa",
+   "description": "Rustic western bunkhouse near Yosemite",
+   "link": "https://www.airbnb.com/rooms/30482753",
+   "rating": 4.95,
+   "reviews": 404,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-30482753/original/90cc42bb-8631-41dc-91c8-3286f6aeeeea.jpeg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 176,
+      "value_score": 78,
+      "price_vs_area_pct": -24,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "39321148": {
+   "drive_hours": 3.6,
+   "lat": 37.6454,
+   "lon": -119.72,
+   "id": "39321148",
+   "name": "YoBee!Central Yosemite.Park Entrance+Breakfast+Dog",
+   "title": "Apartment in Yosemite West",
+   "description": "Inside Yosemite with breakfast included",
+   "link": "https://www.airbnb.com/rooms/39321148",
+   "rating": 4.95,
+   "reviews": 512,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/fbb1d3aa-9a97-484a-b4ca-ed6f3eaa3920.jpg",
+   "area": "Yosemite West and Wawona",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 369,
+      "value_score": 36,
+      "price_vs_area_pct": 59,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1558664053890940346": {
+   "drive_hours": 2.8,
+   "lat": 39.1367,
+   "lon": -123.7216,
+   "id": "1558664053890940346",
+   "name": "Stunning Elk House Oceanfront, Deck & Views",
+   "title": "Home in Elk",
+   "description": "Oceanfront mid-century with a multi-level deck",
+   "link": "https://www.airbnb.com/rooms/1558664053890940346",
+   "rating": 4.94,
+   "reviews": 35,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1558664053890940346/original/fd2858c1-1b99-493f-8aa2-72bf196615b0.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 360,
+      "value_score": 34,
+      "price_vs_area_pct": 8,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1558662349112799406": {
+   "drive_hours": 3.0,
+   "lat": 39.2235,
+   "lon": -123.7646,
+   "id": "1558662349112799406",
+   "name": "Albion Ridge Overlook - Luxury & Modern",
+   "title": "Home in Albion",
+   "description": "Modern coastal farmhouse with ocean views",
+   "link": "https://www.airbnb.com/rooms/1558662349112799406",
+   "rating": 4.92,
+   "reviews": 26,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1558662349112799406/original/1d8a7682-8da7-42fd-99f2-64880ce25bce.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 390,
+      "value_score": 21,
+      "price_vs_area_pct": 17,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1450370870844601363": {
+   "drive_hours": 3.1,
+   "lat": 39.2862,
+   "lon": -123.755,
+   "id": "1450370870844601363",
+   "name": "Private Mendocino Retreat w/ BBQ · Dog Friendly",
+   "title": "Home in Mendocino",
+   "description": "Redwood cottage with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/1450370870844601363",
+   "rating": 4.99,
+   "reviews": 73,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1450370870844601363/original/4037e168-bce7-4322-bf05-5cb3a23a2a7e.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 340,
+      "value_score": 61,
+      "price_vs_area_pct": 2,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "875473216049579215": {
+   "drive_hours": 3.1,
+   "lat": 39.2957,
+   "lon": -123.78245,
+   "id": "875473216049579215",
+   "name": "Magical Holidays in Redwoods | Hot Tub Under Stars",
+   "title": "Cottage in Mendocino",
+   "description": "Redwood retreat with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/875473216049579215",
+   "rating": 5.0,
+   "reviews": 63,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-875473216049579215/original/e136c774-51d2-4bba-9429-1cbaa12ce6bd.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 370,
+      "value_score": 59,
+      "price_vs_area_pct": 11,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "981078609445045266": {
+   "drive_hours": 3.1,
+   "lat": 39.32892,
+   "lon": -123.80265,
+   "id": "981078609445045266",
+   "name": "Fern Canyon Hideaway, Walk to Beach & Waterfall",
+   "title": "Guesthouse in Mendocino",
+   "description": "Beachfront with a fire pit and free parking",
+   "link": "https://www.airbnb.com/rooms/981078609445045266",
+   "rating": 4.96,
+   "reviews": 292,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/595d21ae-feef-4261-a7c6-f236ab81dd95.jpg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 275,
+      "value_score": 64,
+      "price_vs_area_pct": -18,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "13245684": {
+   "drive_hours": 3.1,
+   "lat": 39.30255,
+   "lon": -123.74801,
+   "id": "13245684",
+   "name": "Big River Ridge Cottage, private, cozy in Redwoods",
+   "title": "Cottage in Mendocino",
+   "description": "Secluded in the redwoods with a fireplace",
+   "link": "https://www.airbnb.com/rooms/13245684",
+   "rating": 4.95,
+   "reviews": 307,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/1b1697d5-e78b-4e5f-9524-c17c1ec7af2a.jpg",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 220,
+      "value_score": 75,
+      "price_vs_area_pct": -28,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "54068366": {
+   "drive_hours": 3.1,
+   "lat": 39.31044,
+   "lon": -123.77795,
+   "id": "54068366",
+   "name": "Mendo Guest Cabin- Near Beach, Hiking, Town",
+   "title": "Home in Mendocino",
+   "description": "Wooded cabin with a fenced yard and fire pit",
+   "link": "https://www.airbnb.com/rooms/54068366",
+   "rating": 4.91,
+   "reviews": 181,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/f9c6e2db-704f-4a61-90b8-60efc8d620e2.jpg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 214,
+      "value_score": 53,
+      "price_vs_area_pct": -36,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "613434": {
+   "drive_hours": 3.3,
+   "lat": 39.45018,
+   "lon": -123.77314,
+   "id": "613434",
+   "name": "Garden Sanctuary near Fort Bragg",
+   "title": "Guest suite in Fort Bragg",
+   "description": "Architecturally designed studio on 8 lush acres",
+   "link": "https://www.airbnb.com/rooms/613434",
+   "rating": 4.99,
+   "reviews": 1460,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/31174359/53e06f4d_original.jpg",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 212,
+      "value_score": 95,
+      "price_vs_area_pct": -30,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "50796967": {
+   "drive_hours": 2.2,
+   "lat": 38.77051,
+   "lon": -123.53081,
+   "id": "50796967",
+   "name": "Condo with ocean views, walk to restaurants.",
+   "title": "Townhouse in Gualala",
+   "description": "Ocean views, fireplace, and EV charger",
+   "link": "https://www.airbnb.com/rooms/50796967",
+   "rating": 4.97,
+   "reviews": 205,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50796967/original/f20a1c61-b10d-478d-ba52-1c545abf2c4d.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 290,
+      "value_score": 63,
+      "price_vs_area_pct": -1,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "53035954": {
+   "drive_hours": 3.3,
+   "lat": 39.45954,
+   "lon": -123.79482,
+   "id": "53035954",
+   "name": "Peaceful, Quiet Artist’s Cottage One Mile From Sea",
+   "title": "Cottage in Fort Bragg",
+   "description": "Secluded, gated hideaway 1 mile from Glass Beach, with a skylit living room",
+   "link": "https://www.airbnb.com/rooms/53035954",
+   "rating": 4.96,
+   "reviews": 304,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NTMwMzU5NTQ=/original/f54e44b2-6f0a-4efc-bb0b-cc9c63ee330a.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 168,
+      "value_score": 91,
+      "price_vs_area_pct": -36,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "589027412776568910": {
+   "drive_hours": 3.0,
+   "lat": 39.2275,
+   "lon": -123.76717,
+   "id": "589027412776568910",
+   "name": "The Albion Haus, Walk to the beach!",
+   "title": "Home in Albion",
+   "description": "Luxury home with a fireplace, a private garden, and easy beach access",
+   "link": "https://www.airbnb.com/rooms/589027412776568910",
+   "rating": 4.93,
+   "reviews": 169,
+   "guest_favorite": true,
+   "bedrooms": 3,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-589027412776568910/original/0d21b1ed-a567-4f2a-a744-08f464fbacb8.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 336,
+      "value_score": 18,
+      "price_vs_area_pct": 28,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "3980622": {
+   "drive_hours": 3.3,
+   "lat": 39.4578,
+   "lon": -123.79461,
+   "id": "3980622",
+   "name": "Best value on the Mendocino coast!",
+   "title": "Cottage in Fort Bragg",
+   "description": "Secluded cabin 1 mile from the beach, with a redwood deck",
+   "link": "https://www.airbnb.com/rooms/3980622",
+   "rating": 4.98,
+   "reviews": 551,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/034d6924-7f05-4528-a7b4-075c3f4765c9.jpg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 210,
+      "value_score": 88,
+      "price_vs_area_pct": -20,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "52538273": {
+   "drive_hours": 3.1,
+   "lat": 39.32206,
+   "lon": -123.73252,
+   "id": "52538273",
+   "name": "Heartwood Mendocino cozy cabin 3",
+   "title": "Place to stay in Mendocino",
+   "description": "Giant redwoods, fire pit, and private deck",
+   "link": "https://www.airbnb.com/rooms/52538273",
+   "rating": 4.91,
+   "reviews": 152,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-52538273/original/21579e38-82bf-4cf5-8395-443ab7a9fcdf.jpeg",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 213,
+      "value_score": 44,
+      "price_vs_area_pct": -6,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "663673394119999429": {
+   "drive_hours": 3.4,
+   "lat": 39.50524,
+   "lon": -123.76033,
+   "id": "663673394119999429",
+   "name": "The Honeybear Cabin, Ocean-view Forest Retreat",
+   "title": "Cabin in Fort Bragg",
+   "description": "Ridge-top ocean views in the redwoods, with a fire pit & hammock",
+   "link": "https://www.airbnb.com/rooms/663673394119999429",
+   "rating": 4.9,
+   "reviews": 221,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-663673394119999429/original/f00b3333-793e-407c-aec1-8beb059252c5.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 190,
+      "value_score": 44,
+      "price_vs_area_pct": -27,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1270546288090012266": {
+   "drive_hours": 3.4,
+   "lat": 39.5312,
+   "lon": -123.76373,
+   "id": "1270546288090012266",
+   "name": "Cooper Cove",
+   "title": "Guesthouse in Fort Bragg",
+   "description": "Private beach access, with a fire pit, porch, and free parking",
+   "link": "https://www.airbnb.com/rooms/1270546288090012266",
+   "rating": 4.94,
+   "reviews": 147,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1270546288090012266/original/deb1825e-5b8c-43a3-846b-e0570dd07551.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 242,
+      "value_score": 50,
+      "price_vs_area_pct": -7,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "53342834": {
+   "drive_hours": 1.9,
+   "lat": 38.82481,
+   "lon": -122.99597,
+   "id": "53342834",
+   "name": "Ideal romantic getaway...♥️♥️👨‍❤️‍👨👩‍❤️‍💋‍👩",
+   "title": "Guesthouse in Cloverdale",
+   "description": "Private hot tub with valley views",
+   "link": "https://www.airbnb.com/rooms/53342834",
+   "rating": 4.95,
+   "reviews": 171,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-53342834/original/e56cd979-0243-4fcb-9be1-a74bbe05cacd.png",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 191,
+      "value_score": 88,
+      "price_vs_area_pct": -35,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1471270746674697236": {
+   "drive_hours": 3.1,
+   "lat": 39.34023,
+   "lon": -123.77886,
+   "id": "1471270746674697236",
+   "name": "Cozy vintage trailer in the orchard",
+   "title": "Tiny home in Mendocino",
+   "description": "Cozy vintage trailer in a private apple orchard nook",
+   "link": "https://www.airbnb.com/rooms/1471270746674697236",
+   "rating": 4.93,
+   "reviews": 28,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1471270746674697236/original/53b6b336-ea09-42a5-8901-3171ac2c21ad.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 140,
+      "value_score": 89,
+      "price_vs_area_pct": -46,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "16162652": {
+   "drive_hours": 2.8,
+   "lat": 39.18766,
+   "lon": -123.586,
+   "id": "16162652",
+   "name": "The Hexagon Ridge Top Hideaway",
+   "title": "Tiny home in Navarro",
+   "description": "Off-grid hexagon with a private hot tub, shower, & fireplace",
+   "link": "https://www.airbnb.com/rooms/16162652",
+   "rating": 4.92,
+   "reviews": 180,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/9dc581c7-f16d-4d53-be2f-3c9bb33e373d.jpg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 255,
+      "value_score": 33,
+      "price_vs_area_pct": -2,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "891090621844453224": {
+   "drive_hours": 3.4,
+   "lat": 39.50431,
+   "lon": -123.76088,
+   "id": "891090621844453224",
+   "name": "Ocean Forest Redwood TreeCabin",
+   "title": "Cabin in Fort Bragg",
+   "description": "Ocean-view glamping in the redwoods, with a hot outdoor shower",
+   "link": "https://www.airbnb.com/rooms/891090621844453224",
+   "rating": 4.93,
+   "reviews": 164,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-891090621844453224/original/a93c7e11-d981-4438-9379-7fec129f7f05.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 202,
+      "value_score": 58,
+      "price_vs_area_pct": -23,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "741456198692109495": {
+   "drive_hours": 3.2,
+   "lat": 39.40633,
+   "lon": -123.79117,
+   "id": "741456198692109495",
+   "name": "Cabin in the redwoods",
+   "title": "Home in Fort Bragg",
+   "description": "Spacious cabin in the redwoods",
+   "link": "https://www.airbnb.com/rooms/741456198692109495",
+   "rating": 4.95,
+   "reviews": 81,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-741456198692109495/original/1dcbd60c-8067-4963-988e-716d6b06f433.jpeg",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 262,
+      "value_score": 51,
+      "price_vs_area_pct": 15,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1456689405704906408": {
+   "drive_hours": 2.1,
+   "lat": 39.001,
+   "lon": -122.79,
+   "id": "1456689405704906408",
+   "name": "Hot-Tub•Lake|Wine Cottage•State Park 4 mins",
+   "title": "Tiny home in Kelseyville",
+   "description": "Cozy lake cottage with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/1456689405704906408",
+   "rating": 4.87,
+   "reviews": 47,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1456689405704906408/original/70296940-1c2f-4dfb-a113-918932a66875.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 204,
+      "value_score": 53,
+      "price_vs_area_pct": -31,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1172065909355442608": {
+   "drive_hours": 3.1,
+   "lat": 39.32262,
+   "lon": -123.73288,
+   "id": "1172065909355442608",
+   "name": "New! Heartwood Mendocino Luxe cabin 6",
+   "title": "Place to stay in Mendocino",
+   "description": "Luxe cabin in the giant redwoods",
+   "link": "https://www.airbnb.com/rooms/1172065909355442608",
+   "rating": 4.92,
+   "reviews": 39,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": null,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1172065909355442608/original/4b84e96c-1cb1-4662-b939-50ae1d346da7.jpeg",
+   "area": "Mendocino",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 264,
+      "value_score": 35,
+      "price_vs_area_pct": 16,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1733700095679518355": {
+   "drive_hours": 2.7,
+   "lat": 39.27258,
+   "lon": -123.20009,
+   "id": "1733700095679518355",
+   "name": "Hucks Hideaway ",
+   "title": "Guesthouse in Redwood Valley",
+   "description": "Charming hideaway with a private balcony, fire pit, & parking",
+   "link": "https://www.airbnb.com/rooms/1733700095679518355",
+   "rating": 4.91,
+   "reviews": 11,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1733700095679518355/original/d12f0144-e1e6-46b2-80b1-98f2b2b404f6.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 195,
+      "value_score": 60,
+      "price_vs_area_pct": -25,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "46971372": {
+   "drive_hours": 3.0,
+   "lat": 39.22851,
+   "lon": -123.7394,
+   "id": "46971372",
+   "name": "Juliette's Place - Be In The Woods -  Retreat",
+   "title": "Cabin in Albion",
+   "description": "Redwood retreat with a clawfoot tub",
+   "link": "https://www.airbnb.com/rooms/46971372",
+   "rating": 4.94,
+   "reviews": 341,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/669aa0c4-c623-4059-bb73-25b2f27adfa4.jpg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 202,
+      "value_score": 74,
+      "price_vs_area_pct": -40,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "5608129": {
+   "drive_hours": 3.4,
+   "lat": 39.50295,
+   "lon": -123.74784,
+   "id": "5608129",
+   "name": "Creative Space ·Ten Mile Beach · 3 Desks+Fast Fi",
+   "title": "Guest suite in Fort Bragg",
+   "description": "Private suite with 3 desks, fast Wi-Fi, & organic gardens",
+   "link": "https://www.airbnb.com/rooms/5608129",
+   "rating": 4.97,
+   "reviews": 237,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-5608129/original/5e34c929-74f4-449f-839e-933d062574f0.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 295,
+      "value_score": 53,
+      "price_vs_area_pct": 13,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "838070799918569493": {
+   "drive_hours": 2.5,
+   "lat": 39.1488,
+   "lon": -123.1756,
+   "id": "838070799918569493",
+   "name": "'Hilltop Loft' Ukiah Vacation Rental!",
+   "title": "Loft in Ukiah",
+   "description": "Hilltop loft with panoramic views, a patio, and a garden",
+   "link": "https://www.airbnb.com/rooms/838070799918569493",
+   "rating": 4.96,
+   "reviews": 49,
+   "guest_favorite": true,
+   "bedrooms": null,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-838070799918569493/original/d43366fa-b2fa-4868-ba44-94086efe9495.jpeg",
+   "area": "Elk and Albion",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 270,
+      "value_score": 51,
+      "price_vs_area_pct": 3,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "50046565": {
+   "drive_hours": 2.2,
+   "lat": 38.7872,
+   "lon": -123.5577,
+   "id": "50046565",
+   "name": "Beach Loft with Ocean View, Hot Tub",
+   "title": "Guesthouse in Gualala",
+   "description": "Ocean views, private hot tub, and beach",
+   "link": "https://www.airbnb.com/rooms/50046565",
+   "rating": 4.95,
+   "reviews": 286,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-50046565/original/9f7789ab-26db-4b22-9d88-8edd933c0faf.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 266,
+      "value_score": 80,
+      "price_vs_area_pct": -15,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1649248888579721974": {
+   "drive_hours": 2.1,
+   "lat": 38.74628,
+   "lon": -123.50237,
+   "id": "1649248888579721974",
+   "name": "Cozy cottage, dogs welcome",
+   "title": "Home in Sea Ranch",
+   "description": "Private hot tub, fire pit, and sauna",
+   "link": "https://www.airbnb.com/rooms/1649248888579721974",
+   "rating": 4.83,
+   "reviews": 101,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649248888579721974/original/f1a0ac1a-b082-4d18-918b-a17257b3ae5d.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 371,
+      "value_score": 6,
+      "price_vs_area_pct": 19,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "21772694": {
+   "drive_hours": 2.3,
+   "lat": 38.81226,
+   "lon": -123.57777,
+   "id": "21772694",
+   "name": "Romantic Mendocino Coast Getaway in the Redwoods",
+   "title": "Home in Gualala",
+   "description": "Redwood retreat with a private jacuzzi",
+   "link": "https://www.airbnb.com/rooms/21772694",
+   "rating": 4.96,
+   "reviews": 52,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/2df774c2-eaaf-41b9-88bb-6df588a993de.jpg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 282,
+      "value_score": 74,
+      "price_vs_area_pct": -10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "687416": {
+   "drive_hours": 1.4,
+   "lat": 38.47277,
+   "lon": -123.05057,
+   "id": "687416",
+   "name": "Architect cabin in the Redwoods",
+   "title": "Cabin in Cazadero",
+   "description": "Architect cabin in the Redwoods",
+   "link": "https://www.airbnb.com/rooms/687416",
+   "rating": 4.98,
+   "reviews": 995,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/11167631/2f6c73cd_original.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 282,
+      "value_score": 78,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1328700265699861200": {
+   "drive_hours": 2.2,
+   "lat": 38.78201,
+   "lon": -123.53216,
+   "id": "1328700265699861200",
+   "name": "Redwood Retreat | Hot Tub | Minutes to the Beach",
+   "title": "Home in Gualala",
+   "description": "Private hot tub amid the redwoods",
+   "link": "https://www.airbnb.com/rooms/1328700265699861200",
+   "rating": 5.0,
+   "reviews": 24,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1328700265699861200/original/a629a46a-d6e1-40b7-b177-1bd1c425a3a2.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 388,
+      "value_score": 40,
+      "price_vs_area_pct": 24,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1649358412627426309": {
+   "drive_hours": 2.0,
+   "lat": 38.68832,
+   "lon": -123.41953,
+   "id": "1649358412627426309",
+   "name": "Forest-edge haven in the redwoods",
+   "title": "Home in Sea Ranch",
+   "description": "Redwood haven with a wood stove and deck",
+   "link": "https://www.airbnb.com/rooms/1649358412627426309",
+   "rating": 4.91,
+   "reviews": 53,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649358412627426309/original/1551f51b-18d2-41f6-8983-410bade8f4d7.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 368,
+      "value_score": 30,
+      "price_vs_area_pct": 18,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1200266269840066074": {
+   "drive_hours": 2.3,
+   "lat": 38.8147,
+   "lon": -123.58792,
+   "id": "1200266269840066074",
+   "name": "Rustic Mid-Century Getaway",
+   "title": "Home in Gualala",
+   "description": "Mid-century retreat with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/1200266269840066074",
+   "rating": 4.96,
+   "reviews": 49,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1200266269840066074/original/025e37d0-b5eb-4ab3-86a5-ec0650f9ffc9.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 292,
+      "value_score": 69,
+      "price_vs_area_pct": -7,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1445297012302785251": {
+   "drive_hours": 2.2,
+   "lat": 38.7877,
+   "lon": -123.5222,
+   "id": "1445297012302785251",
+   "name": "Free EV Charger, Fully Loaded Coffee Bar, Dog Run",
+   "title": "Cottage in Mendocino County",
+   "description": "Redwood cottage with a free EV charger",
+   "link": "https://www.airbnb.com/rooms/1445297012302785251",
+   "rating": 4.95,
+   "reviews": 55,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1445297012302785251/original/d9bf33e9-b2a3-414d-ba53-d911fe2b114a.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 300,
+      "value_score": 64,
+      "price_vs_area_pct": -4,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1649245058131746451": {
+   "drive_hours": 2.3,
+   "lat": 38.79529,
+   "lon": -123.56923,
+   "id": "1649245058131746451",
+   "name": "Coastal house with private hot tub",
+   "title": "Home in Anchor Bay",
+   "description": "Waterfront with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/1649245058131746451",
+   "rating": 4.77,
+   "reviews": 122,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649245058131746451/original/f4ddaa8c-9270-40ab-987f-30205ca14245.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 377,
+      "value_score": 0,
+      "price_vs_area_pct": 20,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "24829880": {
+   "drive_hours": 2.3,
+   "lat": 38.8054,
+   "lon": -123.58332,
+   "id": "24829880",
+   "name": "Romantic Newly Renovated Beach Cottage",
+   "title": "Home in Gualala",
+   "description": "Blue water views from this 1950s cottage",
+   "link": "https://www.airbnb.com/rooms/24829880",
+   "rating": 4.96,
+   "reviews": 142,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/4173cb73-6edc-4105-bd15-ac5c0ecc9a4a.jpg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 280,
+      "value_score": 77,
+      "price_vs_area_pct": -11,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "48046565": {
+   "drive_hours": 2.2,
+   "lat": 38.80334,
+   "lon": -123.53505,
+   "id": "48046565",
+   "name": "Thanktuary Queen's Loft- Forest & Sea Delight!",
+   "title": "Home in Gualala",
+   "description": "5-acre forested retreat with cedar hot tub",
+   "link": "https://www.airbnb.com/rooms/48046565",
+   "rating": 4.91,
+   "reviews": 81,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 4,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-48046565/original/48659f63-834c-45a8-a9a4-bd550f0d29f1.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 355,
+      "value_score": 18,
+      "price_vs_area_pct": 30,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "14187788": {
+   "drive_hours": 2.3,
+   "lat": 38.83073,
+   "lon": -123.60479,
+   "id": "14187788",
+   "name": "The Cob House - Farm Stay on acreage",
+   "title": "Farm stay in Gualala",
+   "description": "Off-grid cob cabin above the ocean",
+   "link": "https://www.airbnb.com/rooms/14187788",
+   "rating": 4.95,
+   "reviews": 313,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/fcabdaf8-4a7d-4e31-8ae9-7e3c4d787712.jpg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 130,
+      "value_score": 100,
+      "price_vs_area_pct": -52,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1352073": {
+   "drive_hours": 1.6,
+   "lat": 38.62786,
+   "lon": -122.90284,
+   "id": "1352073",
+   "name": "Dry Creek Valley Cottage",
+   "title": "Home in Healdsburg",
+   "description": "Rural cottage with a fruit tree garden",
+   "link": "https://www.airbnb.com/rooms/1352073",
+   "rating": 4.96,
+   "reviews": 508,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/82311175/32a77e2e_original.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 232,
+      "value_score": 78,
+      "price_vs_area_pct": -21,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "47450126": {
+   "drive_hours": 2.2,
+   "lat": 38.80417,
+   "lon": -123.53744,
+   "id": "47450126",
+   "name": "Buddha's Blessed Home",
+   "title": "Home in Gualala",
+   "description": "Cedar hot tub on 5 serene acres",
+   "link": "https://www.airbnb.com/rooms/47450126",
+   "rating": 4.93,
+   "reviews": 15,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-47450126/original/aed5ca48-9731-4b13-822a-b1761feac9ca.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 350,
+      "value_score": 31,
+      "price_vs_area_pct": 28,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "49001948": {
+   "drive_hours": 1.8,
+   "lat": 38.7722,
+   "lon": -122.9626,
+   "id": "49001948",
+   "name": "Asti Ridge Ranch - Private Two Bedroom Cottage",
+   "title": "Cottage in Cloverdale",
+   "description": "Secluded 7-acre cottage with hillside views",
+   "link": "https://www.airbnb.com/rooms/49001948",
+   "rating": 4.98,
+   "reviews": 125,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-49001948/original/b92ba4d1-ab49-4c90-9259-1f55ed4bcfc6.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 328,
+      "value_score": 56,
+      "price_vs_area_pct": 12,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "866833129565132527": {
+   "drive_hours": 2.3,
+   "lat": 39.00457,
+   "lon": -123.21972,
+   "id": "866833129565132527",
+   "name": "Earthen Yurt ~ Northern California Retreats",
+   "title": "Earthen home in Ukiah",
+   "description": "A yurt in 160 acres of redwoods",
+   "link": "https://www.airbnb.com/rooms/866833129565132527",
+   "rating": 4.92,
+   "reviews": 160,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-866833129565132527/original/178a0833-098d-4aee-8c29-3e141826bdc5.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 136,
+      "value_score": 80,
+      "price_vs_area_pct": -50,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1208492": {
+   "drive_hours": 1.3,
+   "lat": 38.47594,
+   "lon": -122.8921,
+   "id": "1208492",
+   "name": "Quiet Wine Country Garden Getaway",
+   "title": "Guest suite in Forestville",
+   "description": "Wine country garden suite with a fireplace",
+   "link": "https://www.airbnb.com/rooms/1208492",
+   "rating": 4.93,
+   "reviews": 392,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-1208492/original/8afe6e23-689a-486b-b5fc-581a0adaebec.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 208,
+      "value_score": 71,
+      "price_vs_area_pct": -29,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "51465056": {
+   "drive_hours": 2.5,
+   "lat": 39.04598,
+   "lon": -123.40714,
+   "id": "51465056",
+   "name": "Airstream Aerie Overlooking Lichen Estate Vineyard",
+   "title": "Camper/RV in Boonville",
+   "description": "Airstream overlooking vineyards in Anderson Valley",
+   "link": "https://www.airbnb.com/rooms/51465056",
+   "rating": 4.92,
+   "reviews": 71,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-51465056/original/1460aaa2-8f73-4efb-8663-b228587de5ab.jpeg",
+   "area": "Sea Ranch and Gualala",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 330,
+      "value_score": 28,
+      "price_vs_area_pct": 21,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "45770490": {
+   "drive_hours": 1.4,
+   "lat": 38.45107,
+   "lon": -123.11855,
+   "id": "45770490",
+   "name": "Pelican Hill House",
+   "title": "Home in Jenner",
+   "description": "Pelican Hill House",
+   "link": "https://www.airbnb.com/rooms/45770490",
+   "rating": 4.97,
+   "reviews": 247,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 3,
+   "image": "https://a0.muscache.com/im/pictures/airflow/Hosting-45770490/original/5e6006d2-abbb-4421-8dbe-a49219ffc7e1.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 334,
+      "value_score": 57,
+      "price_vs_area_pct": 5,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "12323628": {
+   "drive_hours": 1.4,
+   "lat": 38.46765,
+   "lon": -123.05021,
+   "id": "12323628",
+   "name": "Ranch Stay for 2",
+   "title": "Home in Cazadero",
+   "description": "Ranch Stay for 2",
+   "link": "https://www.airbnb.com/rooms/12323628",
+   "rating": 4.97,
+   "reviews": 211,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-12323628/original/8d80dca0-f659-4222-9a4c-01f99e051efd.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 246,
+      "value_score": 81,
+      "price_vs_area_pct": -22,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "8581460": {
+   "drive_hours": 1.4,
+   "lat": 38.50119,
+   "lon": -123.02333,
+   "id": "8581460",
+   "name": "AT LaST! Hot Tub Redwoods Yard Close 2 Guerneville",
+   "title": "Cabin in Guerneville",
+   "description": "AT LaST! Hot Tub Redwoods Yard Close 2 Guerneville",
+   "link": "https://www.airbnb.com/rooms/8581460",
+   "rating": 4.88,
+   "reviews": 378,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/d4dec1c9-30a5-4901-a701-b8f0ea5f8a97.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 348,
+      "value_score": 0,
+      "price_vs_area_pct": 10,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "24285973": {
+   "drive_hours": 1.2,
+   "lat": 38.47783,
+   "lon": -122.62931,
+   "id": "24285973",
+   "name": "Steelhead Creek Vineyards Garden Casita",
+   "title": "Cottage in Santa Rosa",
+   "description": "Steelhead Creek Vineyards Garden Casita",
+   "link": "https://www.airbnb.com/rooms/24285973",
+   "rating": 4.96,
+   "reviews": 75,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/1cfb83a7-2a02-452f-b79b-eb35af132d13.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 362,
+      "value_score": 43,
+      "price_vs_area_pct": 14,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "964035": {
+   "drive_hours": 1.5,
+   "lat": 38.52452,
+   "lon": -123.08904,
+   "id": "964035",
+   "name": "Gravenstein Cottage",
+   "title": "Cottage in Cazadero",
+   "description": "Gravenstein Cottage",
+   "link": "https://www.airbnb.com/rooms/964035",
+   "rating": 4.91,
+   "reviews": 433,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/83e49583-fb47-439c-939c-14ade11758c3.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 172,
+      "value_score": 76,
+      "price_vs_area_pct": -46,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1617110933860094640": {
+   "drive_hours": 1.4,
+   "lat": 38.47648,
+   "lon": -123.05082,
+   "id": "1617110933860094640",
+   "name": "Romantic Riverfront Bungalow with Hot Tub",
+   "title": "Home in Cazadero",
+   "description": "Romantic Riverfront Bungalow with Hot Tub",
+   "link": "https://www.airbnb.com/rooms/1617110933860094640",
+   "rating": 4.88,
+   "reviews": 59,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1617110933860094640/original/a1d0d234-85c9-4174-ad84-d48643166bbd.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "planned": {
+      "nightly": 361,
+      "value_score": 7,
+      "price_vs_area_pct": 14,
+      "check_in": "2027-01-29",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1124346440978117370": {
+   "drive_hours": 1.2,
+   "lat": 38.3277,
+   "lon": -123.0427,
+   "id": "1124346440978117370",
+   "name": "Baydream: Overlook Bodega Harbor from your home!",
+   "title": "Home in Bodega Bay",
+   "description": "Waterfront harbor views and private deck",
+   "link": "https://www.airbnb.com/rooms/1124346440978117370",
+   "rating": 4.86,
+   "reviews": 63,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1124346440978117370/original/e755b8ea-4f13-4e4d-aa21-9a0c711a82c1.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 350,
+      "value_score": 2,
+      "price_vs_area_pct": 19,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1082839635973719004": {
+   "drive_hours": 1.4,
+   "lat": 38.5001,
+   "lon": -122.932,
+   "id": "1082839635973719004",
+   "name": "Russian River Retreat | Redwoods & Solitude",
+   "title": "Home in Forestville",
+   "description": "Redwood retreat with a private balcony",
+   "link": "https://www.airbnb.com/rooms/1082839635973719004",
+   "rating": 4.95,
+   "reviews": 103,
+   "guest_favorite": true,
+   "bedrooms": 2,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1082839635973719004/original/e456f120-000c-4057-b6d4-c3b5a5113a32.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 380,
+      "value_score": 31,
+      "price_vs_area_pct": 29,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "11625485": {
+   "drive_hours": 0.8,
+   "lat": 38.27666,
+   "lon": -122.46584,
+   "id": "11625485",
+   "name": "Quail Run Cottage",
+   "title": "Home in Sonoma",
+   "description": "Rural cottage with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/11625485",
+   "rating": 4.94,
+   "reviews": 243,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 2,
+   "image": "https://a0.muscache.com/im/pictures/6fe1daac-ea5b-48a5-b856-8d097b79fbdc.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 375,
+      "value_score": 27,
+      "price_vs_area_pct": 28,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "19341684": {
+   "drive_hours": 1.0,
+   "lat": 38.2681,
+   "lon": -122.8824,
+   "id": "19341684",
+   "name": "Rustic Studio Cottage on Organic Cattle Ranch",
+   "title": "Cottage in Tomales",
+   "description": "Rustic barn on an organic cattle ranch",
+   "link": "https://www.airbnb.com/rooms/19341684",
+   "rating": 4.9,
+   "reviews": 349,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-19341684/original/7d6d170f-aef2-4978-ac9c-0af2fa0f8935.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 239,
+      "value_score": 45,
+      "price_vs_area_pct": -19,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "1664748991639231416": {
+   "drive_hours": 1.4,
+   "lat": 38.48567,
+   "lon": -123.01659,
+   "id": "1664748991639231416",
+   "name": "Canopy Redwood Bungalow",
+   "title": "Treehouse in Guerneville",
+   "description": "Redwood retreat with a private fire pit",
+   "link": "https://www.airbnb.com/rooms/1664748991639231416",
+   "rating": 5.0,
+   "reviews": 11,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1664748991639231416/original/2c7a2512-d08e-4a4b-a42f-7966f5b3b454.jpeg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 384,
+      "value_score": 35,
+      "price_vs_area_pct": 31,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
+  },
+  "20498087": {
+   "drive_hours": 1.3,
+   "lat": 38.48539,
+   "lon": -122.88872,
+   "id": "20498087",
+   "name": "Elf Ranch Guest Cottage",
+   "title": "Guesthouse in Forestville",
+   "description": "Cozy cottage with a private hot tub",
+   "link": "https://www.airbnb.com/rooms/20498087",
+   "rating": 5.0,
+   "reviews": 190,
+   "guest_favorite": true,
+   "bedrooms": 1,
+   "beds": 1,
+   "image": "https://a0.muscache.com/im/pictures/a954f5b6-244e-47b9-a773-97aefc9c501c.jpg",
+   "area": "Jenner and Bodega Bay",
+   "seen": "2026-12-23",
+   "by_group": {
+    "two": {
+     "last_minute": {
+      "nightly": 298,
+      "value_score": 75,
+      "price_vs_area_pct": 1,
+      "check_in": "2026-12-25",
+      "checked": "2026-12-23"
+     }
+    }
+   }
   }
  },
  "last_minute_log": [
@@ -18342,6 +22150,20 @@
     "Glen Ellen and Kenwood",
     "Anderson Valley",
     "Russian River redwoods"
+   ]
+  },
+  {
+   "day": "2026-12-23",
+   "matched": 3,
+   "median_pct": 37,
+   "areas": [
+    "Tahoe West Shore",
+    "Nevada City",
+    "Yosemite West and Wawona",
+    "Mendocino",
+    "Elk and Albion",
+    "Sea Ranch and Gualala",
+    "Jenner and Bodega Bay"
    ]
   }
  ]
