@@ -40,9 +40,18 @@
   "fare:Nantucket:week:37": "2026-12-21",
   "any:San Diego, United States:weekend:2027-03-06": "2026-12-21",
   "any:Santa Ana, United States:weekend:2027-03-06": "2026-12-21",
-  "any:Santa Ana, United States:week:2027-02-25": "2026-12-21"
+  "any:Santa Ana, United States:week:2027-02-25": "2026-12-21",
+  "ev:dtb:18071923": "2026-12-25"
  },
  "recent": [
+  {
+   "key": "ev:dtb:18071923",
+   "kind": "event",
+   "title": "Whitney w/ Tyler Ballgame at The Castro",
+   "detail": "Fri May 21 · all ages",
+   "link": "https://dothebay.com/events/2027/5/21/whitney-w-tyler-ballgame-tickets",
+   "at": "2026-12-25T14:55:53+00:00"
+  },
   {
    "key": "any:Santa Ana, United States:week:2027-02-25",
    "kind": "anywhere",

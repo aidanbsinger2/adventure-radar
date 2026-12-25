@@ -3,27 +3,27 @@
   "weekend": {
    "state": "ok",
    "note": "forecast for 8 places, 2026-12-25 to 2026-12-27",
-   "seconds": 0.4
+   "seconds": 0.1
   },
   "events": {
    "state": "ok",
-   "note": "Another Planet 98; 19hz 148; DoTheBay 248; Funcheap 138; Guides 14; Venues 481 (stopped early); Cafe du Nord ok",
-   "seconds": 61.2
+   "note": "Another Planet 98; 19hz 178; DoTheBay 249; Funcheap 135; Guides 17; Venues 480 (stopped early); Cafe du Nord ok",
+   "seconds": 54.8
   },
   "flight_deals": {
    "state": "ok",
    "note": "16 deals",
-   "seconds": 1.8
+   "seconds": 1.6
   },
   "inspiration": {
    "state": "ok",
    "note": "32 posts; failed: Dwell: GET failed: https://www.dwell.com/@dwell/rss (HTTP Error 403: Forbidden)",
-   "seconds": 3.9
+   "seconds": 3.1
   },
   "stays": {
    "state": "ok",
    "note": "19 lookouts and cabins",
-   "seconds": 195.9
+   "seconds": 187.7
   },
   "fares": {
    "state": "cached",
@@ -32,17 +32,17 @@
   },
   "airbnb": {
    "state": "cached",
-   "note": "Last Airbnb search 2026-12-23T15:03 UTC; 315 of 750 stays pass the bar",
-   "seconds": 5.2
+   "note": "Last Airbnb search 2026-12-23T15:03 UTC; 319 of 750 stays pass the bar",
+   "seconds": 4.0
   },
   "weather": {
    "state": "ok",
-   "note": "183 places with weather",
-   "seconds": 3.0
+   "note": "184 places with weather",
+   "seconds": 4.1
   },
   "alerts": {
    "state": "ok",
-   "note": "0 new"
+   "note": "1 new; 1 phone notifications sent"
   }
  },
  "weekend": {
@@ -59,27 +59,27 @@
     "days": [
      {
       "date": "2026-12-25",
-      "hi": 56,
-      "lo": 50,
-      "rain_pct": 100,
-      "rain_in": 0.98,
+      "hi": 57,
+      "lo": 48,
+      "rain_pct": 91,
+      "rain_in": 0.14,
       "snow_in": 0,
       "sky": "Rain"
      },
      {
       "date": "2026-12-26",
-      "hi": 59,
-      "lo": 51,
-      "rain_pct": 94,
-      "rain_in": 0.68,
+      "hi": 57,
+      "lo": 47,
+      "rain_pct": 100,
+      "rain_in": 2.26,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
-      "hi": 56,
-      "lo": 47,
-      "rain_pct": 14,
+      "hi": 57,
+      "lo": 46,
+      "rain_pct": 6,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -92,30 +92,30 @@
     "days": [
      {
       "date": "2026-12-25",
-      "hi": 57,
-      "lo": 46,
-      "rain_pct": 100,
-      "rain_in": 0.91,
+      "hi": 56,
+      "lo": 45,
+      "rain_pct": 97,
+      "rain_in": 0.52,
       "snow_in": 0,
       "sky": "Rain"
      },
      {
       "date": "2026-12-26",
-      "hi": 59,
-      "lo": 50,
+      "hi": 58,
+      "lo": 44,
       "rain_pct": 100,
-      "rain_in": 0.9,
+      "rain_in": 1.93,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
       "hi": 54,
-      "lo": 45,
-      "rain_pct": 23,
+      "lo": 44,
+      "rain_pct": 18,
       "rain_in": 0,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Fog"
      }
     ]
    },
@@ -125,27 +125,27 @@
     "days": [
      {
       "date": "2026-12-25",
-      "hi": 56,
-      "lo": 43,
-      "rain_pct": 87,
-      "rain_in": 0.03,
+      "hi": 57,
+      "lo": 41,
+      "rain_pct": 96,
+      "rain_in": 0.02,
       "snow_in": 0,
       "sky": "Drizzle"
      },
      {
       "date": "2026-12-26",
-      "hi": 57,
+      "hi": 56,
       "lo": 44,
       "rain_pct": 100,
-      "rain_in": 1.71,
+      "rain_in": 1.67,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
-      "hi": 58,
-      "lo": 41,
-      "rain_pct": 24,
+      "hi": 56,
+      "lo": 39,
+      "rain_pct": 18,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -159,29 +159,29 @@
      {
       "date": "2026-12-25",
       "hi": 60,
-      "lo": 52,
-      "rain_pct": 100,
-      "rain_in": 0.26,
+      "lo": 50,
+      "rain_pct": 89,
+      "rain_in": 1.08,
       "snow_in": 0,
       "sky": "Rain"
      },
      {
       "date": "2026-12-26",
       "hi": 60,
-      "lo": 50,
-      "rain_pct": 95,
-      "rain_in": 0.77,
+      "lo": 47,
+      "rain_pct": 100,
+      "rain_in": 0.52,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
-      "hi": 61,
-      "lo": 48,
-      "rain_pct": 12,
-      "rain_in": 0,
+      "hi": 62,
+      "lo": 47,
+      "rain_pct": 3,
+      "rain_in": 0.01,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Drizzle"
      }
     ]
    },
@@ -191,27 +191,27 @@
     "days": [
      {
       "date": "2026-12-25",
-      "hi": 56,
+      "hi": 57,
       "lo": 44,
-      "rain_pct": 94,
-      "rain_in": 0,
+      "rain_pct": 69,
+      "rain_in": 0.02,
       "snow_in": 0,
-      "sky": "Cloudy"
+      "sky": "Drizzle"
      },
      {
       "date": "2026-12-26",
-      "hi": 55,
-      "lo": 41,
-      "rain_pct": 99,
-      "rain_in": 1.23,
+      "hi": 58,
+      "lo": 46,
+      "rain_pct": 100,
+      "rain_in": 0.1,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Drizzle"
      },
      {
       "date": "2026-12-27",
-      "hi": 60,
-      "lo": 39,
-      "rain_pct": 47,
+      "hi": 58,
+      "lo": 38,
+      "rain_pct": 45,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -224,27 +224,27 @@
     "days": [
      {
       "date": "2026-12-25",
-      "hi": 60,
-      "lo": 54,
-      "rain_pct": 89,
-      "rain_in": 0.27,
+      "hi": 61,
+      "lo": 55,
+      "rain_pct": 77,
+      "rain_in": 0.32,
       "snow_in": 0,
       "sky": "Rain"
      },
      {
       "date": "2026-12-26",
-      "hi": 60,
-      "lo": 49,
-      "rain_pct": 97,
-      "rain_in": 0.97,
+      "hi": 59,
+      "lo": 50,
+      "rain_pct": 100,
+      "rain_in": 1.1,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
-      "hi": 64,
-      "lo": 49,
-      "rain_pct": 11,
+      "hi": 63,
+      "lo": 50,
+      "rain_pct": 2,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -259,25 +259,25 @@
       "date": "2026-12-25",
       "hi": 34,
       "lo": 23,
-      "rain_pct": 100,
-      "rain_in": 0.72,
-      "snow_in": 5.1,
+      "rain_pct": 97,
+      "rain_in": 0.26,
+      "snow_in": 1.8,
       "sky": "Snow"
      },
      {
       "date": "2026-12-26",
-      "hi": 35,
-      "lo": 18,
-      "rain_pct": 99,
-      "rain_in": 2.3,
-      "snow_in": 3.7,
+      "hi": 37,
+      "lo": 19,
+      "rain_pct": 100,
+      "rain_in": 1.04,
+      "snow_in": 2.6,
       "sky": "Snow"
      },
      {
       "date": "2026-12-27",
-      "hi": 35,
-      "lo": 10,
-      "rain_pct": 9,
+      "hi": 37,
+      "lo": 18,
+      "rain_pct": 2,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Fog"
@@ -291,26 +291,26 @@
      {
       "date": "2026-12-25",
       "hi": 45,
-      "lo": 34,
-      "rain_pct": 100,
-      "rain_in": 0.29,
+      "lo": 36,
+      "rain_pct": 91,
+      "rain_in": 0.3,
       "snow_in": 0,
       "sky": "Rain"
      },
      {
       "date": "2026-12-26",
-      "hi": 39,
-      "lo": 28,
-      "rain_pct": 90,
-      "rain_in": 1.19,
+      "hi": 47,
+      "lo": 36,
+      "rain_pct": 100,
+      "rain_in": 1.93,
       "snow_in": 0,
-      "sky": "Showers"
+      "sky": "Rain"
      },
      {
       "date": "2026-12-27",
-      "hi": 49,
-      "lo": 27,
-      "rain_pct": 18,
+      "hi": 47,
+      "lo": 29,
+      "rain_pct": 8,
       "rain_in": 0,
       "snow_in": 0,
       "sky": "Cloudy"
@@ -2240,57 +2240,6 @@
   ],
   "electronic": [
    {
-    "id": "19hz:Latke Butter: Seth Finkin & Friends:2026-12-24",
-    "source": "19hz",
-    "title": "Latke Butter: Seth Finkin & Friends",
-    "start": "2026-12-24T19:59",
-    "venue": "Butter",
-    "city": "San Francisco",
-    "genres": [
-     "house"
-    ],
-    "price": "$10 pre / $20",
-    "free": false,
-    "age": "21+",
-    "link": "https://latke.eventbrite.com",
-    "match": null
-   },
-   {
-    "id": "19hz:Huffy:2026-12-24",
-    "source": "19hz",
-    "title": "Huffy",
-    "start": "2026-12-24T21:00",
-    "venue": "Phonobar",
-    "city": "San Francisco",
-    "genres": [
-     "funky house",
-     "disco"
-    ],
-    "price": "",
-    "free": false,
-    "age": "21+",
-    "link": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
-    "match": null
-   },
-   {
-    "id": "19hz:Acid Xmas: Solar, Mozhgan, Tyrel Williams, Hopeless, Anthony:2026-12-24",
-    "source": "19hz",
-    "title": "Acid Xmas: Solar, Mozhgan, Tyrel Williams, Hopeless, Anthony Lazarus, Saiman",
-    "start": "2026-12-24T21:00",
-    "venue": "F8 1192 Folsom",
-    "city": "San Francisco",
-    "genres": [
-     "techno",
-     "tech house",
-     "deep house"
-    ],
-    "price": "free w/rsvp b4 11pm / $10-15",
-    "free": true,
-    "age": "21+",
-    "link": "https://ra.co/events/2598814",
-    "match": null
-   },
-   {
     "id": "19hz:Death Guild X-Mess!:2026-12-25",
     "source": "19hz",
     "title": "Death Guild X-Mess!",
@@ -2344,9 +2293,9 @@
     "match": null
    },
    {
-    "id": "19hz:Late Night Clubbing #104:2026-12-26",
+    "id": "19hz:Late Night Clubbing #104: Kenny Cordeiro:2026-12-26",
     "source": "19hz",
-    "title": "Late Night Clubbing #104",
+    "title": "Late Night Clubbing #104: Kenny Cordeiro",
     "start": "2026-12-26T01:59",
     "venue": "TBA",
     "city": "San Francisco",
@@ -2417,6 +2366,27 @@
     "match": null
    },
    {
+    "id": "19hz:Dion Decibels:2026-12-26",
+    "source": "19hz",
+    "title": "Dion Decibels",
+    "start": "2026-12-26T21:00",
+    "venue": "Selva",
+    "city": "San Jose",
+    "genres": [
+     "hip-hop",
+     "R&B",
+     "dancehall",
+     "afrobeats",
+     "soul",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DggZieNOVIl/",
+    "match": null
+   },
+   {
     "id": "19hz:DJ Mie, DJ Tony, DJ Cat Myy:2026-12-26",
     "source": "19hz",
     "title": "DJ Mie, DJ Tony, DJ Cat Myy",
@@ -2436,6 +2406,24 @@
     "match": null
    },
    {
+    "id": "19hz:DJ Sardine:2026-12-26",
+    "source": "19hz",
+    "title": "DJ Sardine",
+    "start": "2026-12-26T21:00",
+    "venue": "MOTIV",
+    "city": "Santa Cruz",
+    "genres": [
+     "pop",
+     "hip-hop",
+     "EDM"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhORvPiB0uF/",
+    "match": null
+   },
+   {
     "id": "19hz:Mod 80s Disco: Glen, XsonicwavesX, Little treasure:2026-12-26",
     "source": "19hz",
     "title": "Mod 80s Disco: Glen, XsonicwavesX, Little treasure",
@@ -2452,6 +2440,25 @@
     "free": true,
     "age": "21+",
     "link": "https://www.instagram.com/mod80sdisco/p/Dg6pUAuOa_T/",
+    "match": null
+   },
+   {
+    "id": "19hz:Nappy & Don Foley:2026-12-26",
+    "source": "19hz",
+    "title": "Nappy & Don Foley",
+    "start": "2026-12-26T21:00",
+    "venue": "Still OG",
+    "city": "San Jose",
+    "genres": [
+     "hip-hop",
+     "R&B",
+     "soul",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "",
+    "link": "https://www.instagram.com/p/DhOC-aRmPdy/?img_index=3",
     "match": null
    },
    {
@@ -2586,6 +2593,25 @@
     "match": null
    },
    {
+    "id": "19hz:Bomba! - DJ tuMadre:2026-12-26",
+    "source": "19hz",
+    "title": "Bomba! - DJ tuMadre",
+    "start": "2026-12-26T21:29",
+    "venue": "Golden Ratio",
+    "city": "Oakland",
+    "genres": [
+     "salsa",
+     "cumbia",
+     "reggaeton",
+     "latin house"
+    ],
+    "price": "$7.18",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/bomba-tickets-2005992519626",
+    "match": null
+   },
+   {
     "id": "19hz:Project X: 2010's Dance Party - Ayo, Netwerk:2026-12-26",
     "source": "19hz",
     "title": "Project X: 2010's Dance Party - Ayo, Netwerk",
@@ -2637,24 +2663,6 @@
     "free": false,
     "age": "21+",
     "link": "https://www.instagram.com/onenightonehouse/p/DhBcBmTgEq9/",
-    "match": null
-   },
-   {
-    "id": "19hz:Pre Game NYE - Mario E, Mark G:2026-12-26",
-    "source": "19hz",
-    "title": "Pre Game NYE - Mario E, Mark G",
-    "start": "2026-12-26T22:00",
-    "venue": "715 Harrison",
-    "city": "San Francisco",
-    "genres": [
-     "EDM",
-     "house",
-     "top 40"
-    ],
-    "price": "free w/rsvp b4 10:30pm students / $13-49+",
-    "free": true,
-    "age": "18+",
-    "link": "https://www.eventbrite.com/e/nye-pre-game-tickets-2004799184328",
     "match": null
    },
    {
@@ -2786,9 +2794,9 @@
     "match": null
    },
    {
-    "id": "19hz:Late Night Clubbing #105:2026-12-27",
+    "id": "19hz:Late Night Clubbing #105: Sato:2026-12-27",
     "source": "19hz",
-    "title": "Late Night Clubbing #105",
+    "title": "Late Night Clubbing #105: Sato",
     "start": "2026-12-27T01:00",
     "venue": "TBA",
     "city": "San Francisco",
@@ -2816,6 +2824,24 @@
     "free": true,
     "age": "",
     "link": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
+    "match": null
+   },
+   {
+    "id": "19hz:Analog High w/DJ Addict, Dos Sirenas & Makintosh:2026-12-27",
+    "source": "19hz",
+    "title": "Analog High w/DJ Addict, Dos Sirenas & Makintosh",
+    "start": "2026-12-27T16:59",
+    "venue": "Legend Has It",
+    "city": "Sacramento",
+    "genres": [
+     "house",
+     "techno",
+     "breaks"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhRg-JwIZ4-/?img_index=7",
     "match": null
    },
    {
@@ -2890,6 +2916,23 @@
     "free": true,
     "age": "21+",
     "link": "https://ra.co/events/2609289",
+    "match": null
+   },
+   {
+    "id": "19hz:Zere & Rosebud, Gabriel Habit, Chrissy Tee, Jamal, The Colon:2026-12-27",
+    "source": "19hz",
+    "title": "Zere & Rosebud, Gabriel Habit, Chrissy Tee, Jamal, The Colonel",
+    "start": "2026-12-27T22:00",
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "genres": [
+     "drum and bass",
+     "jungle"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhRq_C7JRGC/",
     "match": null
    },
    {
@@ -3002,9 +3045,9 @@
     "match": null
    },
    {
-    "id": "19hz:Takeover Wednesdays: Industry Night � DJ Mr. 45:2026-12-30",
+    "id": "19hz:Takeover Wednesdays: Industry Night v DJ Mr. 45:2026-12-30",
     "source": "19hz",
-    "title": "Takeover Wednesdays: Industry Night � DJ Mr. 45",
+    "title": "Takeover Wednesdays: Industry Night v DJ Mr. 45",
     "start": "2026-12-30T19:00",
     "venue": "Cigar Bar & Grill",
     "city": "San Francisco",
@@ -3141,6 +3184,27 @@
     "match": null
    },
    {
+    "id": "19hz:Faces NYE:2026-12-31",
+    "source": "19hz",
+    "title": "Faces NYE",
+    "start": "2026-12-31T19:00",
+    "venue": "Faces Nightclub",
+    "city": "Sacramento",
+    "genres": [
+     "pop",
+     "EDM",
+     "latin",
+     "club",
+     "hip-hop",
+     "R&B"
+    ],
+    "price": "$40+",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/faces-new-years-eve-celebration-tickets-2005522003299",
+    "match": null
+   },
+   {
     "id": "19hz:Illenium:2026-12-31",
     "source": "19hz",
     "title": "Illenium",
@@ -3245,6 +3309,24 @@
     "free": false,
     "age": "21+",
     "link": "https://www.dnalounge.com/calendar/2026/12-31d.html",
+    "match": null
+   },
+   {
+    "id": "19hz:Dante's Gala: Big Sean, Leon Thomas, Rochelle Jordan, Durand:2026-12-31",
+    "source": "19hz",
+    "title": "Dante's Gala: Big Sean, Leon Thomas, Rochelle Jordan, Durand Bernarr, Joe Kay, Sango, Kitty Ca$h",
+    "start": "2026-12-31T19:59",
+    "venue": "The Hibernia",
+    "city": "San Francisco",
+    "genres": [
+     "hip-hop",
+     "future beats",
+     "R&B"
+    ],
+    "price": "$185+",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139",
     "match": null
    },
    {
@@ -3518,6 +3600,26 @@
     "match": null
    },
    {
+    "id": "19hz:Ochenta, Crimson King:2026-12-31",
+    "source": "19hz",
+    "title": "Ochenta, Crimson King",
+    "start": "2026-12-31T21:00",
+    "venue": "Pop's Bar",
+    "city": "San Francisco",
+    "genres": [
+     "hip-hop",
+     "funk",
+     "soul",
+     "boogie",
+     "house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/Dg8HurjmONu/?img_index=1",
+    "match": null
+   },
+   {
     "id": "19hz:Thievery Corporation:2026-12-31",
     "source": "19hz",
     "title": "Thievery Corporation",
@@ -3701,6 +3803,26 @@
     "match": null
    },
    {
+    "id": "19hz:Why?2K - Knowpa Slaps, Jake D, Kat Jabba, Whatusalbert, Joog:2026-12-31",
+    "source": "19hz",
+    "title": "Why?2K - Knowpa Slaps, Jake D, Kat Jabba, Whatusalbert, Joog Mac, Andy411, Saint Triste, Miss Gi, Ohsic, Tod Des Egos",
+    "start": "2026-12-31T21:00",
+    "venue": "DNA Lounge",
+    "city": "San Francisco",
+    "genres": [
+     "pop",
+     "hip-hop",
+     "R&B",
+     "dancepop",
+     "house"
+    ],
+    "price": "$30 pre / $45",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.dnalounge.com/calendar/2026/12-31.html",
+    "match": null
+   },
+   {
     "id": "19hz:A Fresh Start: Rated R, Richard G:2026-12-31",
     "source": "19hz",
     "title": "A Fresh Start: Rated R, Richard G",
@@ -3732,6 +3854,24 @@
     "free": false,
     "age": "21+",
     "link": "https://ra.co/events/2591052",
+    "match": null
+   },
+   {
+    "id": "19hz:All White Nye 2027 | Bollywood New Year's Eve:2026-12-31",
+    "source": "19hz",
+    "title": "All White Nye 2027 | Bollywood New Year's Eve",
+    "start": "2026-12-31T21:00",
+    "venue": "The Continental Bar Lounge & Patio",
+    "city": "San Jose",
+    "genres": [
+     "bollywood",
+     "bhangra",
+     "indo house"
+    ],
+    "price": "$18+",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807",
     "match": null
    },
    {
@@ -4090,6 +4230,25 @@
     "match": "playlist"
    },
    {
+    "id": "19hz:Undr Cntrl: Isaiahjquin, Banda, JD, Hello Nicki:2026-12-31",
+    "source": "19hz",
+    "title": "Undr Cntrl: Isaiahjquin, Banda, JD, Hello Nicki",
+    "start": "2026-12-31T21:29",
+    "venue": "Zoe's",
+    "city": "San Francisco",
+    "genres": [
+     "hip-hop",
+     "R&B",
+     "Jersey club",
+     "remixes"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhCYqregLd9/",
+    "match": null
+   },
+   {
     "id": "19hz:Young Hearts NYE w/ Peter Napoli, Kauer, Sammy Taylor, Jason:2026-12-31",
     "source": "19hz",
     "title": "Young Hearts NYE w/ Peter Napoli, Kauer, Sammy Taylor, Jason Godrey",
@@ -4124,6 +4283,25 @@
     "free": false,
     "age": "21+",
     "link": "https://partiful.com/e/UKdqELDuSXq66hvJN3RP",
+    "match": null
+   },
+   {
+    "id": "19hz:DJ Checo:2026-12-31",
+    "source": "19hz",
+    "title": "DJ Checo",
+    "start": "2026-12-31T22:00",
+    "venue": "Kip's",
+    "city": "Berkeley",
+    "genres": [
+     "hip-hop",
+     "top 40",
+     "reggaeton",
+     "EDM"
+    ],
+    "price": "free",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhSP3q2SBov/",
     "match": null
    },
    {
@@ -4163,16 +4341,19 @@
     "match": null
    },
    {
-    "id": "19hz:Feral Start w/ JSTJR (Extended Set):2026-12-31",
+    "id": "19hz:Feral Start w/ JSTJR (Extended Set), Dani Thorne, Chapas b2b:2026-12-31",
     "source": "19hz",
-    "title": "Feral Start w/ JSTJR (Extended Set)",
+    "title": "Feral Start w/ JSTJR (Extended Set), Dani Thorne, Chapas b2b Ela Mental, Viciios, Water Spirit, Ara b2b Chrispynoy, Brto b2b Toxic Outlaw, Pamentep b2b Hiraeth, Sosyal",
     "start": "2026-12-31T22:00",
     "venue": "The Midway",
     "city": "San Francisco",
     "genres": [
      "moombahton",
      "trap",
-     "club music"
+     "club music",
+     "hard techno",
+     "EDM",
+     "tech house"
     ],
     "price": "$40.44+",
     "free": false,
@@ -4195,6 +4376,23 @@
     "free": false,
     "age": "21+",
     "link": "https://dice.fm/event/6adbdc6079b93500018375e3",
+    "match": null
+   },
+   {
+    "id": "19hz:Nyx: Late Night Clubbing # 105B w/ Lucati, Jjko, Lucas Erole:2027-01-01",
+    "source": "19hz",
+    "title": "Nyx: Late Night Clubbing # 105B w/ Lucati, Jjko, Lucas Eroles, J. Little",
+    "start": "2027-01-01T01:00",
+    "venue": "TBA",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "tech house"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://posh.vip/e/nyx-late-night-clubbing-09b-thursday-w-surprise-guest?t=nyxweb",
     "match": null
    },
    {
@@ -4907,6 +5105,371 @@
     "age": "21+",
     "link": "https://www.eventbrite.com/e/popozuda-first-thursdays-tickets-2006236263671",
     "match": null
+   },
+   {
+    "id": "19hz:Plurmart: SativaNotSex, Estellita, Kandikweer69, shaddowmar,:2027-01-08",
+    "source": "19hz",
+    "title": "Plurmart: SativaNotSex, Estellita, Kandikweer69, shaddowmar, 1ycia",
+    "start": "2027-01-08T16:59",
+    "venue": "TBA",
+    "city": "Oakland",
+    "genres": [
+     "hard dance"
+    ],
+    "price": "$10",
+    "free": false,
+    "age": "18+",
+    "link": "https://www.instagram.com/sativanotsex2/p/DguAK5IFbDk/",
+    "match": null
+   },
+   {
+    "id": "19hz:Hell Heim 3-Year Anniversary: David J, Hypatia, Malice, Nail:2027-01-08",
+    "source": "19hz",
+    "title": "Hell Heim 3-Year Anniversary: David J, Hypatia, Malice, Nailbunny, Lisa, Pauline, Janessa, Ashley Valentine, Dark Hearts, Vintage, Hearse To Die, Destined Jewel & Chain",
+    "start": "2027-01-08T19:00",
+    "venue": "California Theatre",
+    "city": "Santa Rosa",
+    "genres": [
+     "goth",
+     "darkwave",
+     "new wave"
+    ],
+    "price": "$25 pre / $30",
+    "free": false,
+    "age": "All Ages",
+    "link": "https://www.eventbrite.com/e/hell-heim-3-year-anniversary-feat-david-j-of-bauhaus-tickets-2004465019833",
+    "match": null
+   },
+   {
+    "id": "19hz:Com Truise b2b Matthew Dear:2027-01-08",
+    "source": "19hz",
+    "title": "Com Truise b2b Matthew Dear",
+    "start": "2027-01-08T21:00",
+    "venue": "The Independent",
+    "city": "San Francisco",
+    "genres": [
+     "techno",
+     "tech house",
+     "deep house"
+    ],
+    "price": "$34.05",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.ticketweb.com/event/id/14244884",
+    "match": null
+   },
+   {
+    "id": "19hz:Haut Cote 11th Anniversary: Pumatron, Kaltron, Tyrel William:2027-01-08",
+    "source": "19hz",
+    "title": "Haut Cote 11th Anniversary: Pumatron, Kaltron, Tyrel Williams",
+    "start": "2027-01-08T21:00",
+    "venue": "Cafe' a' Cote'",
+    "city": "Sacramento",
+    "genres": [
+     "tech house",
+     "techno"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/sacramento916ravescene/p/Dg_-LJEgm4A/",
+    "match": null
+   },
+   {
+    "id": "19hz:Schmux:2027-01-08",
+    "source": "19hz",
+    "title": "Schmux",
+    "start": "2027-01-08T21:00",
+    "venue": "Fulton 55",
+    "city": "Fresno",
+    "genres": [
+     "dubstep",
+     "bass music"
+    ],
+    "price": "$23",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/schmux-at-fulton-55-tickets-2006353011868",
+    "match": null
+   },
+   {
+    "id": "19hz:B2B 006: Back2Black, TayDAWG, Jas The Muse, Buku Fm, Day2Day:2027-01-08",
+    "source": "19hz",
+    "title": "B2B 006: Back2Black, TayDAWG, Jas The Muse, Buku Fm, Day2Day, JunoDaBrat, blckbuttahfly",
+    "start": "2027-01-08T21:00",
+    "venue": "Club Waziema",
+    "city": "San Francisco",
+    "genres": [
+     "bounce",
+     "ghetto tech",
+     "juke",
+     "rap",
+     "dancehall"
+    ],
+    "price": "$10 suggested donation",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/b2b-006-back2black-bow-bow-bow-edition-tickets-2006851723528?ref=eemail&aff=ebemoffollowpublishemail&keep_tld=true",
+    "match": null
+   },
+   {
+    "id": "19hz:Buku, Streetchilli, Tumadre, Baelut, Natzbabe:2027-01-08",
+    "source": "19hz",
+    "title": "Buku, Streetchilli, Tumadre, Baelut, Natzbabe",
+    "start": "2027-01-08T21:00",
+    "venue": "Underground",
+    "city": "San Francisco",
+    "genres": [
+     "club",
+     "house",
+     "moombahton",
+     "hyphy",
+     "bmore",
+     "baile funk"
+    ],
+    "price": "$5",
+    "free": false,
+    "age": "21+",
+    "link": "https://ra.co/events/2612325",
+    "match": null
+   },
+   {
+    "id": "19hz:Josh Fawaz:2027-01-08",
+    "source": "19hz",
+    "title": "Josh Fawaz",
+    "start": "2027-01-08T21:00",
+    "venue": "The Midway Gods and Monsters",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "UK garage",
+     "hip-hop"
+    ],
+    "price": "$25 pre",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.tixr.com/groups/midwaysf/events/josh-fawaz-212165",
+    "match": null
+   },
+   {
+    "id": "19hz:Mostly Cloudy: Tasha Malan (DJ Set), Julia Rose & Femme Jata:2027-01-08",
+    "source": "19hz",
+    "title": "Mostly Cloudy: Tasha Malan (DJ Set), Julia Rose & Femme Jatale",
+    "start": "2027-01-08T21:00",
+    "venue": "El Rio",
+    "city": "San Francisco",
+    "genres": [
+     "electro",
+     "bounce",
+     "techno",
+     "latin"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://ra.co/events/2600059",
+    "match": null
+   },
+   {
+    "id": "19hz:Nisa - Snaketits - Asymmetry:2027-01-08",
+    "source": "19hz",
+    "title": "Nisa - Snaketits - Asymmetry",
+    "start": "2027-01-08T21:00",
+    "venue": "Monarch",
+    "city": "San Francisco",
+    "genres": [
+     "house",
+     "tech house"
+    ],
+    "price": "free w/rsvp b4 10:30pm / $15-21",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/2007190536928",
+    "match": null
+   },
+   {
+    "id": "19hz:Yoi Toki: Mere Notilde:2027-01-08",
+    "source": "19hz",
+    "title": "Yoi Toki: Mere Notilde",
+    "start": "2027-01-08T21:00",
+    "venue": "Rickshaw Stop",
+    "city": "San Francisco",
+    "genres": [
+     "future funk",
+     "vaporwave",
+     "city pop",
+     "funk",
+     "disco",
+     "french house"
+    ],
+    "price": "$12.51",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/yoi-toki-sf-a-future-funk-vaporwave-party-feat-mere-noltilde-tickets-2004376345606",
+    "match": null
+   },
+   {
+    "id": "19hz:Momentum First Blood: Seso, Chilman Gun, Snaq B2B Scorpio, T:2027-01-08",
+    "source": "19hz",
+    "title": "Momentum First Blood: Seso, Chilman Gun, Snaq B2B Scorpio, Toxic Outlaw, Jstnugget",
+    "start": "2027-01-08T21:00",
+    "venue": "F8 1192 Folsom",
+    "city": "San Francisco",
+    "genres": [
+     "hard techno",
+     "hard dance",
+     "hardcore"
+    ],
+    "price": "$11.25-22.50",
+    "free": false,
+    "age": "21+",
+    "link": "https://ra.co/events/2615378",
+    "match": null
+   },
+   {
+    "id": "19hz:Yuvee, Shumr b2b Taio, Nejad (Birthday Set) b2b Spress, Prof:2027-01-08",
+    "source": "19hz",
+    "title": "Yuvee, Shumr b2b Taio, Nejad (Birthday Set) b2b Spress, Professor Breezy b2b Kenneth Lee",
+    "start": "2027-01-08T21:00",
+    "venue": "Madarae",
+    "city": "San Francisco",
+    "genres": [
+     "indie dance",
+     "progressive house",
+     "tech house"
+    ],
+    "price": "$10 b4 11 w rsvp / $12-23+",
+    "free": false,
+    "age": "21+",
+    "link": "https://posh.vip/f/1059b3?t=19hz",
+    "match": null
+   },
+   {
+    "id": "19hz:Night Tales, Twodirty:2027-01-08",
+    "source": "19hz",
+    "title": "Night Tales, Twodirty",
+    "start": "2027-01-08T21:29",
+    "venue": "Audio",
+    "city": "San Francisco",
+    "genres": [
+     "progressive house"
+    ],
+    "price": "$19-50.76",
+    "free": false,
+    "age": "21+",
+    "link": "https://wl.eventim.us/event/night-tales/710855?afflky=AudioSF",
+    "match": null
+   },
+   {
+    "id": "19hz:Nightshift:2027-01-08",
+    "source": "19hz",
+    "title": "Nightshift",
+    "start": "2027-01-08T21:29",
+    "venue": "Cat Club",
+    "city": "San Francisco",
+    "genres": [
+     "synthpop",
+     "darkwave",
+     "post-punk",
+     "industrial",
+     "EBM",
+     "80s"
+    ],
+    "price": "$10 b4 1030 / $15",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.facebook.com/events/2649519498845475/",
+    "match": null
+   },
+   {
+    "id": "19hz:RatchaelBeats, Mntra, Late Riser:2027-01-08",
+    "source": "19hz",
+    "title": "RatchaelBeats, Mntra, Late Riser",
+    "start": "2027-01-08T22:00",
+    "venue": "The Foundry",
+    "city": "San Francisco",
+    "genres": [
+     "dubstep",
+     "bass music",
+     "trap",
+     "hip-hop",
+     "drum and bass"
+    ],
+    "price": "$17.98-30.30",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/thumper-presents-mntra-ratchael-beats-late-riser-tickets-2006230152392",
+    "match": null
+   },
+   {
+    "id": "19hz:Jus Dance Feat. Mr. V:2027-01-08",
+    "source": "19hz",
+    "title": "Jus Dance Feat. Mr. V",
+    "start": "2027-01-08T22:00",
+    "venue": "Cardiff Lounge",
+    "city": "Campbell",
+    "genres": [
+     "deep house",
+     "funky house",
+     "disco"
+    ],
+    "price": "free w/rsvp",
+    "free": true,
+    "age": "21+",
+    "link": "https://www.eventbrite.com/e/jus-dance-feat-mr-v-tickets-2007180880044",
+    "match": null
+   },
+   {
+    "id": "19hz:Tap Into Source:2027-01-08",
+    "source": "19hz",
+    "title": "Tap Into Source",
+    "start": "2027-01-08T22:00",
+    "venue": "There/There",
+    "city": "Oakland",
+    "genres": [
+     "club",
+     "breaks",
+     "electro",
+     "ghetto tech"
+    ],
+    "price": "",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.instagram.com/p/DhOVnlDS12l/",
+    "match": null
+   },
+   {
+    "id": "19hz:Pluko + Umru:2027-01-08",
+    "source": "19hz",
+    "title": "Pluko + Umru",
+    "start": "2027-01-08T22:00",
+    "venue": "1015 Folsom",
+    "city": "San Francisco",
+    "genres": [
+     "trap",
+     "future bass"
+    ],
+    "price": "$20-30",
+    "free": false,
+    "age": "21+",
+    "link": "https://www.tixr.com/groups/1015/events/pluko-umru-214273",
+    "match": "playlist"
+   },
+   {
+    "id": "19hz:Airod:2027-01-08",
+    "source": "19hz",
+    "title": "Airod",
+    "start": "2027-01-08T22:00",
+    "venue": "Halcyon",
+    "city": "San Francisco",
+    "genres": [
+     "hard techno"
+    ],
+    "price": "$12 b4 11 / $19-30",
+    "free": false,
+    "age": "21+",
+    "link": "https://dice.fm/event/6b124a31bdb8c50001a3558f",
+    "match": null
    }
   ],
   "popular": [
@@ -4915,7 +5478,7 @@
     "source": "DoTheBay",
     "title": "Lightscape",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "San Francisco Botanical Garden",
     "category": "Variety",
@@ -4923,7 +5486,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 2026,
+    "popularity": 2049,
     "link": "https://dothebay.com/events/2026/11/20/lightscape-sf-botanical-garden-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35606503/f4f3b095-c962-423a-9a57-9e90b822e445.gif",
     "match": null
@@ -4933,7 +5496,7 @@
     "source": "DoTheBay",
     "title": "Holidays at Filoli",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "Filoli Historic House and Garden",
     "category": "Variety",
@@ -4951,7 +5514,7 @@
     "source": "DoTheBay",
     "title": "Glow",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "Exploratorium",
     "category": "Arts & Family",
@@ -4959,7 +5522,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1422,
+    "popularity": 1432,
     "link": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35224996/37ff2be6-3967-479d-b089-a02abe8afc58.jpg",
     "match": null
@@ -4969,7 +5532,7 @@
     "source": "DoTheBay",
     "title": "AURA",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "Grace Cathedral",
     "category": "Variety",
@@ -4977,7 +5540,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1173,
+    "popularity": 1272,
     "link": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35764851/985f48db-fa14-42a0-b8b3-5c898ca763f6.png",
     "match": null
@@ -4987,7 +5550,7 @@
     "source": "DoTheBay",
     "title": "San Jose Holiday Lights 2026",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": " 330 W San Carlos St",
     "category": "Arts & Family",
@@ -5005,7 +5568,7 @@
     "source": "DoTheBay",
     "title": "Magic Of Lights: Drive-Through Holiday Lights Experience",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "Toyota Pavilion at Concord",
     "category": "Arts & Family",
@@ -5019,29 +5582,11 @@
     "match": null
    },
    {
-    "id": "dtb:17766992",
-    "source": "DoTheBay",
-    "title": "San Francisco Gay Men’s Chorus",
-    "lineup": [],
-    "start": "2026-12-24T14:30",
-    "ongoing": false,
-    "venue": "The Castro",
-    "category": "Music",
-    "price": "all ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "popularity": 207,
-    "link": "https://dothebay.com/events/2026/12/24/san-francisco-gay-men-s-chorus-holiday-spectacular-home-for-the-holidays-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34069037/fcdbe656-418f-4cef-bc38-b90701720822.jpg",
-    "match": null
-   },
-   {
     "id": "dtb:18138092",
     "source": "DoTheBay",
     "title": "Cityline Winter Ice Rink",
     "lineup": [],
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "ongoing": true,
     "venue": "Downtown Sunnyvale",
     "category": "Outdoor & Recreation",
@@ -5052,774 +5597,6 @@
     "popularity": 174,
     "link": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35742335/6b14ca67-f649-4b8d-a015-2273731f7d5f.png",
-    "match": null
-   },
-   {
-    "id": "dtb:17766993",
-    "source": "DoTheBay",
-    "title": "San Francisco Gay Men’s Chorus",
-    "lineup": [],
-    "start": "2026-12-24T17:00",
-    "ongoing": false,
-    "venue": "The Castro",
-    "category": "Music",
-    "price": "all ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "popularity": 157,
-    "link": "https://dothebay.com/events/2026/12/24/san-francisco-gay-men-s-chorus-holiday-spectacular-home-for-the-holidays-tickets-70dle3q",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34069042/f739c8eb-ad3d-45a9-850b-3883cc68ef94.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17766994",
-    "source": "DoTheBay",
-    "title": "San Francisco Gay Men’s Chorus",
-    "lineup": [],
-    "start": "2026-12-24T19:30",
-    "ongoing": false,
-    "venue": "The Castro",
-    "category": "Music",
-    "price": "all ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "popularity": 146,
-    "link": "https://dothebay.com/events/2026/12/24/san-francisco-gay-men-s-chorus-holiday-spectacular-home-for-the-holidays-tickets-xmq8xkk",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34069047/a2304761-ca6f-451e-8a77-5b7427d11617.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17034372",
-    "source": "DoTheBay",
-    "title": "Secret Comedy Show",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Mr. Mahjong's",
-    "category": "Comedy",
-    "price": "$15, 21+",
-    "price_min": 15.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 96,
-    "link": "https://dothebay.com/events/weekly/thu/secret-comedy-show-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30595692/7b127781-235b-418b-8b3e-1d818446ec37.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18159293",
-    "source": "DoTheBay",
-    "title": "Downtown for the Holidays",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Downtown San Jose",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 76,
-    "link": "https://dothebay.com/events/2026/12/4/a-very-downtown-san-jose-holiday-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35835226/a2608ef4-bfbc-4239-b517-e852e27d2125.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18074273",
-    "source": "DoTheBay",
-    "title": "Winter Walk 2026",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Maiden Lane",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 76,
-    "link": "https://dothebay.com/events/2026/12/9/winter-walk-2026-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35465683/4991a44a-c27b-4b60-96ff-02a385a8397d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17972209",
-    "source": "DoTheBay",
-    "title": "RM x SFMOMA: Between You and Me",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "SFMOMA",
-    "category": "The Arts",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 63,
-    "link": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35033107/f929d318-4395-4340-a49d-4461bd3867ac.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18069900",
-    "source": "DoTheBay",
-    "title": "Holiday Shopping at The PIER",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "PIER 39",
-    "category": "Shopping",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 58,
-    "link": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35447676/0684fb0e-0766-45df-973b-b289d4c88234.png",
-    "match": null
-   },
-   {
-    "id": "dtb:10986676",
-    "source": "DoTheBay",
-    "title": "Coit Comedy",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Columbus Cafe",
-    "category": "Comedy",
-    "price": "$12 online - $15 at the door, 21+",
-    "price_min": 12.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 56,
-    "link": "https://dothebay.com/events/weekly/thu/coit-comedy",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/9504872/cd01df2d-a29e-462f-ab3b-0ac69ceea3c7.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18229199",
-    "source": "DoTheBay",
-    "title": "Jim Henson's Wowsabout",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "California Academy of Sciences",
-    "category": "Arts & Family",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 50,
-    "link": "https://dothebay.com/events/2026/11/21/jim-hensons-wowsabout-california-academy-of-sciences-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36151996/3d85d338-39d6-4ffd-8a10-dbcb53a3cc37.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17771193",
-    "source": "DoTheBay",
-    "title": "The Banksy Art Exhibit",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Henry J. Kaiser Center for the Arts",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 47,
-    "link": "https://dothebay.com/events/2026/11/13/the-banksy-art-exhibit-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34088064/b86e2f36-a34b-419e-aef0-0e59f088344e.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18138586",
-    "source": "DoTheBay",
-    "title": "Banksy Limitless",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "150 Powell Street",
-    "category": "Variety",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 46,
-    "link": "https://dothebay.com/events/2026/12/4/the-banksy-art-exhibit",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35744698/f10f91a3-6898-44d9-828b-d794e056d30e.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18106488",
-    "source": "DoTheBay",
-    "title": "The Union Square Holiday Tree",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Union Square",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 42,
-    "link": "https://dothebay.com/events/2026/11/27/union-square-holiday-tree-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607032/36129d40-6066-4964-b3e1-c941dd80d23e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17877210",
-    "source": "DoTheBay",
-    "title": "Holiday Windows",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Macy's Union Square ",
-    "category": "Variety",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 38,
-    "link": "https://dothebay.com/events/2026/11/20/sf-spca-holiday-windows-at-macy-s-union-square-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34587880/e53ff12f-84c5-4bb5-b375-287e981c6966.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18228689",
-    "source": "DoTheBay",
-    "title": "Glowfari",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Oakland Zoo",
-    "category": "Outdoor & Recreation",
-    "price": "All Ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 37,
-    "link": "https://dothebay.com/events/2026/11/6/glowfari-oakland-zoo-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36149374/f2d1330e-e182-4c6b-8ddf-f9476cd6c639.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18039098",
-    "source": "DoTheBay",
-    "title": "ZooLights",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "San Francisco Zoo",
-    "category": "Variety",
-    "price": "$21-$30, All Ages",
-    "price_min": 21.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 37,
-    "link": "https://dothebay.com/events/2026/11/6/san-francisco-zoolights-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35317256/9163768f-9447-4d02-a29c-e2a5b53a0a4d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18088865",
-    "source": "DoTheBay",
-    "title": "Yuletide Oddities Market",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Winchester Mystery House",
-    "category": "Variety",
-    "price": "Free-$5, All Ages",
-    "price_min": 5.0,
-    "free": true,
-    "sold_out": false,
-    "popularity": 30,
-    "link": "https://dothebay.com/events/2026/11/28/yuletide-oddities-market-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527057/3abde72a-b98c-45a9-8243-e4a44cd5dfce.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18229004",
-    "source": "DoTheBay",
-    "title": "Christmas in the Park",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Plaza de San José",
-    "category": "Variety",
-    "price": "Free, All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 28,
-    "link": "https://dothebay.com/events/2026/12/23/christmas-in-the-park-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36150865/6ef66fce-2706-4fe5-a030-2b92d6a7452b.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18229032",
-    "source": "DoTheBay",
-    "title": "Nights of Wonder | Pyramid of Light",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Transamerica Redwood Park",
-    "category": "Variety",
-    "price": "Free, All Ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 28,
-    "link": "https://dothebay.com/events/2026/12/23/nights-of-wonder-pyramid-of-light-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36151032/ff75694a-3335-4989-9480-60593b14089c.png",
-    "match": null
-   },
-   {
-    "id": "dtb:16225883",
-    "source": "DoTheBay",
-    "title": "Ferry Building & Ferry Plaza Market Food Tour",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Ferry Building",
-    "category": "Food & Drink",
-    "price": "$95",
-    "price_min": 95.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 24,
-    "link": "https://dothebay.com/events/weekly/thu/ferry-building-ferry-plaza-market-food-tour-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26613264/c15f9594-4763-4a32-9dc8-9c1247d4b979.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18102893",
-    "source": "DoTheBay",
-    "title": "The Westin St. Francis Sugar Castle",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "The Westin St. Francis on Union Square",
-    "category": "Holiday Event",
-    "price": "Free, All ages",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 23,
-    "link": "https://dothebay.com/events/2026/11/25/incredible-sugar-castle-at-the-westin-st-francis-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35591491/5313e2dd-8de1-477c-8fff-8ad0a0ce6aba.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18148261",
-    "source": "DoTheBay",
-    "title": "Midnight Organic Holiday Store",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "1415 Haight St.",
-    "category": "Variety",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 22,
-    "link": "https://dothebay.com/events/2026/12/2/midnight-organic-holiday-store-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35786832/54c5c296-32ce-489e-aa0e-0a51146fc63e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:4650696",
-    "source": "DoTheBay",
-    "title": "Cheaper Than Therapy: Stand-Up Comedy",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Shelton Theater",
-    "category": "Comedy",
-    "price": "$25, 18+",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 21,
-    "link": "https://dothebay.com/events/weekly/thu/stand-up-comedy-cheaper-than-therapy",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801214/c729086d-8606-4a1e-b358-a927271feacd.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17850576",
-    "source": "DoTheBay",
-    "title": "Oakland Interfaith Gospel Choir",
-    "lineup": [
-     "Oakland Interfaith Gospel Choir"
-    ],
-    "start": "2026-12-24T19:00",
-    "ongoing": false,
-    "venue": "Great American Music Hall",
-    "category": "Music",
-    "price": "$22-$25, All ages",
-    "price_min": 22.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 20,
-    "link": "https://dothebay.com/events/2026/12/24/oakland-interfaith-gospel-choir-early-show-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34465496/1fa2d57e-6cf5-4787-82aa-36f382dd6785.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16226863",
-    "source": "DoTheBay",
-    "title": "Ferry Building Tasting Tour + Alcatraz Excursion",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Ferry Building",
-    "category": "Food & Drink",
-    "price": "$181",
-    "price_min": 181.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 17,
-    "link": "https://dothebay.com/events/weekly/thu/ferry-building-tasting-tour-alcatraz-excursion-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26618054/c1fc968e-fe20-4cef-91d5-365f228bb668.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18227905",
-    "source": "DoTheBay",
-    "title": "American Indian Cultural District — We Are The Land: Between Earth & Sky",
-    "lineup": [],
-    "start": "2026-12-24T19:00",
-    "ongoing": false,
-    "venue": "Fort Mason Center",
-    "category": "The Arts",
-    "price": "Free",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 17,
-    "link": "https://dothebay.com/events/2026/12/24/american-indian-cultural-district-we-are-the-land-between-earth-sky-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36145540/2faca315-9059-4315-a54b-63e26957fc98.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18227906",
-    "source": "DoTheBay",
-    "title": "Matt Passmore: Tied / Untied",
-    "lineup": [],
-    "start": "2026-12-24T19:00",
-    "ongoing": false,
-    "venue": "Fort Mason Center",
-    "category": "The Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 17,
-    "link": "https://dothebay.com/events/2026/12/24/matt-passmore-tied-untied-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36145549/65b4fa2c-fc2e-4335-accf-2596801bcbbd.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18207913",
-    "source": "DoTheBay",
-    "title": "Acid Xmas",
-    "lineup": [],
-    "start": "2026-12-24T21:00",
-    "ongoing": false,
-    "venue": "F8",
-    "category": "Music",
-    "price": "$10-$15, 21+",
-    "price_min": 10.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 15,
-    "link": "https://dothebay.com/events/2026/12/24/acid-xmas-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36056681/aba039fd-2b4b-46e6-ba38-be93c0ebd320.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16226464",
-    "source": "DoTheBay",
-    "title": "North Berkeley Food Tour",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Shattuck Avenue & Vine Street",
-    "category": "Food & Drink",
-    "price": "$137",
-    "price_min": 137.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 14,
-    "link": "https://dothebay.com/events/weekly/thu/north-berkeley-food-tour-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26616045/47f4a400-2809-4186-bac4-5ebb0011a99d.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18209978",
-    "source": "DoTheBay",
-    "title": "Christmas Eve - WE'RE OPEN! + DJ",
-    "lineup": [],
-    "start": "2026-12-24T20:00",
-    "ongoing": false,
-    "venue": "Kilowatt",
-    "category": "Music",
-    "price": "Free, 21+",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 14,
-    "link": "https://dothebay.com/events/2026/12/24/christmas-eve-we-re-open-dj-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36067203/e8dbb838-2b7d-4bee-a312-371ac64e03e4.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16224731",
-    "source": "DoTheBay",
-    "title": "Japantown Food Tour",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Japantown - San Francisco",
-    "category": "Food & Drink",
-    "price": "$137",
-    "price_min": 137.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 12,
-    "link": "https://dothebay.com/events/weekly/thu/japantown-food-tour-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/26607141/85114efd-31a9-4a98-a2e4-d6edb18d79d6.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17962384",
-    "source": "DoTheBay",
-    "title": "Alvon Johnson",
-    "lineup": [
-     "Alvon Johnson"
-    ],
-    "start": "2026-12-24T19:00",
-    "ongoing": false,
-    "venue": "Yoshi's Oakland",
-    "category": "Music",
-    "price": "$30 - $49",
-    "price_min": 30.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 11,
-    "link": "https://dothebay.com/events/2026/12/24/alvon-johnson-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34989301/e548e31c-ac7d-4442-aef2-b97ebb9dab8e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18164464",
-    "source": "DoTheBay",
-    "title": "A Charlie Brown Christmas",
-    "lineup": [
-     "A Charlie Brown Christmas"
-    ],
-    "start": "2026-12-24T16:15",
-    "ongoing": false,
-    "venue": "4 Star Theater",
-    "category": "Theatre & Performing Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 10,
-    "link": "https://dothebay.com/events/2026/12/24/a-charlie-brown-christmas-tickets-b9rvnlx",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35857552/5e83264d-474b-4661-b8e5-104b98d72d86.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:16345524",
-    "source": "DoTheBay",
-    "title": "\"BEST OF THE BAY\" Stand-Up Comedy",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "The Showdown",
-    "category": "Comedy",
-    "price": "Free, 21+",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 10,
-    "link": "https://dothebay.com/events/weekly/thu/best-of-the-bay-stand-up-comedy-the-showdown-north-beach-sf-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/27209929/dec1e38b-f44a-408a-a21f-009278ac0cc0.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18208832",
-    "source": "DoTheBay",
-    "title": "Theater Closed: Dec. 24, 2026",
-    "lineup": [],
-    "start": "2026-12-24T20:00",
-    "ongoing": false,
-    "venue": "Roxie Theater",
-    "category": "Film",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 8,
-    "link": "https://dothebay.com/events/2026/12/24/theater-closed-dec-24-2026-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36061765/a8f0a751-1388-424c-9353-55443d96e7bf.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18217693",
-    "source": "DoTheBay",
-    "title": "The Outsiders",
-    "lineup": [],
-    "start": "2026-12-24T13:00",
-    "ongoing": false,
-    "venue": "Orpheum Theatre",
-    "category": "Theatre & Performing Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 7,
-    "link": "https://dothebay.com/events/2026/12/24/the-outsiders-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36109943/568b686e-b056-46d4-a378-f42588e4d9e3.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18164463",
-    "source": "DoTheBay",
-    "title": "Die Hard",
-    "lineup": [
-     "Die Hard"
-    ],
-    "start": "2026-12-24T17:30",
-    "ongoing": false,
-    "venue": "4 Star Theater",
-    "category": "Theatre & Performing Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 7,
-    "link": "https://dothebay.com/events/2026/12/24/die-hard-tickets-70b1n31",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35857546/8fdb5f64-1ecd-42d9-badc-f08f4c375071.png",
-    "match": null
-   },
-   {
-    "id": "dtb:18199546",
-    "source": "DoTheBay",
-    "title": "What to do on Christmas Eve? Holiday Bluegrass in Sausalito!",
-    "lineup": [
-     "Dirty Cello"
-    ],
-    "start": "2026-12-24T19:00",
-    "ongoing": false,
-    "venue": "The Sausalito Seahorse",
-    "category": "Music",
-    "price": "$20",
-    "price_min": 20.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 7,
-    "link": "https://dothebay.com/events/2026/12/24/what-to-do-on-christmas-eve-holiday-bluegrass-in-sausalito-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36018748/fe0af7cf-cc40-40fc-938f-ad77b86ab51f.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17686351",
-    "source": "DoTheBay",
-    "title": "P L A Y E R S L A Y O V E R",
-    "lineup": [],
-    "start": "2026-12-24T22:00",
-    "ongoing": false,
-    "venue": "Make-Out Room",
-    "category": "Music",
-    "price": "FREE",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 6,
-    "link": "https://dothebay.com/events/2026/12/24/p-l-a-y-e-r-s-l-a-y-o-v-e-r-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33677009/d36b09a3-3e21-428e-be85-24ef09b4df55.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18119476",
-    "source": "DoTheBay",
-    "title": "Werwulf",
-    "lineup": [],
-    "start": "2026-12-24T09:30",
-    "ongoing": false,
-    "venue": "Alamo Drafthouse Cinema",
-    "category": "Film",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 5,
-    "link": "https://dothebay.com/events/2026/12/24/werwulf-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35664261/64565a64-b680-492a-a0be-eef1876326b5.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17490129",
-    "source": "DoTheBay",
-    "title": "Lavay Smith and Her Red Hot Skillet Lickers",
-    "lineup": [
-     "Lavay Smith"
-    ],
-    "start": "2026-12-24T18:30",
-    "ongoing": false,
-    "venue": "Biscuits and Blues",
-    "category": "Music",
-    "price": "Admission: $25 - $60",
-    "price_min": 25.0,
-    "free": false,
-    "sold_out": false,
-    "popularity": 5,
-    "link": "https://dothebay.com/events/2026/12/24/lavay-smith-and-her-red-hot-skillet-lickers-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32756051/fdab19e2-8fae-45c3-b74e-b0a14c06c7f1.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:18141074",
-    "source": "DoTheBay",
-    "title": "Werwulf",
-    "lineup": [],
-    "start": "2026-12-24T19:30",
-    "ongoing": false,
-    "venue": "Balboa Theater",
-    "category": "Theatre & Performing Arts",
-    "price": null,
-    "price_min": null,
-    "free": false,
-    "sold_out": false,
-    "popularity": 5,
-    "link": "https://dothebay.com/events/2026/12/24/werwulf-tickets-remkgxe",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35754794/d2091e90-5403-4b65-8418-599c6cc2203e.jpg",
-    "match": null
-   },
-   {
-    "id": "dtb:17848287",
-    "source": "DoTheBay",
-    "title": "Amsterdam Cafe Stand-Up Comedy Thursdays",
-    "lineup": [],
-    "start": "2026-12-24",
-    "ongoing": true,
-    "venue": "Amsterdam Cafe",
-    "category": "Comedy",
-    "price": null,
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "popularity": 4,
-    "link": "https://dothebay.com/events/weekly/thu/amsterdam-cafe-stand-up-comedy-thursdays-tickets",
-    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34448014/e708423f-abca-4581-a43c-10d7de49bee8.jpg",
     "match": null
    },
    {
@@ -5841,21 +5618,219 @@
     "match": null
    },
    {
+    "id": "dtb:18159293",
+    "source": "DoTheBay",
+    "title": "Downtown for the Holidays",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Downtown San Jose",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 76,
+    "link": "https://dothebay.com/events/2026/12/4/a-very-downtown-san-jose-holiday-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35835226/a2608ef4-bfbc-4239-b517-e852e27d2125.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18074273",
+    "source": "DoTheBay",
+    "title": "Winter Walk 2026",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Maiden Lane",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 76,
+    "link": "https://dothebay.com/events/2026/12/9/winter-walk-2026-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35465683/4991a44a-c27b-4b60-96ff-02a385a8397d.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17972209",
+    "source": "DoTheBay",
+    "title": "RM x SFMOMA: Between You and Me",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "SFMOMA",
+    "category": "The Arts",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 63,
+    "link": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35033107/f929d318-4395-4340-a49d-4461bd3867ac.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18069900",
+    "source": "DoTheBay",
+    "title": "Holiday Shopping at The PIER",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "PIER 39",
+    "category": "Shopping",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 58,
+    "link": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35447676/0684fb0e-0766-45df-973b-b289d4c88234.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18229199",
+    "source": "DoTheBay",
+    "title": "Jim Henson's Wowsabout",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "California Academy of Sciences",
+    "category": "Arts & Family",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 50,
+    "link": "https://dothebay.com/events/2026/11/21/jim-hensons-wowsabout-california-academy-of-sciences-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36151996/3d85d338-39d6-4ffd-8a10-dbcb53a3cc37.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17771193",
+    "source": "DoTheBay",
+    "title": "The Banksy Art Exhibit",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Henry J. Kaiser Center for the Arts",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 47,
+    "link": "https://dothebay.com/events/2026/11/13/the-banksy-art-exhibit-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34088064/b86e2f36-a34b-419e-aef0-0e59f088344e.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18138586",
+    "source": "DoTheBay",
+    "title": "Banksy Limitless",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "150 Powell Street",
+    "category": "Variety",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 46,
+    "link": "https://dothebay.com/events/2026/12/4/the-banksy-art-exhibit",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35744698/f10f91a3-6898-44d9-828b-d794e056d30e.png",
+    "match": null
+   },
+   {
     "id": "dtb:18197719",
     "source": "DoTheBay",
-    "title": "Xmas Day ft. Strut SF Residents",
+    "title": "Strut SF and F8 present Xmas Day",
     "lineup": [],
     "start": "2026-12-25T21:00",
     "ongoing": false,
     "venue": "F8",
     "category": "Music",
-    "price": "Free before 11 w/ RSVP, 21+",
+    "price": "21+",
     "price_min": null,
     "free": true,
     "sold_out": false,
     "popularity": 46,
     "link": "https://dothebay.com/events/2026/12/25/strut-sf-and-f8-present-xmas-day-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36010132/345bc775-d7c5-4dc3-bf55-4dbde87a0333.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18106488",
+    "source": "DoTheBay",
+    "title": "The Union Square Holiday Tree",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Union Square",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 42,
+    "link": "https://dothebay.com/events/2026/11/27/union-square-holiday-tree-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35607032/36129d40-6066-4964-b3e1-c941dd80d23e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17877210",
+    "source": "DoTheBay",
+    "title": "Holiday Windows",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Macy's Union Square ",
+    "category": "Variety",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 38,
+    "link": "https://dothebay.com/events/2026/11/20/sf-spca-holiday-windows-at-macy-s-union-square-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34587880/e53ff12f-84c5-4bb5-b375-287e981c6966.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18228689",
+    "source": "DoTheBay",
+    "title": "Glowfari",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Oakland Zoo",
+    "category": "Outdoor & Recreation",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 37,
+    "link": "https://dothebay.com/events/2026/11/6/glowfari-oakland-zoo-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36149374/f2d1330e-e182-4c6b-8ddf-f9476cd6c639.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18039098",
+    "source": "DoTheBay",
+    "title": "ZooLights",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "San Francisco Zoo",
+    "category": "Variety",
+    "price": "$21-$30, All Ages",
+    "price_min": 21.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 37,
+    "link": "https://dothebay.com/events/2026/11/6/san-francisco-zoolights-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35317256/9163768f-9447-4d02-a29c-e2a5b53a0a4d.jpg",
     "match": null
    },
    {
@@ -5913,6 +5888,60 @@
     "match": null
    },
    {
+    "id": "dtb:18088865",
+    "source": "DoTheBay",
+    "title": "Yuletide Oddities Market",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Winchester Mystery House",
+    "category": "Variety",
+    "price": "Free-$5, All Ages",
+    "price_min": 5.0,
+    "free": true,
+    "sold_out": false,
+    "popularity": 30,
+    "link": "https://dothebay.com/events/2026/11/28/yuletide-oddities-market-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35527057/3abde72a-b98c-45a9-8243-e4a44cd5dfce.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18229004",
+    "source": "DoTheBay",
+    "title": "Christmas in the Park",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Plaza de San José",
+    "category": "Variety",
+    "price": "Free, All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 28,
+    "link": "https://dothebay.com/events/2026/12/23/christmas-in-the-park-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36150865/6ef66fce-2706-4fe5-a030-2b92d6a7452b.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18229032",
+    "source": "DoTheBay",
+    "title": "Nights of Wonder | Pyramid of Light",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "Transamerica Redwood Park",
+    "category": "Variety",
+    "price": "Free, All Ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 28,
+    "link": "https://dothebay.com/events/2026/12/23/nights-of-wonder-pyramid-of-light-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36151032/ff75694a-3335-4989-9480-60593b14089c.png",
+    "match": null
+   },
+   {
     "id": "dtb:3588448",
     "source": "DoTheBay",
     "title": "Cheaper Than Therapy: Stand-Up Comedy",
@@ -5928,6 +5957,60 @@
     "popularity": 26,
     "link": "https://dothebay.com/events/weekly/fri/stand-up-comedy-cheaper-than-therapy",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35801145/7024d565-86a2-4b45-aa4d-ea4a49bf9a4c.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18102893",
+    "source": "DoTheBay",
+    "title": "The Westin St. Francis Sugar Castle",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "The Westin St. Francis on Union Square",
+    "category": "Holiday Event",
+    "price": "Free, All ages",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 23,
+    "link": "https://dothebay.com/events/2026/11/25/incredible-sugar-castle-at-the-westin-st-francis-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35591491/5313e2dd-8de1-477c-8fff-8ad0a0ce6aba.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18148261",
+    "source": "DoTheBay",
+    "title": "Midnight Organic Holiday Store",
+    "lineup": [],
+    "start": "2026-12-25",
+    "ongoing": true,
+    "venue": "1415 Haight St.",
+    "category": "Variety",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 22,
+    "link": "https://dothebay.com/events/2026/12/2/midnight-organic-holiday-store-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35786832/54c5c296-32ce-489e-aa0e-0a51146fc63e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18207913",
+    "source": "DoTheBay",
+    "title": "Acid Xmas",
+    "lineup": [],
+    "start": "2026-12-25T21:00",
+    "ongoing": false,
+    "venue": "F8",
+    "category": "Music",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 15,
+    "link": "https://dothebay.com/events/2026/12/25/acid-xmas-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36056681/aba039fd-2b4b-46e6-ba38-be93c0ebd320.jpg",
     "match": null
    },
    {
@@ -7350,7 +7433,7 @@
     "price_min": 49.0,
     "free": false,
     "sold_out": false,
-    "popularity": 160,
+    "popularity": 162,
     "link": "https://dothebay.com/events/2026/12/28/vienna-teng-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35524550/063e9cc2-e851-4dfb-9787-6892bf0966e2.jpg",
     "match": null
@@ -8413,7 +8496,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 416,
+    "popularity": 418,
     "link": "https://dothebay.com/events/2026/12/30/primus-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34711239/2a09084f-6b32-495e-928b-78790fcecf5f.jpg",
     "match": null
@@ -8969,7 +9052,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 1871,
+    "popularity": 1899,
     "link": "https://dothebay.com/events/2026/12/31/kali-uchis-nye-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35409412/8ea2f6c1-bece-4ec4-b102-79454facd3e9.jpg",
     "match": "artist"
@@ -8989,7 +9072,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 896,
+    "popularity": 900,
     "link": "https://dothebay.com/events/2026/12/31/above-beyond-new-years-eve-1015-folsom-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34686400/24857908-19e9-4226-b6ec-8583cfa43f29.png",
     "match": null
@@ -9012,7 +9095,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 583,
+    "popularity": 591,
     "link": "https://dothebay.com/events/2026/12/31/the-return-of-jackie-and-judy-new-year-s-eve-san-francisco-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35325767/2a1d1261-0634-4a99-90a1-87c9c162adac.png",
     "match": null
@@ -9037,7 +9120,7 @@
     "price_min": 250.0,
     "free": false,
     "sold_out": false,
-    "popularity": 527,
+    "popularity": 531,
     "link": "https://dothebay.com/events/2026/12/31/dante-s-inferno-new-year-s-eve-gala-a-night-for-saints-sinners-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35954548/40f086da-580d-4210-8a9a-fa763617ab9f.jpg",
     "match": null
@@ -9057,7 +9140,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 455,
+    "popularity": 456,
     "link": "https://dothebay.com/events/2026/12/31/primus-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34711241/9aaeab5b-dde2-4137-96c5-89f2f504218b.jpg",
     "match": null
@@ -9075,7 +9158,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 422,
+    "popularity": 424,
     "link": "https://dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35914068/28bcd8ad-289d-4afb-94c2-0f71ba9e0e04.png",
     "match": null
@@ -9097,7 +9180,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 311,
+    "popularity": 316,
     "link": "https://dothebay.com/events/2026/12/31/deltron-3030-performing-deltron-3030-with-dj-prince-paul-souls-of-mischief-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34458653/819fc1d9-31e0-49af-ae5a-16e99c1b3d8f.jpg",
     "match": null
@@ -9117,7 +9200,7 @@
     "price_min": null,
     "free": false,
     "sold_out": false,
-    "popularity": 263,
+    "popularity": 268,
     "link": "https://dothebay.com/events/2026/12/31/steel-pulse-new-years-eve-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33993763/6b32f8f0-f682-4c99-9c2f-67fb40731759.jpg",
     "match": null
@@ -9137,7 +9220,7 @@
     "price_min": 50.0,
     "free": false,
     "sold_out": false,
-    "popularity": 261,
+    "popularity": 263,
     "link": "https://dothebay.com/events/2026/12/31/cimafunk-nye-2027-sfjazz-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36013232/f590fc38-3ecf-4865-aec1-f6521fe5ea00.jpg",
     "match": null
@@ -9158,7 +9241,7 @@
     "price_min": null,
     "free": false,
     "sold_out": true,
-    "popularity": 257,
+    "popularity": 261,
     "link": "https://dothebay.com/events/2026/12/31/horsegiirl-ali-rq-dj-set-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35583220/22773571-a4ba-4907-855f-666575d3da59.jpg",
     "match": null
@@ -9241,7 +9324,7 @@
     "price_min": 18.0,
     "free": false,
     "sold_out": false,
-    "popularity": 176,
+    "popularity": 177,
     "link": "https://dothebay.com/events/2026/12/31/gasolina-reggaeton-party-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35876259/e02be0d8-b732-426c-82a6-3da40cce613c.png",
     "match": null
@@ -9263,7 +9346,7 @@
     "price_min": null,
     "free": false,
     "sold_out": true,
-    "popularity": 173,
+    "popularity": 174,
     "link": "https://dothebay.com/events/2026/12/31/illenium-new-year-s-eve-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35160791/664f212d-006c-43da-a83f-43989539d6f1.jpg",
     "match": "playlist"
@@ -9370,6 +9453,24 @@
     "match": null
    },
    {
+    "id": "dtb:17034372",
+    "source": "DoTheBay",
+    "title": "Secret Comedy Show",
+    "lineup": [],
+    "start": "2026-12-31",
+    "ongoing": true,
+    "venue": "Mr. Mahjong's",
+    "category": "Comedy",
+    "price": "$15, 21+",
+    "price_min": 15.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 96,
+    "link": "https://dothebay.com/events/weekly/thu/secret-comedy-show-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/30595692/7b127781-235b-418b-8b3e-1d818446ec37.jpg",
+    "match": null
+   },
+   {
     "id": "dtb:18113731",
     "source": "DoTheBay",
     "title": "Feral Start with JSTJR (Extended Set)",
@@ -9466,6 +9567,24 @@
     "popularity": 64,
     "link": "https://dothebay.com/events/2026/12/31/moany-new-years-eve-2027-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35664412/9df6cad2-f4be-458e-98c3-d07c61920588.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:10986676",
+    "source": "DoTheBay",
+    "title": "Coit Comedy",
+    "lineup": [],
+    "start": "2026-12-31",
+    "ongoing": true,
+    "venue": "Columbus Cafe",
+    "category": "Comedy",
+    "price": "$12 online - $15 at the door, 21+",
+    "price_min": 12.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 56,
+    "link": "https://dothebay.com/events/weekly/thu/coit-comedy",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/9504872/cd01df2d-a29e-462f-ab3b-0ac69ceea3c7.jpg",
     "match": null
    },
    {
@@ -9614,302 +9733,502 @@
     "link": "https://dothebay.com/events/2026/12/31/a-gilded-new-year-s-eve-with-molly-tuttle-tickets",
     "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35740358/e76541b8-1ff3-4542-98f9-75bc9e4a7c4e.jpg",
     "match": null
+   },
+   {
+    "id": "dtb:18001036",
+    "source": "DoTheBay",
+    "title": "ILLENIUM",
+    "lineup": [
+     "Illenium",
+     "Eazybaked",
+     "AYDO8"
+    ],
+    "start": "2027-01-01T19:00",
+    "ongoing": false,
+    "venue": "Bill Graham Civic Auditorium",
+    "category": "Music",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": true,
+    "popularity": 900,
+    "link": "https://dothebay.com/events/2027/1/1/illenium-bill-graham-civic-auditorium-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35160315/42b8ee08-e249-4478-a5b2-5815d1fcfef1.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17722552",
+    "source": "DoTheBay",
+    "title": "It's A New Day + Breakfast Of Champions 2027 Block Party",
+    "lineup": [],
+    "start": "2027-01-01T04:00",
+    "ongoing": false,
+    "venue": "The Great Northern",
+    "category": "DJ/Parties",
+    "price": "$43.21-$3800, 21+",
+    "price_min": 43.21,
+    "free": false,
+    "sold_out": false,
+    "popularity": 189,
+    "link": "https://dothebay.com/events/2027/1/1/it-s-a-new-day-breakfast-of-champions-2027-block-party-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33856592/67f874a1-0321-40e8-a029-0f2cbca86009.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17941270",
+    "source": "DoTheBay",
+    "title": "Beltran (6 Hour Set)",
+    "lineup": [
+     "Beltran"
+    ],
+    "start": "2027-01-01T20:00",
+    "ongoing": false,
+    "venue": "Shed A at Pier 48",
+    "category": "Music",
+    "price": "$65, 21+",
+    "price_min": 65.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 164,
+    "link": "https://dothebay.com/events/2027/1/1/beltran-open-to-close-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34889009/d92083bf-9ae6-40d2-8e34-9e5d36237491.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17973799",
+    "source": "DoTheBay",
+    "title": "Ayybo",
+    "lineup": [
+     "AYYBO"
+    ],
+    "start": "2027-01-01T22:00",
+    "ongoing": false,
+    "venue": "1015 Folsom",
+    "category": "Music",
+    "price": "$35-$45, 21+",
+    "price_min": 35.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 152,
+    "link": "https://dothebay.com/events/2027/1/1/ayybo-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35103148/ceaeacac-5f86-488b-9dcf-240e98cc91fc.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18183673",
+    "source": "DoTheBay",
+    "title": "Supper of Survivors XIV",
+    "lineup": [],
+    "start": "2027-01-01T16:00",
+    "ongoing": false,
+    "venue": "Public Works",
+    "category": "DJ/Parties",
+    "price": "$31.67, 21+",
+    "price_min": 31.67,
+    "free": false,
+    "sold_out": false,
+    "popularity": 107,
+    "link": "https://dothebay.com/events/2027/1/1/brass-tax-presents-supper-of-survivors-xiv-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35946396/a3dd8c02-ebb9-4b9c-a4cf-73689e33a5d0.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17699047",
+    "source": "DoTheBay",
+    "title": "Lord Huron",
+    "lineup": [
+     "Lord Huron"
+    ],
+    "start": "2027-01-01T18:30",
+    "ongoing": false,
+    "venue": "Channel 24",
+    "category": "Music",
+    "price": "all ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": true,
+    "popularity": 100,
+    "link": "https://dothebay.com/events/2027/1/1/lord-huron-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33742274/ea39cf79-06fe-400f-a3c9-806a723e56cb.jpg",
+    "match": "artist"
+   },
+   {
+    "id": "dtb:18185215",
+    "source": "DoTheBay",
+    "title": "RE:FRESH w/ Madeon (DJ Set)",
+    "lineup": [
+     "MADEON",
+     "DJ_Dave"
+    ],
+    "start": "2027-01-01T20:00",
+    "ongoing": false,
+    "venue": "The Midway",
+    "category": "Music",
+    "price": "$32.35-$1000, 21+",
+    "price_min": 32.35,
+    "free": false,
+    "sold_out": false,
+    "popularity": 92,
+    "link": "https://dothebay.com/events/2027/1/1/re-fresh-with-madeon-dj-set-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36012662/5bb167d4-85ad-48fc-be74-3915d8f27d77.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18202346",
+    "source": "DoTheBay",
+    "title": "Sunset Sound System New Year's Day After Party 2027",
+    "lineup": [],
+    "start": "2027-01-01T20:00",
+    "ongoing": false,
+    "venue": "The Great Northern",
+    "category": "DJ/Parties",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 60,
+    "link": "https://dothebay.com/events/2027/1/1/sunset-sound-system-new-years-day-after-party-2027-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36032649/87f4f524-6401-4742-9c33-e71b0cc65d2c.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17702213",
+    "source": "DoTheBay",
+    "title": "Jeremiah Watkins",
+    "lineup": [
+     "Jeremiah Watkins"
+    ],
+    "start": "2027-01-01T19:00",
+    "ongoing": false,
+    "venue": "Cobb's Comedy Club",
+    "category": "Comedy",
+    "price": "18+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 59,
+    "link": "https://dothebay.com/events/2027/1/1/jeremiah-watkins-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33757610/d7050079-1d85-4eab-9a35-04fc8091efca.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18069690",
+    "source": "DoTheBay",
+    "title": "New Year's Day: Sunrise Street Fest 2027",
+    "lineup": [
+     "Michael Liu",
+     "DJ Frank Nitty",
+     "DJ Meikee Magnetic",
+     "GARTH",
+     "DONALD GLAUDE",
+     "Mr. V"
+    ],
+    "start": "2027-01-01T06:00",
+    "ongoing": false,
+    "venue": "BuzzWorks",
+    "category": "DJ/Parties",
+    "price": "Free, 21+",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 52,
+    "link": "https://dothebay.com/events/2027/1/1/new-year-s-day-sunrise-street-festival-2027-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35446727/99aa0ca9-0d61-4a2b-b174-7ed78d9b8e9a.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17982767",
+    "source": "DoTheBay",
+    "title": "Polar Bear Skate",
+    "lineup": [],
+    "start": "2027-01-01T14:30",
+    "ongoing": false,
+    "venue": "The Safeway Holiday Ice Rink in Union Square",
+    "category": "Holiday Event",
+    "price": "$30",
+    "price_min": 30.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 26,
+    "link": "https://dothebay.com/events/2027/1/1/polar-bear-skate-at-the-safeway-holiday-ice-rink-in-union-square-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35081558/277455cd-8b64-4509-b42c-93f0d7d7c079.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18036956",
+    "source": "DoTheBay",
+    "title": "Fleetwood Macrame (Two Nights)",
+    "lineup": [
+     "Fleetwood Macrame"
+    ],
+    "start": "2027-01-01T19:00",
+    "ongoing": false,
+    "venue": "Felton Music Hall",
+    "category": "Music",
+    "price": "$24.30, $50, 21 & up",
+    "price_min": 24.3,
+    "free": false,
+    "sold_out": false,
+    "popularity": 16,
+    "link": "https://dothebay.com/events/2027/1/1/fleetwood-macrame-two-nights-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35307245/2e75a42b-f265-47c3-9836-474d982e2bb6.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17623607",
+    "source": "DoTheBay",
+    "title": "San Jose Sharks vs. Philadelphia Flyers",
+    "lineup": [],
+    "start": "2027-01-01T13:00",
+    "ongoing": false,
+    "venue": "SAP Center",
+    "category": "Sports",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 15,
+    "link": "https://dothebay.com/events/2027/1/1/san-jose-sharks-vs-philadelphia-flyers-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33389851/d7a266c9-074b-4f1f-a910-44272945ae5d.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17921660",
+    "source": "DoTheBay",
+    "title": "Trevor Wallace",
+    "lineup": [
+     "Trevor Wallace"
+    ],
+    "start": "2027-01-01T19:30",
+    "ongoing": false,
+    "venue": "San Jose Improv",
+    "category": "Comedy",
+    "price": "$43.19 - $113.80, 21+",
+    "price_min": 43.19,
+    "free": false,
+    "sold_out": false,
+    "popularity": 14,
+    "link": "https://dothebay.com/events/2027/1/1/trevor-wallace-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34794631/71026eec-4880-40e6-81ac-08a3e1f7ecb3.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17921661",
+    "source": "DoTheBay",
+    "title": "Trevor Wallace",
+    "lineup": [
+     "Trevor Wallace"
+    ],
+    "start": "2027-01-01T21:45",
+    "ongoing": false,
+    "venue": "San Jose Improv",
+    "category": "Comedy",
+    "price": "$43.19 - $113.80, 21+",
+    "price_min": 43.19,
+    "free": false,
+    "sold_out": false,
+    "popularity": 14,
+    "link": "https://dothebay.com/events/2027/1/1/trevor-wallace-tickets-z19abpm",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34794636/019bcd36-9721-4b7c-8b07-9c4d0d6c43e4.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18227301",
+    "source": "DoTheBay",
+    "title": "Sweet Sensations feat. DJs Ochenta, Maryzelle, Juicy Stemz, & More!",
+    "lineup": [],
+    "start": "2027-01-01T21:00",
+    "ongoing": false,
+    "venue": "Kilowatt",
+    "category": "Music",
+    "price": "Free, 21+",
+    "price_min": null,
+    "free": true,
+    "sold_out": false,
+    "popularity": 13,
+    "link": "https://dothebay.com/events/2027/1/1/sweet-sensations-feat-djs-ochenta-maryzelle-juicy-stemz-more-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36142523/e89e5418-6c26-412b-a023-ac79d21b1145.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18038455",
+    "source": "DoTheBay",
+    "title": "Queer Club Classics",
+    "lineup": [
+     "Queer Club Classics"
+    ],
+    "start": "2027-01-01T21:00",
+    "ongoing": false,
+    "venue": "Thee Stork Club",
+    "category": "Music",
+    "price": "$5, 21+",
+    "price_min": 5.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 11,
+    "link": "https://dothebay.com/events/2027/1/1/queer-club-classics-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35314022/a5b55141-ecc0-4f67-948b-0f9fd606d57a.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18070267",
+    "source": "DoTheBay",
+    "title": "Sosa**",
+    "lineup": [
+     "Sosa**"
+    ],
+    "start": "2027-01-01T19:00",
+    "ongoing": false,
+    "venue": "Audio SF",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 10,
+    "link": "https://dothebay.com/events/2027/1/1/sosa-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35448670/3fa61868-8893-486b-91c8-91bbfc8fc779.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:15422781",
+    "source": "DoTheBay",
+    "title": "A FAMILY AFFAIR AFTER DARK- A Queer 90s-00s Throwbacks Only Party - EVERY 1st FRIDAY ($5)",
+    "lineup": [
+     "A FAMILY AFFAIR AFTER DARK"
+    ],
+    "start": "2027-01-01T21:00",
+    "ongoing": false,
+    "venue": "El Rio",
+    "category": "Variety",
+    "price": "$5",
+    "price_min": 5.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 10,
+    "link": "https://dothebay.com/events/2027/1/1/a-family-affair-after-dark-a-queer-90s-00s-throwbacks-only-party-every-1st-friday-5-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/22600638/b521a14f-0cea-40f4-8419-26a297658db1.png",
+    "match": null
+   },
+   {
+    "id": "dtb:17993104",
+    "source": "DoTheBay",
+    "title": "Mike Dillon and Punkadelick featuring Nikki Glaspie and Brian Haas",
+    "lineup": [],
+    "start": "2027-01-01T20:00",
+    "ongoing": false,
+    "venue": "Ivy Room",
+    "category": "Music",
+    "price": "21+",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 9,
+    "link": "https://dothebay.com/events/2027/1/1/mike-dillon-and-punkadelick-featuring-nikki-glaspie-and-brian-haas-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35122955/dcc74053-444c-4352-b3f5-5042fc66a8b5.png",
+    "match": null
+   },
+   {
+    "id": "dtb:18208836",
+    "source": "DoTheBay",
+    "title": "2026 Sundance Film Festival Short Film Tour",
+    "lineup": [],
+    "start": "2027-01-01T18:20",
+    "ongoing": false,
+    "venue": "Roxie Theater",
+    "category": "Film",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 8,
+    "link": "https://dothebay.com/events/2027/1/1/2026-sundance-film-festival-short-film-tour-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36061785/8add609d-df55-48de-9ed5-c778cc0d3d5e.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17997893",
+    "source": "DoTheBay",
+    "title": "Paolo Ferrara Nyd",
+    "lineup": [
+     "Paolo Ferrara Nyd"
+    ],
+    "start": "2027-01-01T22:00",
+    "ongoing": false,
+    "venue": "HALCYON SF",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 8,
+    "link": "https://dothebay.com/events/2027/1/1/paolo-ferrara-nyd-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35167792/ec253eab-681e-461f-af4a-299dee04451f.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:18189006",
+    "source": "DoTheBay",
+    "title": "Doug Blumer & The Bohemian Highway + Gill Brothers Duo",
+    "lineup": [
+     "Doug Blumer",
+     "The Bohemian Highway",
+     "Gill Brothers Duo"
+    ],
+    "start": "2027-01-01T15:00",
+    "ongoing": false,
+    "venue": "Hopmonk Tavern - Sebastopol",
+    "category": "Music",
+    "price": null,
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "popularity": 6,
+    "link": "https://dothebay.com/events/2027/1/1/doug-blumer-the-bohemian-highway-gill-brothers-duo-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35990102/0a90bf6e-e2b9-41db-9e96-153d56aaa06b.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17684808",
+    "source": "DoTheBay",
+    "title": "Dark Sparkle",
+    "lineup": [
+     "DARK SPARKLE",
+     "SAGE"
+    ],
+    "start": "2027-01-01T21:30",
+    "ongoing": false,
+    "venue": "DNA Lounge",
+    "category": "Music",
+    "price": "$10 advance; $15 door. 18+.",
+    "price_min": 10.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 6,
+    "link": "https://dothebay.com/events/2027/1/1/dark-sparkle-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33669275/bc843deb-76ba-4865-988b-9185111f0e2b.jpg",
+    "match": null
+   },
+   {
+    "id": "dtb:17792735",
+    "source": "DoTheBay",
+    "title": "Dj Yerstrooly & Friends",
+    "lineup": [],
+    "start": "2027-01-01T22:00",
+    "ongoing": false,
+    "venue": "Make-Out Room",
+    "category": "Music",
+    "price": "$10",
+    "price_min": 10.0,
+    "free": false,
+    "sold_out": false,
+    "popularity": 5,
+    "link": "https://dothebay.com/events/2027/1/1/about-last-night-a-one-night-stand-story-telling-series-tickets",
+    "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34194845/3b26686b-7a5e-482a-b3a4-7effa2a91961.jpg",
+    "match": null
    }
   ],
   "city": [
-   {
-    "id": "fc:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-xmas-eve-market/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Union Square’s “Winter Walk” 2026: European-Style Xmas Eve Market",
-    "start": "2026-12-24T11:00",
-    "venue": "Maiden Lane, Union Square",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 1,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "community",
-     "downtown san francisco",
-     "eating drinking"
-    ],
-    "link": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-xmas-eve-market/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/nights-of-wonder-2026-xmas-eve-elf-outdoor-movie-night-market-under-the-redwoods-sf/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Nights of Wonder 2026: Xmas Eve “Elf” Outdoor Movie + Night Market Under the Redwoods (SF)",
-    "start": "2026-12-24T18:00",
-    "venue": "Transamerica Redwood Park",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 2,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "fairs festivals",
-     "hanukkah",
-     "live music event"
-    ],
-    "link": "https://sf.funcheap.com/nights-of-wonder-2026-xmas-eve-elf-outdoor-movie-night-market-under-the-redwoods-sf/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/:2026-12-24",
-    "source": "Funcheap",
-    "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-Jan. 2)",
-    "start": "2026-12-24T10:00",
-    "venue": "The Westin St. Francis",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": 3,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "christmas",
-     "holiday festivities",
-     "new years day"
-    ],
-    "link": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-peets-coffee-christmas/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Free Peet’s Coffee Day* (Christmas Eve 2026)",
-    "start": "2026-12-24T05:30",
-    "venue": "Peet's (Bay Area)",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 4,
-    "top_pick": true,
-    "tags": [
-     "charity volunteering",
-     "christmas",
-     "downtown san francisco",
-     "east bay"
-    ],
-    "link": "https://sf.funcheap.com/free-peets-coffee-christmas/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzles-2/:2026-12-24",
-    "source": "Funcheap",
-    "title": "SF’s 2026 Union Square’s Great Holiday Tree Dazzles (Xmas Eve)",
-    "start": "2026-12-24T18:00",
-    "venue": "Union Square Park",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "downtown san francisco",
-     "kids families",
-     "san francisco"
-    ],
-    "link": "https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzles-2/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Christmas Eve 2026: 3 Free Guided Walking Tours in SF",
-    "start": "2026-12-24T09:30",
-    "venue": "All Over San Francisco",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "san francisco",
-     "walks tours event types event"
-    ],
-    "link": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-square-christmas-eve-2/:2026-12-24",
-    "source": "Funcheap",
-    "title": "SF’s Christmas Eve Ice Skating at Union Square",
-    "start": "2026-12-24T10:00",
-    "venue": "Union Square Park",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "fun games",
-     "kids families",
-     "sports fitness"
-    ],
-    "link": "https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-square-christmas-eve-2/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/:2026-12-24",
-    "source": "Funcheap",
-    "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt (SF)",
-    "start": "2026-12-24T10:00",
-    "venue": "Sue Bierman Park",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "downtown san francisco",
-     "fun games",
-     "kids families"
-    ],
-    "link": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/2026-macys-holiday-windows-sfs-cutest-puppies-kittens-xmas-eve/:2026-12-24",
-    "source": "Funcheap",
-    "title": "2026 Macy’s Holiday Windows: SF’s Cutest Puppies & Kittens (Xmas Eve)",
-    "start": "2026-12-24T12:00",
-    "venue": "Macy's (Union Square)",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "downtown san francisco",
-     "kids families",
-     "san francisco"
-    ],
-    "link": "https://sf.funcheap.com/2026-macys-holiday-windows-sfs-cutest-puppies-kittens-xmas-eve/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/christmas-eve-at-san-joses-christmas-in-the-park/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Christmas Eve at San Jose’s “Christmas in the Park”",
-    "start": "2026-12-24T12:00",
-    "venue": "Plaza de Cesar Chavez",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "holiday festivities",
-     "holidays",
-     "kids families"
-    ],
-    "link": "https://sf.funcheap.com/christmas-eve-at-san-joses-christmas-in-the-park/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/christmas-eve-candlelight/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Christmas Eve by Candlelight",
-    "start": "2026-12-24T18:00",
-    "venue": "St. Mark's Episcopal Church Crockett, CA",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "uncategorized"
-    ],
-    "link": "https://sf.funcheap.com/christmas-eve-candlelight/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-70/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Flight Club: Adult Flight Night for Ages 18+ at “House of Air” Trampoline Park (SF)",
-    "start": "2026-12-24T19:00",
-    "venue": "House of Air",
-    "city": null,
-    "price": "$20*",
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "adults only",
-     "eating drinking",
-     "fun games",
-     "rainy day fun"
-    ],
-    "link": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-70/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-27/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Free HellaFunny Thursday Comedy Night (Downtown SF)",
-    "start": "2026-12-24T19:30",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "downtown san francisco",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-27/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-12/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots (SF)",
-    "start": "2026-12-24T21:00",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "club dj",
-     "downtown san francisco",
-     "eating drinking",
-     "fun games"
-    ],
-    "link": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-12/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/christmas-eve-karaoke-night-bottoms/:2026-12-24",
-    "source": "Funcheap",
-    "title": "Christmas Eve Karaoke Night at Bottom’s Up",
-    "start": "2026-12-24T22:00",
-    "venue": "Bottom's Up",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "christmas",
-     "club dj"
-    ],
-    "link": "https://sf.funcheap.com/christmas-eve-karaoke-night-bottoms/",
-    "match": null
-   },
    {
     "id": "fc:https://sf.funcheap.com/free-admission-christmas-day-san-francisco-botanical-garden/:2026-12-25",
     "source": "Funcheap",
@@ -9990,23 +10309,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/:2026-12-25",
+    "id": "fc:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/:2026-12-25",
     "source": "Funcheap",
-    "title": "27th Annual “BlackXMass” Christmas/ Solstice Variety Show (SF)",
-    "start": "2026-12-25T21:00",
-    "venue": "The Knockout",
-    "city": "San Francisco",
-    "price": "$13*",
+    "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-Jan. 2)",
+    "start": "2026-12-25T10:00",
+    "venue": "The Westin St. Francis",
+    "city": null,
+    "price": null,
     "free": false,
     "top_rank": 5,
     "top_pick": true,
     "tags": [
+     "art museums",
      "christmas",
-     "club dj",
-     "community",
-     "free food"
+     "holiday festivities",
+     "new years day"
     ],
-    "link": "https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/",
+    "link": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/",
     "match": null
    },
    {
@@ -10084,26 +10403,6 @@
      "sports fitness"
     ],
     "link": "https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-square-christmas-day-2/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/:2026-12-25",
-    "source": "Funcheap",
-    "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-Jan. 2)",
-    "start": "2026-12-25T10:00",
-    "venue": "The Westin St. Francis",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "christmas",
-     "holiday festivities",
-     "new years day"
-    ],
-    "link": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/",
     "match": null
    },
    {
@@ -10314,6 +10613,26 @@
      "funcheap presents"
     ],
     "link": "https://sf.funcheap.com/the-stoner-comedy-jam-friday-nights-sf-196/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/:2026-12-25",
+    "source": "Funcheap",
+    "title": "27th Annual “BlackXMass” Christmas/ Solstice Variety Show (SF)",
+    "start": "2026-12-25T21:00",
+    "venue": "The Knockout",
+    "city": "San Francisco",
+    "price": "$13*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "club dj",
+     "community",
+     "free food"
+    ],
+    "link": "https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/",
     "match": null
    },
    {
@@ -10683,21 +11002,21 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-32/:2026-12-27",
+    "id": "fc:https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/:2026-12-27",
     "source": "Funcheap",
-    "title": "“Free Oakland Up” Market: Shop for Free Treasures (Every Friday-Sunday)",
-    "start": "2026-12-27T12:00",
-    "venue": "Free Oakland Up",
-    "city": null,
+    "title": "Try a Free Walking Exoskeleton on SF Hills (Golden Gate Overlook)",
+    "start": "2026-12-27T10:00",
+    "venue": "Golden Gate Overlook",
+    "city": "San Francisco",
     "price": "FREE*",
     "free": true,
     "top_rank": 5,
     "top_pick": true,
     "tags": [
      "community",
-     "shopping fashion"
+     "outdoors"
     ],
-    "link": "https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-32/",
+    "link": "https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/",
     "match": null
    },
    {
@@ -10740,24 +11059,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/:2026-12-27",
-    "source": "Funcheap",
-    "title": "Try a Free Walking Exoskeleton on SF Hills (Golden Gate Overlook)",
-    "start": "2026-12-27T10:00",
-    "venue": "Golden Gate Overlook",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "community",
-     "outdoors"
-    ],
-    "link": "https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-285/:2026-12-27",
     "source": "Funcheap",
     "title": "“Lindy in the Park” Swing Dance Party (Golden Gate Park)",
@@ -10793,6 +11094,24 @@
      "sports fitness"
     ],
     "link": "https://sf.funcheap.com/sfs-sundays-at-the-beach-free-yoga-day-great-highway-41/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-32/:2026-12-27",
+    "source": "Funcheap",
+    "title": "“Free Oakland Up” Market: Shop for Free Treasures (Every Friday-Sunday)",
+    "start": "2026-12-27T12:00",
+    "venue": "Free Oakland Up",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "community",
+     "shopping fashion"
+    ],
+    "link": "https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-32/",
     "match": null
    },
    {
@@ -11081,25 +11400,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-sf-hayes-valley-comedy-night-at-the-function-every-tuesday-27/:2026-12-29",
-    "source": "Funcheap",
-    "title": "Free SF “Hayes Valley Comedy Night” at The Function (Every Tuesday)",
-    "start": "2026-12-29T19:30",
-    "venue": "The Function",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "comedy event types event",
-     "downtown san francisco",
-     "funcheap presents"
-    ],
-    "link": "https://sf.funcheap.com/free-sf-hayes-valley-comedy-night-at-the-function-every-tuesday-27/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-129/:2026-12-29",
     "source": "Funcheap",
     "title": "$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)",
@@ -11108,7 +11408,7 @@
     "city": null,
     "price": "FREE*",
     "free": true,
-    "top_rank": null,
+    "top_rank": 5,
     "top_pick": true,
     "tags": [
      "club dj",
@@ -11117,6 +11417,25 @@
      "fun games"
     ],
     "link": "https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-129/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-sf-hayes-valley-comedy-night-at-the-function-every-tuesday-27/:2026-12-29",
+    "source": "Funcheap",
+    "title": "Free SF “Hayes Valley Comedy Night” at The Function (Every Tuesday)",
+    "start": "2026-12-29T19:30",
+    "venue": "The Function",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/free-sf-hayes-valley-comedy-night-at-the-function-every-tuesday-27/",
     "match": null
    },
    {
@@ -11147,7 +11466,7 @@
     "city": null,
     "price": "FREE*",
     "free": true,
-    "top_rank": 2,
+    "top_rank": 3,
     "top_pick": true,
     "tags": [
      "community",
@@ -11176,25 +11495,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/:2026-12-30",
-    "source": "Funcheap",
-    "title": "Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)",
-    "start": "2026-12-30T09:00",
-    "venue": "Japanese Tea Garden",
-    "city": null,
-    "price": "FREE*",
-    "free": true,
-    "top_rank": 5,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "free museum day art museums event types event",
-     "outdoors"
-    ],
-    "link": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/1-wing-wednesdays-at-underdogs-cantina-soma-79/:2026-12-30",
     "source": "Funcheap",
     "title": "$1 Wing Wednesdays at Underdogs Cantina (SoMa)",
@@ -11203,7 +11503,7 @@
     "city": null,
     "price": "FREE*",
     "free": true,
-    "top_rank": null,
+    "top_rank": 5,
     "top_pick": true,
     "tags": [
      "club dj",
@@ -11212,6 +11512,25 @@
      "fun games"
     ],
     "link": "https://sf.funcheap.com/1-wing-wednesdays-at-underdogs-cantina-soma-79/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/:2026-12-30",
+    "source": "Funcheap",
+    "title": "Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)",
+    "start": "2026-12-30T09:00",
+    "venue": "Japanese Tea Garden",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "free museum day art museums event types event",
+     "outdoors"
+    ],
+    "link": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/",
     "match": null
    },
    {
@@ -11422,26 +11741,6 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/years-eve-meditative-celebration-rising-light-sf/:2026-12-31",
-    "source": "Funcheap",
-    "title": "24 Hours New Year’s Eve Meditative Celebration (SF)",
-    "start": "2026-12-31T12:00",
-    "venue": "Brahma Kumaris Meditation Center",
-    "city": "San Francisco",
-    "price": "FREE*",
-    "free": true,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "community",
-     "live music event",
-     "new years day",
-     "new years eve"
-    ],
-    "link": "https://sf.funcheap.com/years-eve-meditative-celebration-rising-light-sf/",
-    "match": null
-   },
-   {
     "id": "fc:https://sf.funcheap.com/new-years-eve-at-san-joses-christmas-in-the-park/:2026-12-31",
     "source": "Funcheap",
     "title": "New Year’s Eve at San Jose’s “Christmas in the Park”",
@@ -11459,6 +11758,26 @@
      "kids families"
     ],
     "link": "https://sf.funcheap.com/new-years-eve-at-san-joses-christmas-in-the-park/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/years-eve-meditative-celebration-rising-light-sf/:2026-12-31",
+    "source": "Funcheap",
+    "title": "24 Hours New Year’s Eve Meditative Celebration (SF)",
+    "start": "2026-12-31T12:00",
+    "venue": "Brahma Kumaris Meditation Center",
+    "city": "San Francisco",
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "community",
+     "live music event",
+     "new years day",
+     "new years eve"
+    ],
+    "link": "https://sf.funcheap.com/years-eve-meditative-celebration-rising-light-sf/",
     "match": null
    },
    {
@@ -11559,6 +11878,26 @@
      "rainy day fun"
     ],
     "link": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-71/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/:2026-12-31",
+    "source": "Funcheap",
+    "title": "$10 Tix: SF’s New Year’s Eve Comedy Bash 2027 + FREE After Party (The Function)",
+    "start": "2026-12-31T19:00",
+    "venue": "The Function",
+    "city": null,
+    "price": "$10*",
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco",
+     "funcheap presents",
+     "new years eve"
+    ],
+    "link": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
     "match": null
    },
    {
@@ -11739,23 +12078,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027-6/:2027-01-01",
+    "id": "fc:https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/:2027-01-01",
     "source": "Funcheap",
-    "title": "SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)",
-    "start": "2027-01-01T14:00",
-    "venue": "All Over San Francisco",
+    "title": "SF’s New Year’s Day 2027 Polar Bear Ice Skate at Union Square",
+    "start": "2027-01-01T14:30",
+    "venue": "Union Square Park",
     "city": null,
     "price": "FREE*",
     "free": true,
     "top_rank": 5,
     "top_pick": true,
     "tags": [
-     "community",
-     "fairs festivals",
-     "free food",
-     "kids families"
+     "fun games",
+     "holiday festivities",
+     "kids families",
+     "new years day"
     ],
-    "link": "https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027-6/",
+    "link": "https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/",
     "match": null
    },
    {
@@ -11892,23 +12231,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/:2027-01-01",
+    "id": "fc:https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027-6/:2027-01-01",
     "source": "Funcheap",
-    "title": "SF’s New Year’s Day 2027 Polar Bear Ice Skate at Union Square",
-    "start": "2027-01-01T14:30",
-    "venue": "Union Square Park",
+    "title": "SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)",
+    "start": "2027-01-01T14:00",
+    "venue": "All Over San Francisco",
     "city": null,
     "price": "FREE*",
     "free": true,
     "top_rank": null,
     "top_pick": true,
     "tags": [
-     "fun games",
-     "holiday festivities",
-     "kids families",
-     "new years day"
+     "community",
+     "fairs festivals",
+     "free food",
+     "kids families"
     ],
-    "link": "https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/",
+    "link": "https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027-6/",
     "match": null
    },
    {
@@ -12144,21 +12483,23 @@
     "match": null
    },
    {
-    "id": "fc:https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-100/:2027-01-02",
+    "id": "fc:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/:2027-01-02",
     "source": "Funcheap",
-    "title": "Free Tix: HellaSecret “Desi Comedy Night” Live in SF (7p + 9p)",
-    "start": "2027-01-02T21:00",
-    "venue": "Secret Location (SF)",
+    "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Final Day)",
+    "start": "2027-01-02T10:00",
+    "venue": "The Westin St. Francis",
     "city": null,
-    "price": "FREE*",
-    "free": true,
+    "price": null,
+    "free": false,
     "top_rank": 5,
     "top_pick": true,
     "tags": [
-     "comedy event types event",
-     "downtown san francisco"
+     "art museums",
+     "christmas",
+     "holiday festivities",
+     "new years day"
     ],
-    "link": "https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-100/",
+    "link": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
     "match": null
    },
    {
@@ -12177,26 +12518,6 @@
      "free museum day art museums event types event"
     ],
     "link": "https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-residents-every-saturday-349/",
-    "match": null
-   },
-   {
-    "id": "fc:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/:2027-01-02",
-    "source": "Funcheap",
-    "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Final Day)",
-    "start": "2027-01-02T10:00",
-    "venue": "The Westin St. Francis",
-    "city": null,
-    "price": null,
-    "free": false,
-    "top_rank": null,
-    "top_pick": true,
-    "tags": [
-     "art museums",
-     "christmas",
-     "holiday festivities",
-     "new years day"
-    ],
-    "link": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
     "match": null
    },
    {
@@ -12256,6 +12577,24 @@
     "match": null
    },
    {
+    "id": "fc:https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-100/:2027-01-02",
+    "source": "Funcheap",
+    "title": "Free Tix: HellaSecret “Desi Comedy Night” Live in SF (7p + 9p)",
+    "start": "2027-01-02T21:00",
+    "venue": "Secret Location (SF)",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "downtown san francisco"
+    ],
+    "link": "https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in-sf-7p-9p-100/",
+    "match": null
+   },
+   {
     "id": "fc:https://sf.funcheap.com/nye-doover-bootie-mashup/:2027-01-02",
     "source": "Funcheap",
     "title": "NYE Do-Over: Bootie Mashup",
@@ -12274,9 +12613,250 @@
     ],
     "link": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
     "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/:2027-01-03",
+    "source": "Funcheap",
+    "title": "2027 New Year 5K Race + Kids Half-Mile Run (Golden Gate Park)",
+    "start": "2027-01-03T09:00",
+    "venue": "Polo Field, Golden Gate Park",
+    "city": "San Francisco",
+    "price": "$10*",
+    "free": false,
+    "top_rank": 1,
+    "top_pick": true,
+    "tags": [
+     "outdoors",
+     "sports fitness"
+    ],
+    "link": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/:2027-01-03",
+    "source": "Funcheap",
+    "title": "San Jose’s 2026 “Christmas in the Park” (Final Day)",
+    "start": "2027-01-03T12:00",
+    "venue": "Plaza de Cesar Chavez",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": 2,
+    "top_pick": true,
+    "tags": [
+     "christmas",
+     "holiday festivities",
+     "holidays",
+     "kids families"
+    ],
+    "link": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-54/:2027-01-03",
+    "source": "Funcheap",
+    "title": "“Castro Art Mart” Mini Block Party on Noe St. (Every First Sunday)",
+    "start": "2027-01-03T11:00",
+    "venue": "Market & Noe",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": 3,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "block party",
+     "kids families",
+     "live music event"
+    ],
+    "link": "https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-54/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-311/:2027-01-03",
+    "source": "Funcheap",
+    "title": "Golden Gate Park Sunday Roller Disco Party (SF)",
+    "start": "2027-01-03T13:00",
+    "venue": "Skatin' Place",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": 4,
+    "top_pick": true,
+    "tags": [
+     "outdoors",
+     "san francisco",
+     "sports fitness"
+    ],
+    "link": "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-311/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/:2027-01-03",
+    "source": "Funcheap",
+    "title": "Lower Nob Hill Weekly Cleanup w/ Free Lunch for Volunteers (SF)",
+    "start": "2027-01-03T09:45",
+    "venue": "Lower Nob Hill Neighborhood/Another Cafe",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "charity volunteering",
+     "comedy event types event",
+     "community",
+     "downtown san francisco"
+    ],
+    "link": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/asian-art-museum-free-admission-day-every-first-sunday-68/:2027-01-03",
+    "source": "Funcheap",
+    "title": "Asian Art Museum: Free Admission Day (Every First Sunday)",
+    "start": "2027-01-03T10:00",
+    "venue": "Asian Art Museum",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "downtown san francisco",
+     "free museum day art museums event types event",
+     "san francisco"
+    ],
+    "link": "https://sf.funcheap.com/asian-art-museum-free-admission-day-every-first-sunday-68/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-63/:2027-01-03",
+    "source": "Funcheap",
+    "title": "Oakland Museum of California’s Free First Sundays (OMCA)",
+    "start": "2027-01-03T11:00",
+    "venue": "OMCA (Oakland Museum of California)",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "art museums",
+     "east bay"
+    ],
+    "link": "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-63/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/:2027-01-03",
+    "source": "Funcheap",
+    "title": "“Lindy in the Park” Swing Dance Party (Golden Gate Park)",
+    "start": "2027-01-03T11:00",
+    "venue": "JFK Drive Lindy Hop Spot",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "club dj",
+     "san francisco",
+     "theater performance"
+    ],
+    "link": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-33/:2027-01-03",
+    "source": "Funcheap",
+    "title": "“Free Oakland Up” Market: Shop for Free Treasures (Every Friday-Sunday)",
+    "start": "2027-01-03T12:00",
+    "venue": "Free Oakland Up",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "community",
+     "shopping fashion"
+    ],
+    "link": "https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-33/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/:2027-01-03",
+    "source": "Funcheap",
+    "title": "SF’s Free “Sundays at the Beach” Chair Yoga Day (Great Highway)",
+    "start": "2027-01-03T14:00",
+    "venue": "The Great Highway",
+    "city": null,
+    "price": null,
+    "free": false,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "kids families",
+     "outdoors",
+     "sports fitness"
+    ],
+    "link": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/",
+    "match": null
+   },
+   {
+    "id": "fc:https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/:2027-01-03",
+    "source": "Funcheap",
+    "title": "SF’s Iconic Punchline Comedy Club: Secret Guest List (S.F. Comedy Showcase)",
+    "start": "2027-01-03T19:00",
+    "venue": "Punch Line Comedy Club",
+    "city": null,
+    "price": "FREE*",
+    "free": true,
+    "top_rank": null,
+    "top_pick": true,
+    "tags": [
+     "comedy event types event",
+     "funcheap presents"
+    ],
+    "link": "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/",
+    "match": null
    }
   ],
   "guides": [
+   {
+    "id": "guide:https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-25-to-31-2026/",
+    "source": "The Bold Italic",
+    "title": "What to do in San Francisco this week: Dec. 25 to 31, 2026",
+    "posted": "2026-12-25T08:05:00+00:00",
+    "link": "https://www.thebolditalic.com/what-to-do-in-san-francisco-this-week-dec-25-to-31-2026/",
+    "image": "https://storage.ghost.io/c/3b/f8/3bf8c529-c75f-4ce0-92fe-8f0c4cd2f092/content/images/2026/12/what-to-do-sf-dec-25-31-2026-1.jpg"
+   },
+   {
+    "id": "guide:https://brokeassstuart.com/p/6-things-restaurant-staff-want-you-to-know-before-eating-out-on-christmas-eve-e868",
+    "source": "Broke-Ass Stuart",
+    "title": "6 Things Restaurant Staff Want You To Know Before Eating Out on Christmas Eve",
+    "posted": "2026-12-24T22:14:14+00:00",
+    "link": "https://brokeassstuart.com/p/6-things-restaurant-staff-want-you-to-know-before-eating-out-on-christmas-eve-e868",
+    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d5da3441-22da-4849-8d5c-58058a5b7e36/Tanzies-3-1024x652.jpg"
+   },
+   {
+    "id": "guide:https://brokeassstuart.com/p/the-john-waters-christmas-interview-it-s-the-filthiest-time-of-the-year-255d",
+    "source": "Broke-Ass Stuart",
+    "title": "The John Waters Christmas Interview: It's the filthiest time of the year!",
+    "posted": "2026-12-24T22:08:47+00:00",
+    "link": "https://brokeassstuart.com/p/the-john-waters-christmas-interview-it-s-the-filthiest-time-of-the-year-255d",
+    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/440d407b-ba45-4c87-aa2c-dac2d6504b18/john-waters-cover.jpg"
+   },
+   {
+    "id": "guide:https://secretsanfrancisco.com/open-christmas-day-san-francisco/",
+    "source": "Secret San Francisco",
+    "title": "Here’s what will be open on Christmas Day in San Francisco—grocery stores, pharmacies, and more",
+    "posted": "2026-12-24T15:00:00+00:00",
+    "link": "https://secretsanfrancisco.com/open-christmas-day-san-francisco/",
+    "image": null
+   },
    {
     "id": "guide:https://secretsanfrancisco.com/banksy-limitless-exhibit-inkie-interview/",
     "source": "Secret San Francisco",
@@ -12308,14 +12888,6 @@
     "posted": "2026-12-22T19:01:00+00:00",
     "link": "https://brokeassstuart.com/p/beer-cookies-kosher-comedy-street-magic",
     "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2a7a8957-c2f3-489d-a1bc-42ed465a171c/events12.22.jpg"
-   },
-   {
-    "id": "guide:https://secretsanfrancisco.com/the-best-things-to-do-embarcadero-center/",
-    "source": "Secret San Francisco",
-    "title": "The best things to do and places to shop for deals at Embarcadero Center this holiday season",
-    "posted": "2026-12-21T21:34:05+00:00",
-    "link": "https://secretsanfrancisco.com/the-best-things-to-do-embarcadero-center/",
-    "image": null
    },
    {
     "id": "guide:https://www.thebolditalic.com/what-to-do-in-los-angeles-this-week-dec-21-to-27-2026/",
@@ -12391,59 +12963,6 @@
    }
   ],
   "venues": [
-   {
-    "id": "dtb:17766992",
-    "source": "DoTheBay",
-    "title": "San Francisco Gay Men’s Chorus",
-    "lineup": [],
-    "start": "2026-12-24T14:30",
-    "venue": "The Castro",
-    "city": "San Francisco",
-    "small": false,
-    "category": "Music",
-    "price": "all ages",
-    "price_min": null,
-    "free": false,
-    "sold_out": true,
-    "link": "https://dothebay.com/events/2026/12/24/san-francisco-gay-men-s-chorus-holiday-spectacular-home-for-the-holidays-tickets",
-    "match": null
-   },
-   {
-    "id": "dtb:17850576",
-    "source": "DoTheBay",
-    "title": "Oakland Interfaith Gospel Choir",
-    "lineup": [
-     "Oakland Interfaith Gospel Choir"
-    ],
-    "start": "2026-12-24T19:00",
-    "venue": "Great American Music Hall",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": "$22-$25, All ages",
-    "price_min": 22.0,
-    "free": false,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/24/oakland-interfaith-gospel-choir-early-show-tickets",
-    "match": null
-   },
-   {
-    "id": "dtb:18209978",
-    "source": "DoTheBay",
-    "title": "Christmas Eve - WE'RE OPEN! + DJ",
-    "lineup": [],
-    "start": "2026-12-24T20:00",
-    "venue": "Kilowatt",
-    "city": "San Francisco",
-    "small": true,
-    "category": "Music",
-    "price": "Free, 21+",
-    "price_min": null,
-    "free": true,
-    "sold_out": false,
-    "link": "https://dothebay.com/events/2026/12/24/christmas-eve-we-re-open-dj-tickets",
-    "match": null
-   },
    {
     "id": "dtb:17981799",
     "source": "DoTheBay",
@@ -19229,6 +19748,25 @@
     "match": null
    },
    {
+    "id": "dtb:17957659",
+    "source": "DoTheBay",
+    "title": "Saxsquatch",
+    "lineup": [
+     "Saxsquatch"
+    ],
+    "start": "2027-03-21T20:00",
+    "venue": "Great American Music Hall",
+    "city": "San Francisco",
+    "small": true,
+    "category": "Music",
+    "price": "$25-$30",
+    "price_min": 25.0,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/3/21/saxsquatch-tickets",
+    "match": null
+   },
+   {
     "id": "dtb:18172716",
     "source": "DoTheBay",
     "title": "The Casualties, Knuckleadz and False Flag",
@@ -21368,6 +21906,23 @@
     "match": "playlist"
    },
    {
+    "id": "dtb:17916180",
+    "source": "DoTheBay",
+    "title": "Palaye Royale",
+    "lineup": [],
+    "start": "2027-05-12T19:00",
+    "venue": "The Castro",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": "All Ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/5/12/palaye-royale-tickets",
+    "match": null
+   },
+   {
     "id": "dtb:18129803",
     "source": "DoTheBay",
     "title": "An Evening with Wilco",
@@ -21637,6 +22192,40 @@
     "sold_out": false,
     "link": "https://dothebay.com/events/2027/5/19/till-lindemann-tickets",
     "match": null
+   },
+   {
+    "id": "dtb:17873795",
+    "source": "DoTheBay",
+    "title": "Agnes Obel",
+    "lineup": [],
+    "start": "2027-05-20T19:00",
+    "venue": "The Castro",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": "all ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/5/20/agnes-obel-tickets",
+    "match": null
+   },
+   {
+    "id": "dtb:18071923",
+    "source": "DoTheBay",
+    "title": "Whitney w/ Tyler Ballgame",
+    "lineup": [],
+    "start": "2027-05-21T19:00",
+    "venue": "The Castro",
+    "city": "San Francisco",
+    "small": false,
+    "category": "Music",
+    "price": "all ages",
+    "price_min": null,
+    "free": false,
+    "sold_out": false,
+    "link": "https://dothebay.com/events/2027/5/21/whitney-w-tyler-ballgame-tickets",
+    "match": "artist"
    },
    {
     "id": "cdn:/shows/2027-05-22-ghostdragon",
@@ -22035,6 +22624,142 @@
   }
  },
  "flight_deals": [
+  {
+   "title": "Korean Air: San Francisco – Angeles, Philippines. $816. Roundtrip, including all Taxes",
+   "airline": "Korean Air",
+   "destination": "Angeles, Philippines",
+   "price": 816,
+   "link": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
+   "published": "2026-12-24T19:53:37+00:00",
+   "home_city": null,
+   "source": "The Flight Deal",
+   "weather": {
+    "hi": [
+     86,
+     89,
+     93,
+     97,
+     94,
+     89,
+     87,
+     88,
+     86,
+     86,
+     87,
+     86
+    ],
+    "lo": [
+     72,
+     72,
+     73,
+     76,
+     77,
+     76,
+     76,
+     75,
+     75,
+     75,
+     75,
+     74
+    ],
+    "wet": [
+     8,
+     8,
+     11,
+     12,
+     21,
+     27,
+     30,
+     27,
+     28,
+     24,
+     16,
+     14
+    ],
+    "snow": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "title": "Delta / KLM Royal Dutch: San Francisco – Dubrovnik, Croatia. $740 (Basic Economy) / $1,000 (Regular Economy). Roundtrip, including all Taxes",
+   "airline": "Delta / KLM Royal Dutch",
+   "destination": "Dubrovnik, Croatia",
+   "price": 740,
+   "link": "https://www.theflightdeal.com/2026/12/24/delta-klm-royal-dutch-san-francisco-dubrovnik-croatia-740-basic-economy-1000-regular-economy-roundtrip-including-all-taxes/",
+   "published": "2026-12-24T18:23:32+00:00",
+   "home_city": null,
+   "source": "The Flight Deal",
+   "weather": {
+    "hi": [
+     56,
+     56,
+     60,
+     65,
+     71,
+     82,
+     87,
+     87,
+     80,
+     71,
+     62,
+     57
+    ],
+    "lo": [
+     41,
+     40,
+     45,
+     48,
+     56,
+     65,
+     70,
+     69,
+     63,
+     55,
+     46,
+     40
+    ],
+    "wet": [
+     14,
+     8,
+     15,
+     10,
+     13,
+     5,
+     4,
+     6,
+     6,
+     11,
+     15,
+     9
+    ],
+    "snow": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
   {
    "title": "United: San Francisco – Miami (and vice versa). $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes",
    "airline": "United",
@@ -22928,84 +23653,6 @@
      0
     ]
    }
-  },
-  {
-   "title": "United: San Francisco – Maui, Hawaii (and vice versa). $284 (Basic Economy) / $414 (Regular Economy). Roundtrip, including all Taxes",
-   "airline": "United",
-   "destination": "Maui, Hawaii (and vice versa)",
-   "price": 284,
-   "link": "https://www.theflightdeal.com/2026/12/16/united-san-francisco-maui-hawaii-and-vice-versa-284-basic-economy-414-regular-economy-roundtrip-including-all-taxes/",
-   "published": "2026-12-16T19:53:37+00:00",
-   "home_city": null,
-   "source": "The Flight Deal",
-   "weather": {
-    "hi": [
-     62,
-     59,
-     61,
-     62,
-     63,
-     66,
-     68,
-     69,
-     68,
-     67,
-     64,
-     63
-    ],
-    "lo": [
-     49,
-     48,
-     49,
-     50,
-     51,
-     52,
-     53,
-     54,
-     54,
-     53,
-     51,
-     50
-    ],
-    "wet": [
-     15,
-     21,
-     24,
-     27,
-     21,
-     15,
-     11,
-     12,
-     14,
-     20,
-     20,
-     16
-    ],
-    "snow": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
-  },
-  {
-   "title": "American: New York – San Francisco (and vice versa). $245 (Basic Economy) / $355 (Regular Economy). Roundtrip, including all Taxes",
-   "airline": "American",
-   "destination": "San Francisco (and vice versa)",
-   "price": 245,
-   "link": "https://www.theflightdeal.com/2026/12/16/american-new-york-san-francisco-and-vice-versa-245-basic-economy-355-regular-economy-roundtrip-including-all-taxes/",
-   "published": "2026-12-16T18:53:00+00:00",
-   "home_city": null,
-   "source": "The Flight Deal"
   }
  ],
  "inspiration": [
@@ -23470,7 +24117,7 @@
    "image": "https://cdn.recreation.gov/public/2023/07/31/22/23/234654_fdeb36da-1662-448e-89d8-e7e4e91b9187_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/234654",
    "kind": "Cabin",
-   "open_nights": 138,
+   "open_nights": 136,
    "open_weekend_nights": [
     "2027-01-08",
     "2027-01-09",
@@ -23498,8 +24145,6 @@
     "2027-04-03",
     "2027-04-09",
     "2027-04-10",
-    "2027-04-16",
-    "2027-04-17",
     "2027-04-23",
     "2027-04-24",
     "2027-04-30",
@@ -23523,14 +24168,13 @@
     "2027-03-26",
     "2027-04-02",
     "2027-04-09",
-    "2027-04-16",
     "2027-04-23",
     "2027-04-30",
     "2027-05-14",
     "2027-05-21"
    ],
    "new_open": [],
-   "booked_pct": 10,
+   "booked_pct": 11,
    "not_released": 0,
    "season_closed": false,
    "stale": false,
@@ -23606,14 +24250,14 @@
    "image": "https://cdn.recreation.gov/public/2024/09/04/19/53/233104_70478663-4c3b-4acb-83eb-b0525dd53028_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/233104",
    "kind": "Cabin",
-   "open_nights": 60,
+   "open_nights": 58,
    "open_weekend_nights": [
     "2027-01-08",
     "2027-02-12"
    ],
    "full_weekends": [],
    "new_open": [],
-   "booked_pct": 40,
+   "booked_pct": 42,
    "not_released": 0,
    "season_closed": false,
    "stale": false,
@@ -23689,9 +24333,8 @@
    "image": "https://cdn.recreation.gov/public/2018/09/19/23/23/234405_d07f1b6f-632a-424a-92d8-ea9b71d10ced_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/234405",
    "kind": "Cabin",
-   "open_nights": 31,
+   "open_nights": 29,
    "open_weekend_nights": [
-    "2027-04-17",
     "2027-04-24",
     "2027-04-30",
     "2027-05-01",
@@ -23706,7 +24349,7 @@
     "2027-05-14"
    ],
    "new_open": [],
-   "booked_pct": 31,
+   "booked_pct": 36,
    "not_released": 0,
    "season_closed": false,
    "stale": false,
@@ -23953,11 +24596,11 @@
    "image": "https://cdn.recreation.gov/public/2019/09/25/21/58/232349_fe41e4aa-ebb4-46dc-b927-c4a89c2c324a_700.webp",
    "link": "https://www.recreation.gov/camping/campgrounds/232349",
    "kind": "Cabin",
-   "open_nights": 46,
+   "open_nights": 44,
    "open_weekend_nights": [],
    "full_weekends": [],
    "new_open": [],
-   "booked_pct": 70,
+   "booked_pct": 71,
    "not_released": 0,
    "season_closed": false,
    "stale": false,
@@ -36280,6 +36923,125 @@
     }
    },
    {
+    "drive_hours": 2.2,
+    "lat": 38.7872,
+    "lon": -123.5577,
+    "id": "50046565",
+    "name": "Beach Loft with Ocean View, Hot Tub",
+    "title": "Guesthouse in Gualala",
+    "description": "Ocean views, private hot tub, and beach",
+    "link": "https://www.airbnb.com/rooms/50046565",
+    "rating": 4.95,
+    "reviews": 286,
+    "guest_favorite": true,
+    "bedrooms": 1,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-50046565/original/9f7789ab-26db-4b22-9d88-8edd933c0faf.jpeg",
+    "area": "Sea Ranch and Gualala",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 266,
+       "value_score": 80,
+       "price_vs_area_pct": -15,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Gualala 2 mi"
+     },
+     {
+      "kind": "park",
+      "text": "Near Gualala Point Regional Park"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"ocean view\"), and the map agrees"
+     }
+    ],
+    "why_points": 8,
+    "kind": "Guesthouse",
+    "unusual": false,
+    "comfort": true,
+    "categories": [
+     "adventure",
+     "ocean",
+     "relaxing"
+    ],
+    "standout_score": 67,
+    "value_score": 80,
+    "nightly": 266,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      54,
+      54,
+      59,
+      63,
+      67,
+      71,
+      71,
+      69,
+      67,
+      60,
+      58
+     ],
+     "lo": [
+      44,
+      43,
+      43,
+      45,
+      49,
+      52,
+      55,
+      56,
+      55,
+      52,
+      47,
+      47
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      4,
+      3,
+      1,
+      0,
+      1,
+      2,
+      5,
+      10,
+      12
+     ],
+     "snow": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "17587398",
     "name": "Mendocino Ocean View Cottage",
     "title": "Cottage in Caspar",
@@ -37344,6 +38106,120 @@
     }
    },
    {
+    "drive_hours": 3.1,
+    "lat": 39.32892,
+    "lon": -123.80265,
+    "id": "981078609445045266",
+    "name": "Fern Canyon Hideaway, Walk to Beach & Waterfall",
+    "title": "Guesthouse in Mendocino",
+    "description": "Beachfront with a fire pit and free parking",
+    "link": "https://www.airbnb.com/rooms/981078609445045266",
+    "rating": 4.96,
+    "reviews": 292,
+    "guest_favorite": true,
+    "bedrooms": 1,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/595d21ae-feef-4261-a7c6-f236ab81dd95.jpg",
+    "area": "Elk and Albion",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 275,
+       "value_score": 64,
+       "price_vs_area_pct": -18,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Mendocino 1 mi"
+     },
+     {
+      "kind": "park",
+      "text": "In Russian Gulch State Park"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Guesthouse",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 62,
+    "value_score": 64,
+    "nightly": 275,
+    "curated": false,
+    "weather": {
+     "hi": [
+      55,
+      53,
+      53,
+      57,
+      60,
+      63,
+      67,
+      67,
+      67,
+      66,
+      59,
+      57
+     ],
+     "lo": [
+      41,
+      39,
+      40,
+      42,
+      45,
+      48,
+      50,
+      52,
+      51,
+      48,
+      44,
+      43
+     ],
+     "wet": [
+      12,
+      13,
+      17,
+      5,
+      3,
+      1,
+      0,
+      1,
+      3,
+      6,
+      11,
+      13
+     ],
+     "snow": [
+      0,
+      2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "33469799",
     "name": "La Casa Ganesha:  Relax in the woods, walk to town",
     "title": "Guesthouse in Guerneville",
@@ -37449,6 +38325,241 @@
       0,
       1,
       1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 3.1,
+    "lat": 39.30255,
+    "lon": -123.74801,
+    "id": "13245684",
+    "name": "Big River Ridge Cottage, private, cozy in Redwoods",
+    "title": "Cottage in Mendocino",
+    "description": "Secluded in the redwoods with a fireplace",
+    "link": "https://www.airbnb.com/rooms/13245684",
+    "rating": 4.95,
+    "reviews": 307,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/1b1697d5-e78b-4e5f-9524-c17c1ec7af2a.jpg",
+    "area": "Mendocino",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 220,
+       "value_score": 75,
+       "price_vs_area_pct": -28,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 180 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Mendocino 3 mi"
+     },
+     {
+      "kind": "park",
+      "text": "Near Van Damme State Park"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"ridge\"), and the map agrees"
+     }
+    ],
+    "why_points": 6,
+    "kind": "Cottage",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure"
+    ],
+    "standout_score": 61,
+    "value_score": 75,
+    "nightly": 220,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      54,
+      54,
+      57,
+      59,
+      62,
+      64,
+      65,
+      66,
+      64,
+      59,
+      58
+     ],
+     "lo": [
+      43,
+      41,
+      42,
+      44,
+      47,
+      49,
+      51,
+      53,
+      52,
+      50,
+      46,
+      45
+     ],
+     "wet": [
+      12,
+      14,
+      18,
+      6,
+      3,
+      1,
+      0,
+      1,
+      2,
+      6,
+      10,
+      13
+     ],
+     "snow": [
+      0,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 2.2,
+    "lat": 38.77051,
+    "lon": -123.53081,
+    "id": "50796967",
+    "name": "Condo with ocean views, walk to restaurants.",
+    "title": "Townhouse in Gualala",
+    "description": "Ocean views, fireplace, and EV charger",
+    "link": "https://www.airbnb.com/rooms/50796967",
+    "rating": 4.97,
+    "reviews": 205,
+    "guest_favorite": true,
+    "bedrooms": 1,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50796967/original/f20a1c61-b10d-478d-ba52-1c545abf2c4d.jpeg",
+    "area": "Jenner and Bodega Bay",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 290,
+       "value_score": 63,
+       "price_vs_area_pct": -1,
+       "check_in": "2026-12-25",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     },
+     {
+      "kind": "town",
+      "text": "Walk to Gualala (0.4 mi)"
+     },
+     {
+      "kind": "park",
+      "text": "Near Gualala Point Regional Park"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"views\"), and the map agrees"
+     }
+    ],
+    "why_points": 10,
+    "kind": "Townhouse",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "ocean"
+    ],
+    "standout_score": 61,
+    "value_score": 63,
+    "nightly": 290,
+    "curated": false,
+    "weather": {
+     "hi": [
+      57,
+      56,
+      56,
+      61,
+      66,
+      70,
+      73,
+      74,
+      71,
+      70,
+      62,
+      59
+     ],
+     "lo": [
+      45,
+      43,
+      44,
+      47,
+      50,
+      53,
+      55,
+      57,
+      55,
+      54,
+      49,
+      47
+     ],
+     "wet": [
+      10,
+      12,
+      16,
+      5,
+      2,
+      0,
+      0,
+      0,
+      2,
+      4,
+      10,
+      12
+     ],
+     "snow": [
+      0,
+      0,
+      0,
       0,
       0,
       0,
@@ -40668,28 +41779,28 @@
     }
    },
    {
-    "drive_hours": 2.2,
-    "lat": 38.77051,
-    "lon": -123.53081,
-    "id": "50796967",
-    "name": "Condo with ocean views, walk to restaurants.",
-    "title": "Townhouse in Gualala",
-    "description": "Ocean views, fireplace, and EV charger",
-    "link": "https://www.airbnb.com/rooms/50796967",
-    "rating": 4.97,
-    "reviews": 205,
+    "drive_hours": 3.3,
+    "lat": 39.4578,
+    "lon": -123.79461,
+    "id": "3980622",
+    "name": "Best value on the Mendocino coast!",
+    "title": "Cottage in Fort Bragg",
+    "description": "Secluded cabin 1 mile from the beach, with a redwood deck",
+    "link": "https://www.airbnb.com/rooms/3980622",
+    "rating": 4.98,
+    "reviews": 551,
     "guest_favorite": true,
     "bedrooms": 1,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-50796967/original/f20a1c61-b10d-478d-ba52-1c545abf2c4d.jpeg",
-    "area": "Jenner and Bodega Bay",
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/034d6924-7f05-4528-a7b4-075c3f4765c9.jpg",
+    "area": "Elk and Albion",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
       "last_minute": {
-       "nightly": 290,
-       "value_score": 63,
-       "price_vs_area_pct": -1,
+       "nightly": 210,
+       "value_score": 88,
+       "price_vs_area_pct": -20,
        "check_in": "2026-12-25",
        "checked": "2026-12-23"
       }
@@ -40698,72 +41809,73 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "town",
-      "text": "Walk to Gualala (0.4 mi)"
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
      },
      {
       "kind": "park",
-      "text": "Near Gualala Point Regional Park"
+      "text": "In MacKerricher State Park"
      }
     ],
-    "why_points": 5,
-    "kind": "Townhouse",
+    "why_points": 4,
+    "kind": "Cottage",
     "unusual": false,
     "comfort": false,
     "categories": [
-     "adventure"
+     "adventure",
+     "ocean"
     ],
     "standout_score": 56,
-    "value_score": 63,
-    "nightly": 290,
+    "value_score": 88,
+    "nightly": 210,
     "curated": false,
     "weather": {
      "hi": [
+      55,
+      53,
+      53,
       57,
-      56,
-      56,
-      61,
+      60,
+      63,
+      67,
+      67,
+      67,
       66,
-      70,
-      73,
-      74,
-      71,
-      70,
-      62,
-      59
+      59,
+      57
      ],
      "lo": [
+      41,
+      39,
+      40,
+      42,
       45,
-      43,
-      44,
-      47,
+      48,
       50,
-      53,
-      55,
-      57,
-      55,
-      54,
-      49,
-      47
+      52,
+      51,
+      48,
+      44,
+      43
      ],
      "wet": [
-      10,
       12,
-      16,
+      13,
+      17,
       5,
-      2,
+      3,
+      1,
       0,
-      0,
-      0,
-      2,
-      4,
-      10,
-      12
+      1,
+      3,
+      6,
+      11,
+      13
      ],
      "snow": [
       0,
-      0,
-      0,
+      2,
+      4,
       0,
       0,
       0,
@@ -47620,6 +48732,120 @@
     }
    },
    {
+    "drive_hours": 3.1,
+    "lat": 39.2862,
+    "lon": -123.755,
+    "id": "1450370870844601363",
+    "name": "Private Mendocino Retreat w/ BBQ · Dog Friendly",
+    "title": "Home in Mendocino",
+    "description": "Redwood cottage with a private hot tub",
+    "link": "https://www.airbnb.com/rooms/1450370870844601363",
+    "rating": 4.99,
+    "reviews": 73,
+    "guest_favorite": true,
+    "bedrooms": 1,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1450370870844601363/original/4037e168-bce7-4322-bf05-5cb3a23a2a7e.jpeg",
+    "area": "Elk and Albion",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 340,
+       "value_score": 61,
+       "price_vs_area_pct": 2,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 180 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Little River 2 mi"
+     },
+     {
+      "kind": "park",
+      "text": "In Van Damme State Park"
+     }
+    ],
+    "why_points": 4,
+    "kind": "Home",
+    "unusual": false,
+    "comfort": true,
+    "categories": [
+     "adventure",
+     "relaxing"
+    ],
+    "standout_score": 50,
+    "value_score": 61,
+    "nightly": 340,
+    "curated": false,
+    "weather": {
+     "hi": [
+      55,
+      53,
+      53,
+      57,
+      60,
+      63,
+      67,
+      67,
+      67,
+      66,
+      59,
+      57
+     ],
+     "lo": [
+      41,
+      39,
+      40,
+      42,
+      45,
+      48,
+      50,
+      52,
+      51,
+      48,
+      44,
+      43
+     ],
+     "wet": [
+      12,
+      13,
+      17,
+      5,
+      3,
+      1,
+      0,
+      1,
+      3,
+      6,
+      11,
+      13
+     ],
+     "snow": [
+      0,
+      2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "drive_hours": 1.4,
     "lat": 38.47277,
     "lon": -123.05057,
@@ -50001,29 +51227,29 @@
     }
    },
    {
-    "drive_hours": 2.2,
-    "lat": 38.7872,
-    "lon": -123.5577,
-    "id": "50046565",
-    "name": "Beach Loft with Ocean View, Hot Tub",
-    "title": "Guesthouse in Gualala",
-    "description": "Ocean views, private hot tub, and beach",
-    "link": "https://www.airbnb.com/rooms/50046565",
-    "rating": 4.95,
-    "reviews": 286,
+    "drive_hours": 3.0,
+    "lat": 39.2275,
+    "lon": -123.76717,
+    "id": "589027412776568910",
+    "name": "The Albion Haus, Walk to the beach!",
+    "title": "Home in Albion",
+    "description": "Luxury home with a fireplace, a private garden, and easy beach access",
+    "link": "https://www.airbnb.com/rooms/589027412776568910",
+    "rating": 4.93,
+    "reviews": 169,
     "guest_favorite": true,
-    "bedrooms": 1,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-50046565/original/9f7789ab-26db-4b22-9d88-8edd933c0faf.jpeg",
-    "area": "Sea Ranch and Gualala",
+    "bedrooms": 3,
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-589027412776568910/original/0d21b1ed-a567-4f2a-a744-08f464fbacb8.jpeg",
+    "area": "Elk and Albion",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
-      "planned": {
-       "nightly": 266,
-       "value_score": 80,
-       "price_vs_area_pct": -15,
-       "check_in": "2027-01-29",
+      "last_minute": {
+       "nightly": 336,
+       "value_score": 18,
+       "price_vs_area_pct": 28,
+       "check_in": "2026-12-25",
        "checked": "2026-12-23"
       }
      }
@@ -50031,73 +51257,72 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "town",
-      "text": "Gualala 2 mi"
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
      },
      {
-      "kind": "park",
-      "text": "Near Gualala Point Regional Park"
+      "kind": "town",
+      "text": "Walk to Albion (0.3 mi)"
      }
     ],
-    "why_points": 3,
-    "kind": "Guesthouse",
+    "why_points": 5,
+    "kind": "Home",
     "unusual": false,
-    "comfort": true,
+    "comfort": false,
     "categories": [
-     "adventure",
-     "relaxing"
+     "ocean"
     ],
     "standout_score": 48,
-    "value_score": 80,
-    "nightly": 266,
+    "value_score": 18,
+    "nightly": 336,
     "curated": false,
     "weather": {
      "hi": [
-      56,
-      54,
-      54,
-      59,
+      55,
+      53,
+      53,
+      57,
+      60,
       63,
       67,
-      71,
-      71,
-      69,
       67,
-      60,
-      58
+      67,
+      66,
+      59,
+      57
      ],
      "lo": [
-      44,
-      43,
-      43,
+      41,
+      39,
+      40,
+      42,
       45,
-      49,
+      48,
+      50,
       52,
-      55,
-      56,
-      55,
-      52,
-      47,
-      47
+      51,
+      48,
+      44,
+      43
      ],
      "wet": [
-      11,
       12,
-      16,
-      4,
+      13,
+      17,
+      5,
       3,
       1,
       0,
       1,
-      2,
-      5,
-      10,
-      12
+      3,
+      6,
+      11,
+      13
      ],
      "snow": [
       0,
-      1,
       2,
+      4,
       0,
       0,
       0,
@@ -54386,29 +55611,29 @@
     }
    },
    {
-    "drive_hours": 3.1,
-    "lat": 39.2862,
-    "lon": -123.755,
-    "id": "1450370870844601363",
-    "name": "Private Mendocino Retreat w/ BBQ · Dog Friendly",
-    "title": "Home in Mendocino",
-    "description": "Redwood cottage with a private hot tub",
-    "link": "https://www.airbnb.com/rooms/1450370870844601363",
-    "rating": 4.99,
-    "reviews": 73,
+    "drive_hours": 3.4,
+    "lat": 39.5312,
+    "lon": -123.76373,
+    "id": "1270546288090012266",
+    "name": "Cooper Cove",
+    "title": "Guesthouse in Fort Bragg",
+    "description": "Private beach access, with a fire pit, porch, and free parking",
+    "link": "https://www.airbnb.com/rooms/1270546288090012266",
+    "rating": 4.94,
+    "reviews": 147,
     "guest_favorite": true,
     "bedrooms": 1,
     "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1450370870844601363/original/4037e168-bce7-4322-bf05-5cb3a23a2a7e.jpeg",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1270546288090012266/original/deb1825e-5b8c-43a3-846b-e0570dd07551.jpeg",
     "area": "Elk and Albion",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
-      "planned": {
-       "nightly": 340,
-       "value_score": 61,
-       "price_vs_area_pct": 2,
-       "check_in": "2027-01-29",
+      "last_minute": {
+       "nightly": 242,
+       "value_score": 50,
+       "price_vs_area_pct": -7,
+       "check_in": "2026-12-25",
        "checked": "2026-12-23"
       }
      }
@@ -54416,134 +55641,25 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "town",
-      "text": "Little River 2 mi"
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
      },
      {
       "kind": "park",
-      "text": "In Van Damme State Park"
+      "text": "In MacKerricher State Park"
      }
     ],
-    "why_points": 3,
-    "kind": "Home",
-    "unusual": false,
-    "comfort": true,
-    "categories": [
-     "adventure",
-     "relaxing"
-    ],
-    "standout_score": 43,
-    "value_score": 61,
-    "nightly": 340,
-    "curated": false,
-    "weather": {
-     "hi": [
-      55,
-      53,
-      53,
-      57,
-      60,
-      63,
-      67,
-      67,
-      67,
-      66,
-      59,
-      57
-     ],
-     "lo": [
-      41,
-      39,
-      40,
-      42,
-      45,
-      48,
-      50,
-      52,
-      51,
-      48,
-      44,
-      43
-     ],
-     "wet": [
-      12,
-      13,
-      17,
-      5,
-      3,
-      1,
-      0,
-      1,
-      3,
-      6,
-      11,
-      13
-     ],
-     "snow": [
-      0,
-      2,
-      4,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 3.1,
-    "lat": 39.32892,
-    "lon": -123.80265,
-    "id": "981078609445045266",
-    "name": "Fern Canyon Hideaway, Walk to Beach & Waterfall",
-    "title": "Guesthouse in Mendocino",
-    "description": "Beachfront with a fire pit and free parking",
-    "link": "https://www.airbnb.com/rooms/981078609445045266",
-    "rating": 4.96,
-    "reviews": 292,
-    "guest_favorite": true,
-    "bedrooms": 1,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/595d21ae-feef-4261-a7c6-f236ab81dd95.jpg",
-    "area": "Elk and Albion",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 275,
-       "value_score": 64,
-       "price_vs_area_pct": -18,
-       "check_in": "2027-01-29",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Mendocino 1 mi"
-     },
-     {
-      "kind": "park",
-      "text": "In Russian Gulch State Park"
-     }
-    ],
-    "why_points": 3,
+    "why_points": 4,
     "kind": "Guesthouse",
     "unusual": false,
     "comfort": false,
     "categories": [
-     "adventure"
+     "adventure",
+     "ocean"
     ],
     "standout_score": 43,
-    "value_score": 64,
-    "nightly": 275,
+    "value_score": 50,
+    "nightly": 242,
     "curated": false,
     "weather": {
      "hi": [
@@ -56037,6 +57153,116 @@
     }
    },
    {
+    "drive_hours": 3.6,
+    "lat": 37.6454,
+    "lon": -119.72,
+    "id": "39321148",
+    "name": "YoBee!Central Yosemite.Park Entrance+Breakfast+Dog",
+    "title": "Apartment in Yosemite West",
+    "description": "Inside Yosemite with breakfast included",
+    "link": "https://www.airbnb.com/rooms/39321148",
+    "rating": 4.95,
+    "reviews": 512,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/fbb1d3aa-9a97-484a-b4ca-ed6f3eaa3920.jpg",
+    "area": "Yosemite West and Wawona",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 369,
+       "value_score": 36,
+       "price_vs_area_pct": 59,
+       "check_in": "2026-12-25",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "mountain",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 170 ft above the land around"
+     },
+     {
+      "kind": "park",
+      "text": "In Yosemite National Park"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Apartment",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure",
+     "mountain"
+    ],
+    "standout_score": 42,
+    "value_score": 36,
+    "nightly": 369,
+    "curated": false,
+    "weather": {
+     "hi": [
+      47,
+      48,
+      47,
+      58,
+      67,
+      77,
+      87,
+      84,
+      77,
+      68,
+      56,
+      55
+     ],
+     "lo": [
+      24,
+      25,
+      25,
+      30,
+      39,
+      48,
+      56,
+      53,
+      49,
+      41,
+      32,
+      30
+     ],
+     "wet": [
+      12,
+      12,
+      17,
+      6,
+      6,
+      3,
+      0,
+      2,
+      5,
+      2,
+      8,
+      8
+     ],
+     "snow": [
+      8,
+      21,
+      18,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "drive_hours": 3.1,
     "lat": 39.2957,
     "lon": -123.78245,
@@ -56148,27 +57374,27 @@
    },
    {
     "drive_hours": 3.1,
-    "lat": 39.30255,
-    "lon": -123.74801,
-    "id": "13245684",
-    "name": "Big River Ridge Cottage, private, cozy in Redwoods",
-    "title": "Cottage in Mendocino",
-    "description": "Secluded in the redwoods with a fireplace",
-    "link": "https://www.airbnb.com/rooms/13245684",
-    "rating": 4.95,
-    "reviews": 307,
+    "lat": 39.31044,
+    "lon": -123.77795,
+    "id": "54068366",
+    "name": "Mendo Guest Cabin- Near Beach, Hiking, Town",
+    "title": "Home in Mendocino",
+    "description": "Wooded cabin with a fenced yard and fire pit",
+    "link": "https://www.airbnb.com/rooms/54068366",
+    "rating": 4.91,
+    "reviews": 181,
     "guest_favorite": true,
     "bedrooms": null,
-    "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/1b1697d5-e78b-4e5f-9524-c17c1ec7af2a.jpg",
-    "area": "Mendocino",
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/f9c6e2db-704f-4a61-90b8-60efc8d620e2.jpg",
+    "area": "Elk and Albion",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
       "planned": {
-       "nightly": 220,
-       "value_score": 75,
-       "price_vs_area_pct": -28,
+       "nightly": 214,
+       "value_score": 53,
+       "price_vs_area_pct": -36,
        "check_in": "2027-01-29",
        "checked": "2026-12-23"
       }
@@ -56177,129 +57403,28 @@
     "area_category": "ocean",
     "why": [
      {
+      "kind": "hill",
+      "text": "On a hill, 170 ft above the land around"
+     },
+     {
       "kind": "town",
-      "text": "Mendocino 3 mi"
+      "text": "Mendocino 1 mi"
      },
      {
       "kind": "park",
-      "text": "Near Van Damme State Park"
+      "text": "Near Russian Gulch State Park"
      }
     ],
-    "why_points": 3,
-    "kind": "Cottage",
+    "why_points": 4,
+    "kind": "Home",
     "unusual": false,
     "comfort": false,
     "categories": [
      "adventure"
     ],
     "standout_score": 42,
-    "value_score": 75,
-    "nightly": 220,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      54,
-      54,
-      57,
-      59,
-      62,
-      64,
-      65,
-      66,
-      64,
-      59,
-      58
-     ],
-     "lo": [
-      43,
-      41,
-      42,
-      44,
-      47,
-      49,
-      51,
-      53,
-      52,
-      50,
-      46,
-      45
-     ],
-     "wet": [
-      12,
-      14,
-      18,
-      6,
-      3,
-      1,
-      0,
-      1,
-      2,
-      6,
-      10,
-      13
-     ],
-     "snow": [
-      0,
-      2,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 3.3,
-    "lat": 39.4578,
-    "lon": -123.79461,
-    "id": "3980622",
-    "name": "Best value on the Mendocino coast!",
-    "title": "Cottage in Fort Bragg",
-    "description": "Secluded cabin 1 mile from the beach, with a redwood deck",
-    "link": "https://www.airbnb.com/rooms/3980622",
-    "rating": 4.98,
-    "reviews": 551,
-    "guest_favorite": true,
-    "bedrooms": 1,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/034d6924-7f05-4528-a7b4-075c3f4765c9.jpg",
-    "area": "Elk and Albion",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 210,
-       "value_score": 88,
-       "price_vs_area_pct": -20,
-       "check_in": "2026-12-25",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "park",
-      "text": "In MacKerricher State Park"
-     }
-    ],
-    "why_points": 2,
-    "kind": "Cottage",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 42,
-    "value_score": 88,
-    "nightly": 210,
+    "value_score": 53,
+    "nightly": 214,
     "curated": false,
     "weather": {
      "hi": [
@@ -58141,6 +59266,224 @@
     }
    },
    {
+    "drive_hours": 2.2,
+    "lat": 38.7877,
+    "lon": -123.5222,
+    "id": "1445297012302785251",
+    "name": "Free EV Charger, Fully Loaded Coffee Bar, Dog Run",
+    "title": "Cottage in Mendocino County",
+    "description": "Redwood cottage with a free EV charger",
+    "link": "https://www.airbnb.com/rooms/1445297012302785251",
+    "rating": 4.95,
+    "reviews": 55,
+    "guest_favorite": true,
+    "bedrooms": 2,
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1445297012302785251/original/d9bf33e9-b2a3-414d-ba53-d911fe2b114a.jpeg",
+    "area": "Sea Ranch and Gualala",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 300,
+       "value_score": 64,
+       "price_vs_area_pct": -4,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 360 ft above the land around"
+     },
+     {
+      "kind": "town",
+      "text": "Gualala 2 mi"
+     },
+     {
+      "kind": "park",
+      "text": "Near Gualala Point Regional Park"
+     }
+    ],
+    "why_points": 4,
+    "kind": "Cottage",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "adventure"
+    ],
+    "standout_score": 40,
+    "value_score": 64,
+    "nightly": 300,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      54,
+      54,
+      59,
+      63,
+      67,
+      71,
+      71,
+      69,
+      67,
+      60,
+      58
+     ],
+     "lo": [
+      44,
+      43,
+      43,
+      45,
+      49,
+      52,
+      55,
+      56,
+      55,
+      52,
+      47,
+      47
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      4,
+      3,
+      1,
+      0,
+      1,
+      2,
+      5,
+      10,
+      12
+     ],
+     "snow": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 2.3,
+    "lat": 38.8054,
+    "lon": -123.58332,
+    "id": "24829880",
+    "name": "Romantic Newly Renovated Beach Cottage",
+    "title": "Home in Gualala",
+    "description": "Blue water views from this 1950s cottage",
+    "link": "https://www.airbnb.com/rooms/24829880",
+    "rating": 4.96,
+    "reviews": 142,
+    "guest_favorite": true,
+    "bedrooms": 2,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/4173cb73-6edc-4105-bd15-ac5c0ecc9a4a.jpg",
+    "area": "Sea Ranch and Gualala",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 280,
+       "value_score": 77,
+       "price_vs_area_pct": -11,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 0.5 mi"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Home",
+    "unusual": false,
+    "comfort": false,
+    "categories": [
+     "ocean"
+    ],
+    "standout_score": 40,
+    "value_score": 77,
+    "nightly": 280,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      54,
+      54,
+      59,
+      63,
+      67,
+      71,
+      71,
+      69,
+      67,
+      60,
+      58
+     ],
+     "lo": [
+      44,
+      43,
+      43,
+      45,
+      49,
+      52,
+      55,
+      56,
+      55,
+      52,
+      47,
+      47
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      4,
+      3,
+      1,
+      0,
+      1,
+      2,
+      5,
+      10,
+      12
+     ],
+     "snow": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
     "id": "1450352848928556023",
     "name": "Close to Mendocino-Pet Friendly/Redwoods/Ocean",
     "title": "Close to Mendocino-Pet Friendly/Redwoods/Ocean",
@@ -59042,6 +60385,116 @@
       0,
       1,
       5
+     ]
+    }
+   },
+   {
+    "drive_hours": 2.3,
+    "lat": 38.8147,
+    "lon": -123.58792,
+    "id": "1200266269840066074",
+    "name": "Rustic Mid-Century Getaway",
+    "title": "Home in Gualala",
+    "description": "Mid-century retreat with a private hot tub",
+    "link": "https://www.airbnb.com/rooms/1200266269840066074",
+    "rating": 4.96,
+    "reviews": 49,
+    "guest_favorite": true,
+    "bedrooms": 2,
+    "beds": 2,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1200266269840066074/original/025e37d0-b5eb-4ab3-86a5-ec0650f9ffc9.jpeg",
+    "area": "Sea Ranch and Gualala",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "planned": {
+       "nightly": 292,
+       "value_score": 69,
+       "price_vs_area_pct": -7,
+       "check_in": "2027-01-29",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "hill",
+      "text": "On a hill, 150 ft above the land around"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Home",
+    "unusual": false,
+    "comfort": true,
+    "categories": [
+     "ocean",
+     "relaxing"
+    ],
+    "standout_score": 39,
+    "value_score": 69,
+    "nightly": 292,
+    "curated": false,
+    "weather": {
+     "hi": [
+      56,
+      54,
+      54,
+      59,
+      63,
+      67,
+      71,
+      71,
+      69,
+      67,
+      60,
+      58
+     ],
+     "lo": [
+      44,
+      43,
+      43,
+      45,
+      49,
+      52,
+      55,
+      56,
+      55,
+      52,
+      47,
+      47
+     ],
+     "wet": [
+      11,
+      12,
+      16,
+      4,
+      3,
+      1,
+      0,
+      1,
+      2,
+      5,
+      10,
+      12
+     ],
+     "snow": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
      ]
     }
    },
@@ -63248,134 +64701,28 @@
     }
    },
    {
-    "drive_hours": 3.6,
-    "lat": 37.6454,
-    "lon": -119.72,
-    "id": "39321148",
-    "name": "YoBee!Central Yosemite.Park Entrance+Breakfast+Dog",
-    "title": "Apartment in Yosemite West",
-    "description": "Inside Yosemite with breakfast included",
-    "link": "https://www.airbnb.com/rooms/39321148",
-    "rating": 4.95,
-    "reviews": 512,
+    "drive_hours": 3.0,
+    "lat": 39.22851,
+    "lon": -123.7394,
+    "id": "46971372",
+    "name": "Juliette's Place - Be In The Woods -  Retreat",
+    "title": "Cabin in Albion",
+    "description": "Redwood retreat with a clawfoot tub",
+    "link": "https://www.airbnb.com/rooms/46971372",
+    "rating": 4.94,
+    "reviews": 341,
     "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/fbb1d3aa-9a97-484a-b4ca-ed6f3eaa3920.jpg",
-    "area": "Yosemite West and Wawona",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 369,
-       "value_score": 36,
-       "price_vs_area_pct": 59,
-       "check_in": "2026-12-25",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "mountain",
-    "why": [
-     {
-      "kind": "park",
-      "text": "In Yosemite National Park"
-     }
-    ],
-    "why_points": 2,
-    "kind": "Apartment",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure",
-     "mountain"
-    ],
-    "standout_score": 35,
-    "value_score": 36,
-    "nightly": 369,
-    "curated": false,
-    "weather": {
-     "hi": [
-      47,
-      48,
-      47,
-      58,
-      67,
-      77,
-      87,
-      84,
-      77,
-      68,
-      56,
-      55
-     ],
-     "lo": [
-      24,
-      25,
-      25,
-      30,
-      39,
-      48,
-      56,
-      53,
-      49,
-      41,
-      32,
-      30
-     ],
-     "wet": [
-      12,
-      12,
-      17,
-      6,
-      6,
-      3,
-      0,
-      2,
-      5,
-      2,
-      8,
-      8
-     ],
-     "snow": [
-      8,
-      21,
-      18,
-      5,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
-    "drive_hours": 3.1,
-    "lat": 39.31044,
-    "lon": -123.77795,
-    "id": "54068366",
-    "name": "Mendo Guest Cabin- Near Beach, Hiking, Town",
-    "title": "Home in Mendocino",
-    "description": "Wooded cabin with a fenced yard and fire pit",
-    "link": "https://www.airbnb.com/rooms/54068366",
-    "rating": 4.91,
-    "reviews": 181,
-    "guest_favorite": true,
-    "bedrooms": null,
-    "beds": 1,
-    "image": "https://a0.muscache.com/im/pictures/f9c6e2db-704f-4a61-90b8-60efc8d620e2.jpg",
+    "bedrooms": 1,
+    "beds": 3,
+    "image": "https://a0.muscache.com/im/pictures/669aa0c4-c623-4059-bb73-25b2f27adfa4.jpg",
     "area": "Elk and Albion",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
       "planned": {
-       "nightly": 214,
-       "value_score": 53,
-       "price_vs_area_pct": -36,
+       "nightly": 202,
+       "value_score": 74,
+       "price_vs_area_pct": -40,
        "check_in": "2027-01-29",
        "checked": "2026-12-23"
       }
@@ -63384,24 +64731,22 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "town",
-      "text": "Mendocino 1 mi"
+      "kind": "hill",
+      "text": "On a hill, 150 ft above the land around"
      },
      {
-      "kind": "park",
-      "text": "Near Russian Gulch State Park"
+      "kind": "town",
+      "text": "Albion 2 mi"
      }
     ],
-    "why_points": 3,
-    "kind": "Home",
+    "why_points": 2,
+    "kind": "Cabin",
     "unusual": false,
     "comfort": false,
-    "categories": [
-     "adventure"
-    ],
+    "categories": [],
     "standout_score": 35,
-    "value_score": 53,
-    "nightly": 214,
+    "value_score": 74,
+    "nightly": 202,
     "curated": false,
     "weather": {
      "hi": [
@@ -64566,109 +65911,6 @@
     }
    },
    {
-    "drive_hours": 3.0,
-    "lat": 39.2275,
-    "lon": -123.76717,
-    "id": "589027412776568910",
-    "name": "The Albion Haus, Walk to the beach!",
-    "title": "Home in Albion",
-    "description": "Luxury home with a fireplace, a private garden, and easy beach access",
-    "link": "https://www.airbnb.com/rooms/589027412776568910",
-    "rating": 4.93,
-    "reviews": 169,
-    "guest_favorite": true,
-    "bedrooms": 3,
-    "beds": 3,
-    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-589027412776568910/original/0d21b1ed-a567-4f2a-a744-08f464fbacb8.jpeg",
-    "area": "Elk and Albion",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "last_minute": {
-       "nightly": 336,
-       "value_score": 18,
-       "price_vs_area_pct": 28,
-       "check_in": "2026-12-25",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Walk to Albion (0.3 mi)"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Home",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 34,
-    "value_score": 18,
-    "nightly": 336,
-    "curated": false,
-    "weather": {
-     "hi": [
-      55,
-      53,
-      53,
-      57,
-      60,
-      63,
-      67,
-      67,
-      67,
-      66,
-      59,
-      57
-     ],
-     "lo": [
-      41,
-      39,
-      40,
-      42,
-      45,
-      48,
-      50,
-      52,
-      51,
-      48,
-      44,
-      43
-     ],
-     "wet": [
-      12,
-      13,
-      17,
-      5,
-      3,
-      1,
-      0,
-      1,
-      3,
-      6,
-      11,
-      13
-     ],
-     "snow": [
-      0,
-      2,
-      4,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
     "drive_hours": 3.1,
     "lat": 39.32206,
     "lon": -123.73252,
@@ -65766,115 +67008,6 @@
     }
    },
    {
-    "drive_hours": 2.2,
-    "lat": 38.7877,
-    "lon": -123.5222,
-    "id": "1445297012302785251",
-    "name": "Free EV Charger, Fully Loaded Coffee Bar, Dog Run",
-    "title": "Cottage in Mendocino County",
-    "description": "Redwood cottage with a free EV charger",
-    "link": "https://www.airbnb.com/rooms/1445297012302785251",
-    "rating": 4.95,
-    "reviews": 55,
-    "guest_favorite": true,
-    "bedrooms": 2,
-    "beds": 3,
-    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-1445297012302785251/original/d9bf33e9-b2a3-414d-ba53-d911fe2b114a.jpeg",
-    "area": "Sea Ranch and Gualala",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 300,
-       "value_score": 64,
-       "price_vs_area_pct": -4,
-       "check_in": "2027-01-29",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Gualala 2 mi"
-     },
-     {
-      "kind": "park",
-      "text": "Near Gualala Point Regional Park"
-     }
-    ],
-    "why_points": 3,
-    "kind": "Cottage",
-    "unusual": false,
-    "comfort": false,
-    "categories": [
-     "adventure"
-    ],
-    "standout_score": 33,
-    "value_score": 64,
-    "nightly": 300,
-    "curated": false,
-    "weather": {
-     "hi": [
-      56,
-      54,
-      54,
-      59,
-      63,
-      67,
-      71,
-      71,
-      69,
-      67,
-      60,
-      58
-     ],
-     "lo": [
-      44,
-      43,
-      43,
-      45,
-      49,
-      52,
-      55,
-      56,
-      55,
-      52,
-      47,
-      47
-     ],
-     "wet": [
-      11,
-      12,
-      16,
-      4,
-      3,
-      1,
-      0,
-      1,
-      2,
-      5,
-      10,
-      12
-     ],
-     "snow": [
-      0,
-      1,
-      2,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   },
-   {
     "id": "52941476",
     "name": "Healdsburg 2br Cottage with Private Yard!",
     "title": "Home in Healdsburg",
@@ -66426,6 +67559,113 @@
       21,
       18,
       5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "drive_hours": 2.5,
+    "lat": 39.1488,
+    "lon": -123.1756,
+    "id": "838070799918569493",
+    "name": "'Hilltop Loft' Ukiah Vacation Rental!",
+    "title": "Loft in Ukiah",
+    "description": "Hilltop loft with panoramic views, a patio, and a garden",
+    "link": "https://www.airbnb.com/rooms/838070799918569493",
+    "rating": 4.96,
+    "reviews": 49,
+    "guest_favorite": true,
+    "bedrooms": null,
+    "beds": 1,
+    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-838070799918569493/original/d43366fa-b2fa-4868-ba44-94086efe9495.jpeg",
+    "area": "Elk and Albion",
+    "seen": "2026-12-23",
+    "by_group": {
+     "two": {
+      "last_minute": {
+       "nightly": 270,
+       "value_score": 51,
+       "price_vs_area_pct": 3,
+       "check_in": "2026-12-25",
+       "checked": "2026-12-23"
+      }
+     }
+    },
+    "area_category": "ocean",
+    "why": [
+     {
+      "kind": "hill",
+      "text": "On a hill, 250 ft above the land around"
+     },
+     {
+      "kind": "view",
+      "text": "View in the title (\"hilltop\"), and the map agrees"
+     }
+    ],
+    "why_points": 3,
+    "kind": "Loft",
+    "unusual": false,
+    "comfort": false,
+    "categories": [],
+    "standout_score": 32,
+    "value_score": 51,
+    "nightly": 270,
+    "curated": false,
+    "weather": {
+     "hi": [
+      55,
+      53,
+      53,
+      57,
+      60,
+      63,
+      67,
+      67,
+      67,
+      66,
+      59,
+      57
+     ],
+     "lo": [
+      41,
+      39,
+      40,
+      42,
+      45,
+      48,
+      50,
+      52,
+      51,
+      48,
+      44,
+      43
+     ],
+     "wet": [
+      12,
+      13,
+      17,
+      5,
+      3,
+      1,
+      0,
+      1,
+      3,
+      6,
+      11,
+      13
+     ],
+     "snow": [
+      0,
+      2,
+      4,
+      0,
       0,
       0,
       0,
@@ -68972,29 +70212,29 @@
     }
    },
    {
-    "drive_hours": 3.4,
-    "lat": 39.5312,
-    "lon": -123.76373,
-    "id": "1270546288090012266",
-    "name": "Cooper Cove",
-    "title": "Guesthouse in Fort Bragg",
-    "description": "Private beach access, with a fire pit, porch, and free parking",
-    "link": "https://www.airbnb.com/rooms/1270546288090012266",
-    "rating": 4.94,
-    "reviews": 147,
+    "drive_hours": 2.0,
+    "lat": 38.68832,
+    "lon": -123.41953,
+    "id": "1649358412627426309",
+    "name": "Forest-edge haven in the redwoods",
+    "title": "Home in Sea Ranch",
+    "description": "Redwood haven with a wood stove and deck",
+    "link": "https://www.airbnb.com/rooms/1649358412627426309",
+    "rating": 4.91,
+    "reviews": 53,
     "guest_favorite": true,
-    "bedrooms": 1,
+    "bedrooms": 2,
     "beds": 2,
-    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1270546288090012266/original/deb1825e-5b8c-43a3-846b-e0570dd07551.jpeg",
-    "area": "Elk and Albion",
+    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1649358412627426309/original/1551f51b-18d2-41f6-8983-410bade8f4d7.jpeg",
+    "area": "Sea Ranch and Gualala",
     "seen": "2026-12-23",
     "by_group": {
      "two": {
-      "last_minute": {
-       "nightly": 242,
-       "value_score": 50,
-       "price_vs_area_pct": -7,
-       "check_in": "2026-12-25",
+      "planned": {
+       "nightly": 368,
+       "value_score": 30,
+       "price_vs_area_pct": 18,
+       "check_in": "2027-01-29",
        "checked": "2026-12-23"
       }
      }
@@ -69002,68 +70242,72 @@
     "area_category": "ocean",
     "why": [
      {
-      "kind": "park",
-      "text": "In MacKerricher State Park"
+      "kind": "ocean",
+      "text": "Ocean within 1 mi"
+     },
+     {
+      "kind": "hill",
+      "text": "On a hill, 420 ft above the land around"
      }
     ],
-    "why_points": 2,
-    "kind": "Guesthouse",
+    "why_points": 3,
+    "kind": "Home",
     "unusual": false,
     "comfort": false,
     "categories": [
-     "adventure"
+     "ocean"
     ],
     "standout_score": 29,
-    "value_score": 50,
-    "nightly": 242,
+    "value_score": 30,
+    "nightly": 368,
     "curated": false,
     "weather": {
      "hi": [
-      55,
-      53,
-      53,
-      57,
-      60,
+      56,
+      54,
+      54,
+      59,
       63,
       67,
+      71,
+      71,
+      69,
       67,
-      67,
-      66,
-      59,
-      57
+      60,
+      58
      ],
      "lo": [
-      41,
-      39,
-      40,
-      42,
-      45,
-      48,
-      50,
-      52,
-      51,
-      48,
       44,
-      43
+      43,
+      43,
+      45,
+      49,
+      52,
+      55,
+      56,
+      55,
+      52,
+      47,
+      47
      ],
      "wet": [
+      11,
       12,
-      13,
-      17,
-      5,
+      16,
+      4,
       3,
       1,
       0,
       1,
-      3,
-      6,
-      11,
-      13
+      2,
+      5,
+      10,
+      12
      ],
      "snow": [
       0,
+      1,
       2,
-      4,
       0,
       0,
       0,
@@ -69399,109 +70643,6 @@
       0,
       1,
       5
-     ]
-    }
-   },
-   {
-    "drive_hours": 3.0,
-    "lat": 39.22851,
-    "lon": -123.7394,
-    "id": "46971372",
-    "name": "Juliette's Place - Be In The Woods -  Retreat",
-    "title": "Cabin in Albion",
-    "description": "Redwood retreat with a clawfoot tub",
-    "link": "https://www.airbnb.com/rooms/46971372",
-    "rating": 4.94,
-    "reviews": 341,
-    "guest_favorite": true,
-    "bedrooms": 1,
-    "beds": 3,
-    "image": "https://a0.muscache.com/im/pictures/669aa0c4-c623-4059-bb73-25b2f27adfa4.jpg",
-    "area": "Elk and Albion",
-    "seen": "2026-12-23",
-    "by_group": {
-     "two": {
-      "planned": {
-       "nightly": 202,
-       "value_score": 74,
-       "price_vs_area_pct": -40,
-       "check_in": "2027-01-29",
-       "checked": "2026-12-23"
-      }
-     }
-    },
-    "area_category": "ocean",
-    "why": [
-     {
-      "kind": "town",
-      "text": "Albion 2 mi"
-     }
-    ],
-    "why_points": 1,
-    "kind": "Cabin",
-    "unusual": false,
-    "comfort": false,
-    "categories": [],
-    "standout_score": 28,
-    "value_score": 74,
-    "nightly": 202,
-    "curated": false,
-    "weather": {
-     "hi": [
-      55,
-      53,
-      53,
-      57,
-      60,
-      63,
-      67,
-      67,
-      67,
-      66,
-      59,
-      57
-     ],
-     "lo": [
-      41,
-      39,
-      40,
-      42,
-      45,
-      48,
-      50,
-      52,
-      51,
-      48,
-      44,
-      43
-     ],
-     "wet": [
-      12,
-      13,
-      17,
-      5,
-      3,
-      1,
-      0,
-      1,
-      3,
-      6,
-      11,
-      13
-     ],
-     "snow": [
-      0,
-      2,
-      4,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
      ]
     }
    },
@@ -71392,21 +72533,13 @@
  },
  "brief": {
   "greeting": "Hi Sophie and Aidan",
-  "headline": "New snow at Lake Tahoe: 9 inches by Saturday.",
+  "headline": "Stay in the city this weekend.",
   "text": [
-   "The forecast gives 9 inches of new snow on Friday and Saturday. Saturday is 35° with snow sky.",
-   "A stay that writers name near Lake Tahoe: The Tahoe A-Frame in Homewood. A 1963 A-frame was renovated by designers with a Malm fireplace, tall windows and a private hot tub, five minutes on foot from Lake Tahoe. The radar has no price for this weekend for this stay.",
-   "In the city: an artist from your playlists plays at Cat Club on Friday: Leisure, from $10.",
+   "Rain is likely at each of the places on Saturday or Sunday.",
+   "The best plan: An artist from your playlists plays at Cat Club on Friday: Leisure, from $10.",
    "Big in the city: Free Admission Day for Christmas at San Francisco Botanical Garden on Friday; Nights of Wonder 2026 on Saturday; Union Square’s “Winter Walk” 2026 on Sunday."
   ],
   "picks": [
-   {
-    "kind": "Stay",
-    "title": "The Tahoe A-Frame",
-    "detail": "A-frame cabin · Homewood",
-    "image": "https://thetahoeaframe.com/wp-content/uploads/2023/10/74073-195056-2835FnD--c12wjGNnZ57vKyCOsDAsdq3aza6qkmDR5hI-6500b70b2889a.jpg",
-    "link": "https://thetahoeaframe.com/"
-   },
    {
     "kind": "Event",
     "title": "Leisure",
@@ -71424,6 +72557,14 @@
   ]
  },
  "alerts": [
+  {
+   "key": "ev:dtb:18071923",
+   "kind": "event",
+   "title": "Whitney w/ Tyler Ballgame at The Castro",
+   "detail": "Fri May 21 · all ages",
+   "link": "https://dothebay.com/events/2027/5/21/whitney-w-tyler-ballgame-tickets",
+   "at": "2026-12-25T14:55:53+00:00"
+  },
   {
    "key": "any:Santa Ana, United States:week:2027-02-25",
    "kind": "anywhere",
@@ -71513,6 +72654,6 @@
    "at": "2026-12-18T14:58:27+00:00"
   }
  ],
- "generated_at": "2026-12-24T15:00:57.623117+00:00",
+ "generated_at": "2026-12-25T14:55:53.425958+00:00",
  "home": "San Francisco"
 }
