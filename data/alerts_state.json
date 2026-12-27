@@ -41,9 +41,39 @@
   "any:San Diego, United States:weekend:2027-03-06": "2026-12-21",
   "any:Santa Ana, United States:weekend:2027-03-06": "2026-12-21",
   "any:Santa Ana, United States:week:2027-02-25": "2026-12-21",
-  "ev:dtb:18071923": "2026-12-25"
+  "ev:dtb:18071923": "2026-12-25",
+  "fare:Toronto:weekend:26": "2026-12-27",
+  "fare:Nantucket:weekend:44": "2026-12-27",
+  "any:Kamloops, Canada:weekend:2027-02-04": "2026-12-27"
  },
  "recent": [
+  {
+   "key": "any:Kamloops, Canada:weekend:2027-02-04",
+   "kind": "anywhere",
+   "title": "66% off: SFO to Kamloops, Canada $187",
+   "detail": "Thu Feb 4 to Sun Feb 7 · weekend · usually $557",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAyLTA0agcIARIDU0ZPcg0IAhIJL20vMDF3ajE3GiQSCjIwMjctMDItMDdqDQgCEgkvbS8wMXdqMTdyBwgBEgNTRk9AAUgBUgNVU0R6fENqUklUemd3WTAxYWFuZEZlVmxCVWtwMldIZENSeTB0TFMwdExYWjNhV2d4TkMxdU1rRkJRVUZCUjNONFNsWkJTMUpWZVZkQkVoSkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSWFDd2lNa2dFUUFob0RWVk5FT0Rod2pKSUI&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 187,
+   "at": "2026-12-27T14:48:56+00:00"
+  },
+  {
+   "key": "fare:Nantucket:weekend:44",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $449",
+   "detail": "Fri Jun 4 to Mon Jun 7 · weekend · 55% below the usual $1001",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-06-04%20through%202027-06-07",
+   "price": 449,
+   "at": "2026-12-27T14:48:56+00:00"
+  },
+  {
+   "key": "fare:Toronto:weekend:26",
+   "kind": "fare",
+   "title": "New low: SFO to Toronto $261",
+   "detail": "Thu Feb 4 to Sun Feb 7 · weekend · 40% below the usual $434",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Toronto%20on%202027-02-04%20through%202027-02-07",
+   "price": 261,
+   "at": "2026-12-27T14:48:56+00:00"
+  },
   {
    "key": "ev:dtb:18071923",
    "kind": "event",
