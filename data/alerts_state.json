@@ -44,9 +44,68 @@
   "ev:dtb:18071923": "2026-12-25",
   "fare:Toronto:weekend:26": "2026-12-27",
   "fare:Nantucket:weekend:44": "2026-12-27",
-  "any:Kamloops, Canada:weekend:2027-02-04": "2026-12-27"
+  "any:Kamloops, Canada:weekend:2027-02-04": "2026-12-27",
+  "open:234404:2027-06-18": "2027-01-01",
+  "fare:New York:weekend:22": "2027-01-01",
+  "fare:Nantucket:weekend:37": "2027-01-01",
+  "fare:Nantucket:week:34": "2027-01-01",
+  "any:Kamloops, Canada:weekend:2027-02-05": "2027-01-01",
+  "any:Grande Prairie, Canada:weekend:2027-02-05": "2027-01-01"
  },
  "recent": [
+  {
+   "key": "any:Grande Prairie, Canada:weekend:2027-02-05",
+   "kind": "anywhere",
+   "title": "61% off: SFO to Grande Prairie, Canada $230",
+   "detail": "Fri Feb 5 to Sun Feb 7 · weekend · usually $595",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAyLTA1agcIARIDU0ZPcg0IAhIJL20vMDF3cDhkGiQSCjIwMjctMDItMDdqDQgCEgkvbS8wMXdwOGRyBwgBEgNTRk9AAUgBUgNVU0R6fENqUkllVFV4WldGNVVubzVia0ZCUmtaWFJFRkNSeTB0TFMwdExYTmxjblV5T1MxdU1VRkJRVUZCUjNNemRqUTBSakJNV21GQkVoSkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUTWFDd2pZc3dFUUFob0RWVk5FT0RodzJMTUI&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 230,
+   "at": "2027-01-01T15:00:34+00:00"
+  },
+  {
+   "key": "any:Kamloops, Canada:weekend:2027-02-05",
+   "kind": "anywhere",
+   "title": "64% off: SFO to Kamloops, Canada $200",
+   "detail": "Fri Feb 5 to Sun Feb 7 · weekend · usually $553",
+   "link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAyLTA1agcIARIDU0ZPcg0IAhIJL20vMDF3ajE3GiQSCjIwMjctMDItMDdqDQgCEgkvbS8wMXdqMTdyBwgBEgNTRk9AAUgBUgNVU0R6fENqUkllVFV4WldGNVVubzVia0ZCUmtaWFJFRkNSeTB0TFMwdExYTmxjblV5T1MxdU1VRkJRVUZCUjNNemRqUTBSakJNV21GQkVoSkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSWFDd2lnbkFFUUFob0RWVk5FT0Rod29Kd0I&curr=USD&hl=en-US&gl=US&gsas=1",
+   "price": 200,
+   "at": "2027-01-01T15:00:34+00:00"
+  },
+  {
+   "key": "fare:Nantucket:week:34",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $344",
+   "detail": "Sat May 29 to Mon Jun 7 · one week · 64% below the usual $953",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-05-29%20through%202027-06-07",
+   "price": 344,
+   "at": "2027-01-01T15:00:34+00:00"
+  },
+  {
+   "key": "fare:Nantucket:weekend:37",
+   "kind": "fare",
+   "title": "New low: SFO to Nantucket $379",
+   "detail": "Fri Jun 4 to Mon Jun 7 · weekend · 62% below the usual $996",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Nantucket%20on%202027-06-04%20through%202027-06-07",
+   "price": 379,
+   "at": "2027-01-01T15:00:34+00:00"
+  },
+  {
+   "key": "fare:New York:weekend:22",
+   "kind": "fare",
+   "title": "New low: SFO to New York $227",
+   "detail": "Fri Mar 5 to Mon Mar 8 · weekend · 37% below the usual $358",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20New%20York%20on%202027-03-05%20through%202027-03-08",
+   "price": 227,
+   "at": "2027-01-01T15:00:34+00:00"
+  },
+  {
+   "key": "open:234404:2027-06-18",
+   "kind": "lookout",
+   "title": "Just opened: Post Creek Guard Station",
+   "detail": "Fri Jun 18, Sat Jun 19 · Cabin · about 4.1 h drive",
+   "link": "https://www.recreation.gov/camping/campgrounds/234404",
+   "at": "2027-01-01T15:00:34+00:00"
+  },
   {
    "key": "any:Kamloops, Canada:weekend:2027-02-04",
    "kind": "anywhere",
@@ -73,14 +132,6 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20Toronto%20on%202027-02-04%20through%202027-02-07",
    "price": 261,
    "at": "2026-12-27T14:48:56+00:00"
-  },
-  {
-   "key": "ev:dtb:18071923",
-   "kind": "event",
-   "title": "Whitney w/ Tyler Ballgame at The Castro",
-   "detail": "Fri May 21 · all ages",
-   "link": "https://dothebay.com/events/2027/5/21/whitney-w-tyler-ballgame-tickets",
-   "at": "2026-12-25T14:55:53+00:00"
   }
  ]
 }
